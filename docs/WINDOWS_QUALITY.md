@@ -2,6 +2,8 @@
 
 This reference retains each round's method/output contract. Statements such as "pending acceptance" or "no exclusions adopted" apply to that named round, not to the whole project today. The [roadmap](development/roadmap.md) owns current status. Use fresh output paths for reproduction; examples naming completed packets identify those packets and must not overwrite them.
 
+Current interpretation (2026-12-02): selected electrode exclusions apply to Kilosort channel selection while preserving binary width and original sample indices. Boundary and shank3 shared-loss time exclusions apply **after sorting**, to derived events and matching analysis duration; they were not temporal preprocessing of the sorter input. Other quality warnings remain annotations under the accepted policies. The [November 30 audit](development/rounds/2026-11-30-01-extra4-rail-audit.md) confirms the existing exact-flat guard was value-agnostic and does not establish a common negative hardware clipping rail. Zero occupancy, exact-flat runs and verified hardware saturation are distinct measurements. No new mask or policy was adopted by that diagnostic.
+
 | Task | Contract |
 | --- | --- |
 | Accepted shank0 derived tables | [W12](#w12-adopted-derived-subset) and [adopted policy](../configs/extra4_shank0_analysis_policy.v1.json) |
