@@ -1,6 +1,6 @@
 # Windows Kilosort4 roadmap
 
-Updated: 2026-12-02. This is the single current tracker. **Next priority: complete a focused review of the 89 held extra_4 clusters.** W17's accepted v1 remains frozen: 41 putative units, 62,048 analysis events and 56 withheld clusters. The 89 holds remain outside that accepted subset while their follow-up is now scheduled. W18 preservation/handoff moves behind this review.
+Updated: 2026-12-03. This is the single current tracker. **Next priority: complete a focused review of the 89 held extra_4 clusters.** W17's accepted v1 remains frozen: 41 putative units, 62,048 analysis events and 56 withheld clusters. The 89 holds remain outside that accepted subset while their follow-up is now scheduled. W18 preservation/handoff moves behind this review.
 
 ## Current state and decisions
 
@@ -14,7 +14,7 @@ Updated: 2026-12-02. This is the single current tracker. **Next priority: comple
 
 **Decision boundary:** The selected runs remain fixed in the [run registry](../../configs/extra4_working_runs.v1.json). The user separately accepted the 30 putative units and the W16D analysis policy, recorded in [accepted v1](../../configs/extra4_shanks123_curated_v1.json). Historical W16A/B/C and W16D proposal files remain unchanged. The [accepted ledger](../reviews/2026-11-24-w16d-accepted-curation-ledger.csv) records 30 accepted, 51 deferred holds and 47 withheld; no merge or source relabeling. Automatic good labels are not curated neurons. Shank0's W12 acceptance remains unchanged.
 
-Latest round: [HR1 inventory and targeted plan](rounds/2026-12-02-03-hr1-held-cluster-inventory.md), [89-row review ledger](../reviews/2026-12-02-hr1-held-review-plan.csv), [report](../../results/extra4/hr1-held-inventory01/index.html). Planning only; no curation changes. Latest planning decision: [held-cluster review priority](rounds/2026-12-02-02-held-cluster-review-plan.md). Latest documentation review: [2026-12-02 cleanup](rounds/2026-12-02-01-documentation-review.md). Latest scientific diagnostic: [2026-11-30 plateau audit](rounds/2026-11-30-01-extra4-rail-audit.md); no adoption change. Latest presentation: [comprehensive PDF export](rounds/2026-11-24-18-extra4-detailed-pdf.md). The [documentation map](../README.md) identifies the scientific release, corrected tables and sharing artifacts.
+Latest round: [Standalone collaborator survey package](rounds/2026-12-03-02-collaborator-survey-package.md), [distributable ZIP](../../outputs/extra4-pair-survey-v1.zip). Independent reviewer responses are collected as separate JSON files; no adoption changes. Previous round: [Pair recommendations and decision survey](rounds/2026-12-03-01-pair-recommendations-survey.md), [open survey](../../results/extra4/pair-decisions01/index.html). All 113 pairs have recommendations; no merge or new unit acceptance applied. The survey covers 73 held clusters, with the other 16 listed separately. Prior round: [HR2 shank0 reassessment](rounds/2026-12-02-04-hr2-shank0-held-review.md), [report](../../results/extra4_shank0/hr2-checkpoint01/index.html), [38-row recommendations](../reviews/2026-12-02-hr2-shank0-hold-reassessment.csv). All 38 remain recommended holds; no additions or adoption changes. Residual event-attribution/isolation questions are explicit; review completion does not mean each hypothesis is resolved. Previous round: [HR1 inventory and targeted plan](rounds/2026-12-02-03-hr1-held-cluster-inventory.md), [89-row review ledger](../reviews/2026-12-02-hr1-held-review-plan.csv), [report](../../results/extra4/hr1-held-inventory01/index.html). Planning only; no curation changes. Latest planning decision: [held-cluster review priority](rounds/2026-12-02-02-held-cluster-review-plan.md). Latest documentation review: [2026-12-02 cleanup](rounds/2026-12-02-01-documentation-review.md). Latest scientific diagnostic: [2026-11-30 plateau audit](rounds/2026-11-30-01-extra4-rail-audit.md); no adoption change. Latest presentation: [comprehensive PDF export](rounds/2026-11-24-18-extra4-detailed-pdf.md). The [documentation map](../README.md) identifies the scientific release, corrected tables and sharing artifacts.
 
 <a id="planned-rounds-extra_4-through-a-full-recording-checkpoint"></a>
 <a id="proposed-next-milestone-reviewed-four-shank-extra_4-release-v1"></a>
@@ -45,14 +45,14 @@ Release requires complete cluster accounting, explicit subset/policy acceptance,
 
 ## Next work
 
-The user prioritized finishing extra_4 curation through held-cluster review on 2026-12-02. **HR1 is complete; start HR2 (shank0 targeted review) next**, using the existing selected runs and the [frozen all-cluster ledger](../reviews/2026-11-24-w17-four-shank-ledger.csv). HR labels identify this follow-up sequence without renumbering W18's already documented preservation task. This is a work plan, not acceptance of additional units or policies.
+The user prioritized finishing extra_4 curation through held-cluster review on 2026-12-02. **The pair recommendation survey is ready for user review; reconcile exported responses next, then resume HR3 (shank1's 13 holds)**, using the existing selected runs and the [frozen all-cluster ledger](../reviews/2026-11-24-w17-four-shank-ledger.csv). HR labels identify this follow-up sequence without renumbering W18's already documented preservation task. This is a work plan, not acceptance of additional units or policies.
 
 ### Held-cluster review sequence
 
 | Round | Scope | Reviewable outcome |
 | --- | --- | --- |
 | HR1 - Complete: inventory and targeted review plan | Reconcile all 89 holds: shank0 38, shank1 13, shank2 19, shank3 19. Group recorded uncertainties: sparse evidence, refractory/isolation failure, overlapping populations, temporal instability and quality exposure. Identify the additional evidence needed for each cluster/group. | One run-qualified review ledger with all holds, original reasons, existing evidence, proposed follow-up and priority. No repeated broad screening without a specific unresolved question. |
-| HR2 - Shank0 holds | Revisit its 38 held clusters and relevant within-run competitors. | Per-cluster recommendation, evidence and remaining uncertainty; distinguish duplicate/split-population hypotheses from independent unit support. |
+| HR2 - Complete: shank0 bounded reassessment | Revisit its 38 held clusters and relevant within-run competitors. | Per-cluster recommendation, evidence and remaining uncertainty; distinguish duplicate/split-population hypotheses from independent unit support. |
 | HR3 - Shank1 holds | Revisit its 13 held clusters. | Same evidence standard and complete accounting, including sparse clusters that may remain inconclusive. |
 | HR4 - Shank2 holds | Revisit its 19 held clusters, emphasizing unresolved overlap and quality-affected events. | Explicit evidence for inclusion, withholding or remaining uncertainty; do not treat a low R/Q value alone as acceptance. |
 | HR5 - Shank3 holds | Revisit its 19 held clusters with shared-loss and retained-exposure context. | Recommendations distinguish original-time stability, retained-domain evidence and shared-loss effects; no silent transfer of temporal masks to newly proposed units. |
@@ -88,3 +88,5 @@ Scope remains extra_4's four shanks. extra_5/extra_6, stimulation-specific handl
 | Remaining-shank input and quality review | [W14 findings](../reviews/2026-11-24-w14-input-channel-review.md) |
 
 Detailed older counts, diagnostic thresholds and pending-at-the-time recommendations remain in their dated findings/rounds. They are not repeated here as competing status summaries.
+
+Spatial supplement: [Phy copy verification and all 113 selected-run pair maps](rounds/2026-12-02-05-pair-spatial-waveforms.md). c0/c2 have distinct, quarter-consistent raw peaks; separation evidence does not resolve within-cluster purity. Accepted v1 and HR2 hold decisions are unchanged.

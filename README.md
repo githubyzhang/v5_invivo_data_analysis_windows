@@ -6,6 +6,7 @@ Start with the [roadmap](docs/development/roadmap.md) for current status, pendin
 
 | Need | Reference |
 | --- | --- |
+| Independent collaborator pair review | [Standalone survey ZIP](outputs/extra4-pair-survey-v1.zip), [instructions](outputs/extra4-pair-survey-v1/START_HERE.txt) |
 | Team-sharing summary | [PDF](outputs/extra4-team-sharing-v1/extra4-team-summary.pdf), [portable supporting package](outputs/extra4-team-sharing-v1.zip) |
 | Comprehensive report PDF | [Detailed report with waveform appendix](outputs/extra4-detailed-report-v1/extra4-comprehensive-report.pdf) |
 | Windows environments and storage | [Windows setup](docs/development/windows-setup.md) |

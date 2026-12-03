@@ -1,0 +1,13 @@
+# HR2 - Shank0 raw-context and held-cluster reassessment
+
+Date: 2026-12-02. State: bounded review completed and validated; recommendations only, no scientific adoption.
+
+Committed/pushed HR1 as `41bb4b2` before beginning this round. Reviewed all 38 shank0 holds in the selected exclusion-248 run. [Findings](../../reviews/2026-12-02-hr2-shank0-findings.md), [38-row reassessment ledger](../../reviews/2026-12-02-hr2-shank0-hold-reassessment.csv), [report](../../../results/extra4_shank0/hr2-checkpoint01/index.html).
+
+New evidence uses every complete held-event raw window (20,411) for means, quarter means and peak-to-peak/time diagnostics. Inventoried/saved all 235 short-interval contexts; displayed 82 representative shortest examples. Reused five saved W10 subgroup definitions and tested raw differences within each quarter. Newly inspected all 49 c43/c44 near-coincident shared windows. Visually reviewed 22 new figures and ten historical pair figures. The report distinguishes numerical coverage from bounded visual exception coverage.
+
+Recommend retaining all 38 as unresolved holds, with individual findings and missing evidence documented. Stable pooled waveforms do not remove subgroup/short-lag concerns; sparse events do not establish isolation. No new unit acceptance, whole-cluster rejection, merge, split, deduplication, preprocessing reconstruction or exposure policy is proposed as adopted. Existing shank0 11-unit and combined 41-unit v1 results remain unchanged. Some HR1 hypotheses require a separately scoped event-attribution or isolation experiment; this round does not claim those questions resolved.
+
+Implementation: `review_hr2_shank0.py` refuses existing output paths, verifies source manifests and full raw binary identity before/after, reads originals without mutation and emits a diagnostic packet. `validate_hr2_shank0.py` independently rereads contiguous event/channel windows, checks all event IDs, full/quarter/subgroup means and every exception array, and brute-force checks all cross-pairs within two samples. Validation passed for 20,411 full raw windows, 3,242 subgroup windows, 235 adjacent-interval windows and 49 cross-pair windows. `report_hr2_shank0.py` writes authored findings separately from diagnostic computation and accepted results. [Checks](../../../results/extra4_shank0/hr2-validation01/checks.json) and [provenance](../../../configs/extra4_hr2_review.v1.json).
+
+Next: HR3, shank1's 13 holds. Preserve the explicit residual shank0 questions for the combined HR6 checkpoint or a separately agreed bounded investigation. HR2 changes remain uncommitted for user review; HR1 is already pushed.

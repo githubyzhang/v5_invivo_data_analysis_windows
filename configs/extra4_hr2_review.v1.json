@@ -1,0 +1,28 @@
+{
+  "schema": "extra4-held-review-checkpoint-v1",
+  "date": "2026-12-02",
+  "round": "HR2",
+  "state": "bounded_review_validated_recommendations_only",
+  "shank": 0,
+  "run_id": "w7b-exclude248-01",
+  "reviewed_holds": 38,
+  "recommendations": {
+    "retain_hold": 38,
+    "accept": 0,
+    "withhold": 0
+  },
+  "scientific_adoption": false,
+  "report": "results/extra4_shank0/hr2-checkpoint01/index.html",
+  "report_links_checked": 94,
+  "pinned_files": {
+    "scripts/review_hr2_shank0.py": "4803eb52438e05f9c394e2e9bdf7fa211e8df2e6f134ca58e9a588695e890c91",
+    "scripts/validate_hr2_shank0.py": "76f659dd50413828f1b52a92fe112f9a7fd35cb432b74ce6e854d0d4e6a8f42d",
+    "scripts/report_hr2_shank0.py": "a65479219fcdea674092065bc4160cc2e0869a6a62c2916847a8e1bdca918961",
+    "docs/reviews/2026-12-02-hr2-shank0-hold-reassessment.csv": "e39f66675163c98c32ca0411e0a2a71e4b6f5bb1288e43527c24ca0aa02448d1",
+    "docs/reviews/2026-12-02-hr2-shank0-findings.md": "276424d8fd04ff5d1cfe4e28cae7341eda28393f0e908a348d424be228fc6d79",
+    "docs/development/rounds/2026-12-02-04-hr2-shank0-held-review.md": "d3421374741df5df6d6b1e613e0593953209087897fd6069f596d890313546ef",
+    "results/extra4_shank0/hr2-review01/manifest.json": "73587c5ead710c420aae90c3e6719c80dba876aebdb04f837364d60b83bef6f3",
+    "results/extra4_shank0/hr2-validation01/checks.json": "dca847588df08c79f495e06e18241acbd873dd3efef743a93714d1669d6a2555",
+    "results/extra4_shank0/hr2-checkpoint01/manifest.json": "22699de2c72dc2d12cf4e0fff5de5fd13105ae9b38f8ee63d5df42c4c4b00a42"
+  }
+}

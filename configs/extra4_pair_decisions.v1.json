@@ -1,0 +1,16 @@
+{
+  "state": "recommendations_pending_user_decisions",
+  "report": "results/extra4/pair-decisions01/index.html",
+  "scientific_adoption": "none",
+  "pinned_files": {
+    "scripts/pair_decision_assessments.py": "b54dd6405cac93fc1296669d4ac09a3e02fdf473de7b8bf51a021879c90d7f61",
+    "scripts/build_pair_decision_report.py": "760c24a05857f8428d1a253c8e89b21d6bd0284a3827fe1afd2443db5638aea7",
+    "scripts/pair_decision_survey.html": "abfcce8945de0e10b884487da8e12e5100305cc6412df2c68f8a1e550494ca51",
+    "scripts/test_pair_decision_survey.cjs": "c1095994773623b9baf0266472b5e49d0a1e9643ebc8288c38478fc6f5b24a5a",
+    "scripts/validate_pair_decision_report.py": "0c24e4e808fe52317964cbb82756b32294acb4af12e7330f0fdc7bd7b91801b2",
+    "docs/development/rounds/2026-12-03-01-pair-recommendations-survey.md": "0ebde401c37cae3946bf1abbabc04dce8e5dafb54e5aba610aef157e7b92cb26",
+    "results/extra4/pair-decisions01/manifest.json": "682033d68555111b674972a178f30b69a49f1be1537fe9f9db9fe96dcadd1bbf",
+    "results/extra4/pair-decisions-validation01.json": "54542b3b9722906a20b4b8e1c4c7cc7c07feb9385009d0c54c41e7fe5b9393ac",
+    "results/extra4/pair-decisions-js-validation01.json": "aa1e6bd9c1bdc01cdad466e2059f5bd1324a5a32d94cfc22b44ea6c13d0bfbf1"
+  }
+}

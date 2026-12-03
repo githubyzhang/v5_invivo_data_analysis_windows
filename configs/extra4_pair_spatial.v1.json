@@ -1,0 +1,12 @@
+{
+  "state": "validated_diagnostic_supplement",
+  "report": "results/extra4/pair-spatial-review03/index.html",
+  "scientific_decisions_changed": false,
+  "pinned_files": {
+    "scripts/review_pair_spatial_maps.py": "6d60093c9d8e17df081a4f09daf177dd9c0a3366c04c81d74216edac33a8bede",
+    "scripts/validate_pair_spatial_maps.py": "37158246cb473b96d2106f5d56f791abb584aa8b88ec327d409a8aaeea974187",
+    "docs/development/rounds/2026-12-02-05-pair-spatial-waveforms.md": "c84862f693f7ed37c07da578211052142a8a2db8bf48ce137af3e28eac6c143a",
+    "results/extra4/pair-spatial-review03/manifest.json": "3d2ad7d50bb4e0f0b6215d989357168d09b2823ea3eb69f152d45c08871b09e2",
+    "results/extra4/pair-spatial-validation01.json": "33307f3965c7809c909c5aac5a9120f863735f62945fbf817e1bb4e9fa7d6b3b"
+  }
+}

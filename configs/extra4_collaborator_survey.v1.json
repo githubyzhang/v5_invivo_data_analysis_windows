@@ -1,0 +1,19 @@
+{
+  "state": "validated_offline_package",
+  "scientific_adoption": "none",
+  "package": "outputs/extra4-pair-survey-v1.zip",
+  "response_collection": "individual reviewer JSON exports returned to Yuchang; no automatic transmission",
+  "pinned_files": {
+    "scripts/package_pair_survey.py": "4693d9762be9edcf5a53ff345138575165e7e9c91a0e9301a7872685b2227aec",
+    "scripts/test_packaged_pair_survey.cjs": "c82ae5acf1dbe1a6fdc5a0907db042a11c560011414516b336ef89ed9bd44f57",
+    "scripts/validate_packaged_pair_survey.py": "28da480857ac7aa4be68ce76c66eab8c0297f2f432b714f74bb399a12371c72a",
+    "docs/development/rounds/2026-12-03-02-collaborator-survey-package.md": "5d56bf836d6d29190c28e7bf8cfab57e67d5903d0187485d9059d29c35e26180",
+    "outputs/extra4-pair-survey-v1.zip": "750b9ab1e1b061e37814633abcb17e9a1d33650295deeebd0e1f595e0ab4e65d",
+    "outputs/extra4-pair-survey-v1/manifest.json": "d0d5e495422d57532e014595221c38c9bb6fa136e7774193278f8a58814a31a6",
+    "results/extra4/pair-package-validation02/checks.json": "628765947da91b7b42fc6810d78e46588f6ec8e4243f3a20e16047e9acec8127",
+    "results/extra4/pair-package-js-validation01.json": "0bbd8fd576c24c6f8e4f32a11d584fb47bf1db0bd76ecabd91bd17004602053b",
+    "results/extra4/pair-decisions01/manifest.json": "682033d68555111b674972a178f30b69a49f1be1537fe9f9db9fe96dcadd1bbf",
+    "scripts/pair_decision_survey.html": "abfcce8945de0e10b884487da8e12e5100305cc6412df2c68f8a1e550494ca51",
+    "scripts/test_pair_decision_survey.cjs": "c1095994773623b9baf0266472b5e49d0a1e9643ebc8288c38478fc6f5b24a5a"
+  }
+}
