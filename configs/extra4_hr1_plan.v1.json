@@ -1,0 +1,18 @@
+{
+  "schema": "extra4-held-review-plan-v1",
+  "state": "inventory_validated_followup_planned",
+  "date": "2026-12-02",
+  "held_clusters": 89,
+  "task_groups": 36,
+  "scientific_decisions_changed": false,
+  "next_round": "HR2",
+  "report": "results/extra4/hr1-held-inventory01/index.html",
+  "pinned_files": {
+    "scripts/plan_hr1_holds.py": "6ad7f3cdd3f3ee1cc0bd24dc5cfcd86aac0485f0aa3ca6d8152e5727ac6f8ac1",
+    "scripts/validate_hr1_plan.py": "58445d0698f1f7d56fb4d20b10863a0813a02b575569dad29a17412ac1e3aaac",
+    "docs/reviews/2026-12-02-hr1-held-review-plan.csv": "b81fd0c20c33ff621da5b57280c702aaa68670296eaab8f3b0eed67209d97e04",
+    "docs/development/rounds/2026-12-02-03-hr1-held-cluster-inventory.md": "1b3459e4c5e3b2055154a71cff6d1ed20656ed94b526de7189423a9f267c8a19",
+    "results/extra4/hr1-held-inventory01/manifest.json": "1796803e7ce3b4c3864b027e1d57352749c096762a34b06f58dde43c8a3f58c1",
+    "results/extra4/hr1-validation01/checks.json": "f1b7cab3fea6cbb1bd8105fcbf792452b858aebc4911be8745ebb511a0739bde"
+  }
+}
