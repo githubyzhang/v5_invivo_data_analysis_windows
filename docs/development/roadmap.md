@@ -1,6 +1,6 @@
 # Windows Kilosort4 roadmap
 
-Updated: 2026-12-02. This is the single current tracker. **W17 is complete: reviewed four-shank extra_4 release v1 contains 41 accepted putative units and 62,048 analysis events. All 186 selected-run clusters are accounted for; 89 holds remain deferred and 56 are withheld. The agreed release milestone is achieved.**
+Updated: 2026-12-02. This is the single current tracker. **Next priority: complete a focused review of the 89 held extra_4 clusters.** W17's accepted v1 remains frozen: 41 putative units, 62,048 analysis events and 56 withheld clusters. The 89 holds remain outside that accepted subset while their follow-up is now scheduled. W18 preservation/handoff moves behind this review.
 
 ## Current state and decisions
 
@@ -14,7 +14,7 @@ Updated: 2026-12-02. This is the single current tracker. **W17 is complete: revi
 
 **Decision boundary:** The selected runs remain fixed in the [run registry](../../configs/extra4_working_runs.v1.json). The user separately accepted the 30 putative units and the W16D analysis policy, recorded in [accepted v1](../../configs/extra4_shanks123_curated_v1.json). Historical W16A/B/C and W16D proposal files remain unchanged. The [accepted ledger](../reviews/2026-11-24-w16d-accepted-curation-ledger.csv) records 30 accepted, 51 deferred holds and 47 withheld; no merge or source relabeling. Automatic good labels are not curated neurons. Shank0's W12 acceptance remains unchanged.
 
-Latest documentation review: [2026-12-02 cleanup](rounds/2026-12-02-01-documentation-review.md). Latest scientific diagnostic: [2026-11-30 plateau audit](rounds/2026-11-30-01-extra4-rail-audit.md); no adoption change. Latest presentation: [comprehensive PDF export](rounds/2026-11-24-18-extra4-detailed-pdf.md). The [documentation map](../README.md) identifies the scientific release, corrected tables and sharing artifacts.
+Latest planning decision: [held-cluster review priority](rounds/2026-12-02-02-held-cluster-review-plan.md). Latest documentation review: [2026-12-02 cleanup](rounds/2026-12-02-01-documentation-review.md). Latest scientific diagnostic: [2026-11-30 plateau audit](rounds/2026-11-30-01-extra4-rail-audit.md); no adoption change. Latest presentation: [comprehensive PDF export](rounds/2026-11-24-18-extra4-detailed-pdf.md). The [documentation map](../README.md) identifies the scientific release, corrected tables and sharing artifacts.
 
 <a id="planned-rounds-extra_4-through-a-full-recording-checkpoint"></a>
 <a id="proposed-next-milestone-reviewed-four-shank-extra_4-release-v1"></a>
@@ -45,11 +45,29 @@ Release requires complete cluster accounting, explicit subset/policy acceptance,
 
 ## Next work
 
-**Next agreed round: W18 preservation/handoff, still pending.** Include the reviewed release, corrected presentation, separate sharing ZIP and comprehensive PDF, and the later plateau-audit evidence. Review the artifact inventory, identify the preservation destination, and verify copied artifacts before recording a backup as complete. Git commit/push alone does not preserve ignored data and generated outputs. No external backup is asserted here.
+The user prioritized finishing extra_4 curation through held-cluster review on 2026-12-02. **Start with HR1 below**, using the existing selected runs and the [frozen all-cluster ledger](../reviews/2026-11-24-w17-four-shank-ledger.csv). HR labels identify this follow-up sequence without renumbering W18's already documented preservation task. This is a work plan, not acceptance of additional units or policies.
 
-The sharing reports are complete; see the [report/package guide](../README.md#reports-and-sharing). The comprehensive PDF is a separate deliverable, not inside the original sharing ZIP. Reports dated November 24 predate the November 30 diagnostic audit; that audit did not revise their accepted results.
+### Held-cluster review sequence
 
-The 89 held clusters remain deferred. Additional sorting, curation, stimulation analysis or changes to unit/exposure policies require a separately scoped round; preserve accepted v1 and issue a new accepted revision for scientific changes. The plateau audit leaves hardware-rail interpretation unresolved without original ADC/conversion metadata; it does not authorize a new preprocessing mask.
+| Round | Scope | Reviewable outcome |
+| --- | --- | --- |
+| HR1 - Inventory and targeted review plan | Reconcile all 89 holds: shank0 38, shank1 13, shank2 19, shank3 19. Group recorded uncertainties: sparse evidence, refractory/isolation failure, overlapping populations, temporal instability and quality exposure. Identify the additional evidence needed for each cluster/group. | One run-qualified review ledger with all holds, original reasons, existing evidence, proposed follow-up and priority. No repeated broad screening without a specific unresolved question. |
+| HR2 - Shank0 holds | Revisit its 38 held clusters and relevant within-run competitors. | Per-cluster recommendation, evidence and remaining uncertainty; distinguish duplicate/split-population hypotheses from independent unit support. |
+| HR3 - Shank1 holds | Revisit its 13 held clusters. | Same evidence standard and complete accounting, including sparse clusters that may remain inconclusive. |
+| HR4 - Shank2 holds | Revisit its 19 held clusters, emphasizing unresolved overlap and quality-affected events. | Explicit evidence for inclusion, withholding or remaining uncertainty; do not treat a low R/Q value alone as acceptance. |
+| HR5 - Shank3 holds | Revisit its 19 held clusters with shared-loss and retained-exposure context. | Recommendations distinguish original-time stability, retained-domain evidence and shared-loss effects; no silent transfer of temporal masks to newly proposed units. |
+| HR6 - Combined decision and policy checkpoint | Reconcile all 89 reviews; document any implications for the existing accepted units. Present proposed subset changes and the exposure/annotation policy for any additions. | User-reviewable decisions, reasons and evidence for every held cluster. Explicit acceptance before changing the adopted subset or policy. |
+| HR7 - Accepted revision and report update, if needed | After acceptance, create a new versioned derived release with original identities, event/exposure accounting, full decision ledger and updated reports. If no changes are adopted, retain v1 and publish the review outcome separately. | Validated revision or documented no-change outcome; no overwriting of v1 or its sharing artifacts. |
+
+These are bounded rounds, not a requirement to fit each into one chat. HR1 may refine the review order or split a difficult population into a separate investigation. Complete review means every hold has a documented reassessment and justified disposition; it does not require forcing uncertain clusters into accepted or withheld categories or reaching a target neuron count. Any remaining holds must name the missing evidence and a concrete reason for deferral.
+
+Existing accepted/withheld clusters may be inspected as competitors or controls when relevant. This does not authorize automatic merges, splits, relabeling, rerunning Kilosort or adopting a new preprocessing mask. If such an intervention is needed, propose a bounded experiment and preserve the originals. Use the November 30 plateau audit as diagnostic context; hardware-rail interpretation remains unresolved without original ADC/conversion metadata.
+
+### Deferred preservation and other scope
+
+**W18 preservation/handoff follows this curation checkpoint.** Preserve both frozen v1 and any subsequently accepted revision, corrected tables, separate sharing ZIP/PDF, plateau audit and held-review evidence. Identify the destination and verify copied artifacts before claiming backup completion. Routine preservation safeguards continue throughout; deferring W18 does not authorize deletion or overwrite. Git commit/push alone is not a backup of ignored results.
+
+The existing sharing reports remain valid presentations of v1; see the [report/package guide](../README.md#reports-and-sharing). They do not yet include the held-cluster follow-up. Stimulation recordings, other extra recordings and unrelated analysis remain separate scope.
 
 ## Implementation references and boundaries
 
