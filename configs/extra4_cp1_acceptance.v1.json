@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-08",
+  "status": "cp1_passed_no_sorting",
+  "summary": {
+    "state": "cp1_passed_no_sorting",
+    "config": "configs/extra4_shank0_cp2_native.proposed.json",
+    "config_sha256": "d19ad96927eb489412340591d493eead020dba2136875702a346e81eafa8b255",
+    "reader_windows": 5,
+    "checks": [
+      {
+        "device": "cpu",
+        "batch": 0,
+        "shape": [
+          511,
+          60122
+        ],
+        "sign_center_car_exact": true,
+        "highpass_signed_scale_equivalence_exact": true
+      },
+      {
+        "device": "cpu",
+        "batch": 16,
+        "shape": [
+          511,
+          60122
+        ],
+        "sign_center_car_exact": true,
+        "highpass_signed_scale_equivalence_exact": true
+      },
+      {
+        "device": "cpu",
+        "batch": 49,
+        "shape": [
+          511,
+          60122
+        ],
+        "sign_center_car_exact": true,
+        "highpass_signed_scale_equivalence_exact": true
+      },
+      {
+        "device": "cuda",
+        "batch": 0,
+        "shape": [
+          511,
+          60122
+        ],
+        "sign_center_car_exact": true,
+        "highpass_signed_scale_equivalence_exact": true
+      },
+      {
+        "device": "cuda",
+        "batch": 16,
+        "shape": [
+          511,
+          60122
+        ],
+        "sign_center_car_exact": true,
+        "highpass_signed_scale_equivalence_exact": true
+      },
+      {
+        "device": "cuda",
+        "batch": 49,
+        "shape": [
+          511,
+          60122
+        ],
+        "sign_center_car_exact": true,
+        "highpass_signed_scale_equivalence_exact": true
+      }
+    ],
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "preflight_only_launch_rejected": true,
+    "binary_and_probe_unchanged": true,
+    "dtype": "int16",
+    "scale": 0.6103515625,
+    "invert_sign": true,
+    "effective_input_uv_per_count": -0.6103515625,
+    "excluded_source": 1921,
+    "excluded_binary": 481,
+    "sorter_fs": 10000,
+    "physical_fs": 10080,
+    "clock_override_explicit": true,
+    "full_recording_counts_verified_in_prior_conversion_audit": true,
+    "historical_settings_changes": {
+      "scale": [
+        1000000,
+        0.6103515625
+      ]
+    },
+    "historical_invocation_changes": {
+      "data_dtype": [
+        "float32",
+        "int16"
+      ],
+      "invert_sign": [
+        false,
+        true
+      ]
+    },
+    "limitation": "Reader/CAR/highpass CPU and GPU validation; no full whitening, drift, clustering or sorting run.",
+    "script_sha256": "f6fe4ee61f22ff3f504256586fe97fc88e128a6feda6d95060afaf61a6a5b857"
+  },
+  "report": "results/extra4_shank0/cp1-native-preflight01/index.html",
+  "manifest_sha256": "728095d7e64059c91beb7711065fe79d0126acfc4cb6692a0667889ce8cc6a40",
+  "runner_tests_passed": 4,
+  "test_script_sha256": "24d96636ee721d906092731ef08883a431b9a26d3972471e849964add776140c"
+}

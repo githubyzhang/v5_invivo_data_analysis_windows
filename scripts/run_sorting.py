@@ -35,29 +35,54 @@ def validate_geometry(config, probe, mapping):
     np.testing.assert_array_equal(probe['chanMap'],np.arange(n))
     np.testing.assert_array_equal(probe['kcoords'],np.full(n,s))
     assert probe['n_chan']==n
+    ids=channel_ids()[s];order=config.get('channel_order','historical_spatial')
+    if order=='historical_spatial':indices=np.arange(n);origin=0
+    elif order=='package_source_ascending':indices=np.argsort(ids);origin=350*s
+    else:raise ValueError('Unknown channel ordering')
     for field,expected in [('binary_channel',np.arange(n)),('shank_zero_based',np.full(n,s)),
-                           ('original_channel_id',channel_ids()[s]),('x_um',np.arange(n)%4*30),('y_um',np.arange(n)//4*30)]:
+                           ('original_channel_id',ids[indices]),('x_um',(indices%4)*30+origin),('y_um',(indices//4)*30)]:
         np.testing.assert_array_equal(mapping[field],expected)
     np.testing.assert_array_equal(probe['xc'],mapping['x_um']);np.testing.assert_array_equal(probe['yc'],mapping['y_um'])
     return np.delete(np.arange(n),bad)
 
 
-def prepare(config_path):
+def validate_native(config, geometry, mapping, settings):
+    """Bind native count interpretation to the verified package export contract."""
+    if config['data_dtype']!='int16':return
+    if config.get('channel_order')!='package_source_ascending':raise ValueError('Native int16 requires package source order')
+    meta=read(ROOT/config['export_metadata_path']);c=meta['contract']
+    if not meta['export_complete']:raise ValueError('Incomplete package export')
+    s=config['shank_zero_based'];bundle=next(b for b in c['bundles'] if b['name']==f'shank-{s+1}')
+    for key,value in [('dtype','<i2'),('units','ADC counts'),('count_offset',0),('adc_bits',12),('adc_range_v',1.0),('signed_gain',-400.0),('adc_offset_v',0.0)]:
+        if c[key]!=value:raise ValueError('Unsupported native calibration: '+key)
+    if c['source_shape'][1]!=config['samples'] or c['fs']!=config['physical_fs_hz']:raise ValueError('Export time-axis mismatch')
+    if (ROOT/config['binary_path']).resolve()!=(ROOT/config['export_metadata_path']).parent/(bundle['name']+'.bin'):raise ValueError('Binary/bundle mismatch')
+    np.testing.assert_array_equal(mapping['original_channel_id'],bundle['source_channel_indices'])
+    for key in ['chanMap','xc','yc','kcoords','n_chan']:np.testing.assert_array_equal(geometry[key],bundle['probe'][key])
+    actual=mapping['original_channel_id'][config['excluded_binary_channels']].tolist()
+    if actual!=config['excluded_source_channels']:raise ValueError('Excluded source identity mismatch')
+    if settings['scale']!=0.6103515625 or settings['shift'] is not None or config['invert_sign'] is not True:
+        raise ValueError('Native count calibration requires positive uV/count scale, no shift, and one sign inversion')
+
+
+def prepare(config_path, preflight=False):
     config=read(config_path)
-    if config['schema']!='single-shank-sort-v1' or config['state']!='authorized_diagnostic_run':raise ValueError('Explicit run authorization record required')
+    allowed=['authorized_diagnostic_run']+(['preflight_only'] if preflight else [])
+    if config['schema']!='single-shank-sort-v1' or config['state'] not in allowed:raise ValueError('Explicit run authorization record required')
     output=(ROOT/config['output_path']).resolve()
     if output.exists() or not output.is_relative_to(ROOT/'results'):raise ValueError('Fresh project result directory required')
-    if config['samples']<=0 or config['data_dtype']!='float32':raise ValueError('Invalid input shape/dtype')
+    if config['samples']<=0 or config['data_dtype'] not in ('float32','int16'):raise ValueError('Invalid input shape/dtype')
     for name,digest in config['pinned_files'].items():
         if sha(ROOT/name)!=digest:raise ValueError(f'Changed input: {name}')
     binary=ROOT/config['binary_path']
-    if binary.stat().st_size!=config['samples']*config['binary_channels']*4:raise ValueError('Binary byte count mismatch')
+    if binary.stat().st_size!=config['samples']*config['binary_channels']*np.dtype(config['data_dtype']).itemsize:raise ValueError('Binary byte count mismatch')
     geometry=read(ROOT/config['probe_path'])
     mapping=np.genfromtxt(ROOT/config['mapping_path'],delimiter=',',names=True,dtype=int)
     active=validate_geometry(config,geometry,mapping)
     base=read(ROOT/config['settings_reference'])
     settings=copy.deepcopy(base['settings'])
     settings.update(config['settings_overrides'])
+    validate_native(config,geometry,mapping,settings)
     if any(k in settings for k in ['filename','data_dir','results_dir']):raise ValueError('Paths must be explicit runner arguments')
     if settings['n_chan_bin']!=config['binary_channels'] or settings['fs']!=config['nominal_fs_hz']:raise ValueError('Settings/input disagreement')
     versions={n:importlib.metadata.version(n) for n in config['expected_versions']}
@@ -73,7 +98,7 @@ def prepare(config_path):
 
 
 def run(config_path, preflight_output=None):
-    c,out,binary,geometry,active,info=prepare(config_path)
+    c,out,binary,geometry,active,info=prepare(config_path,preflight=preflight_output is not None)
     if preflight_output is not None:
         preflight_output=preflight_output.resolve()
         if preflight_output.exists() or not preflight_output.is_relative_to(ROOT/'results'):raise ValueError('Fresh preflight output required')
