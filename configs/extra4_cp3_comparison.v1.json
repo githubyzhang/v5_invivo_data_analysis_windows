@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-08",
+  "state": "cp3_review_complete_no_adoption",
+  "report": "results/extra4_shank0/cp3-comparison02/index.html",
+  "summary": {
+    "state": "comparison_computed_not_adopted",
+    "population": [
+      {
+        "run": "old",
+        "events": 38687,
+        "clusters": 58,
+        "interior_events": 38682,
+        "boundary_events": 5,
+        "core_events": 4,
+        "core_exposure_samples": 1603,
+        "interior_exposure_samples": 2999800,
+        "physical_fs": 10080
+      },
+      {
+        "run": "native",
+        "events": 39556,
+        "clusters": 59,
+        "interior_events": 39549,
+        "boundary_events": 7,
+        "core_events": 3,
+        "core_exposure_samples": 1603,
+        "interior_exposure_samples": 2999800,
+        "physical_fs": 10080
+      }
+    ],
+    "total_pairs": 3422,
+    "primary_pairs": 66,
+    "reciprocal_strong_pairs": 39,
+    "temporal_match_warning": "Population timing ignores cluster/spatial identity; pairwise matches are one-to-one within a pair but are not additive across pairs.",
+    "strength_rule": "Screen only: reciprocal best Dice, >=80% event overlap in both directions, raw waveform correlation >=0.9; not a neuron acceptance criterion.",
+    "waveform_method": "Common corrected ADC calibration; up to128 chronological-rank complete windows per mean, [-100,+100] samples, baseline median[-100,-31]; up to32 per quarter; compare [-20,+40] on nearest12 union-peak channels. No filtering/CAR; excluded source1921 omitted from peaks and compared channels.",
+    "isi_definition": "Adjacent sorted event differences <20 samples (2 nominal ms, 1.984 physical ms); descriptive count, not an inferred contamination estimator.",
+    "quality_definition": "Same fixed corrected/raw shank0 guards, proven identical to historical masks. Shared core>=256/512 unpadded flat channels; per-peak/nearest8 padded guards; annotation only. Generic 2048-channel coincidence assessment not recomputed.",
+    "input_hashes": {
+      "results\\extra4_shank0\\w7b-exclude248-01/output-manifest.json": "18c5a3c28cbe8b56d2a8411eaed2676c64fdd12ba72fc36965ec927494057a84",
+      "results\\extra4_shank0\\cp2-native-int16-01/output-manifest.json": "823472a6b8b2b3ef1d05f29c80630c4be6ca9d8386121d916d373d56f54fc525"
+    },
+    "binary_sha256": "a9c5039853fb2101f0dc84385a69d588da106275455a4cc5be074a47ac3da1a1",
+    "script_sha256": "23850be831233367b9b557cf59773bd4544a23da55f8d1c97681932d4a3bc421"
+  },
+  "validation": {
+    "random_matching_cases_vs_independent_dynamic_program": 100,
+    "all_117_clusters_accounted": true,
+    "all_3422_pair_counts_bounded_and_monotone": true,
+    "independent_raw_mean_replays": 3,
+    "input_and_both_sort_output_hashes_unchanged": true,
+    "native47_subgroups": {
+      "old46_only": 866,
+      "old47_only": 180,
+      "both": 0,
+      "neither": 22
+    },
+    "script_sha256": "8ef4d5a67a6dab1a4e0ced39becdc7a18c2c32b708a8683bc1df0dd52a1fa846"
+  },
+  "native47_subgroups": {
+    "old46_only": 866,
+    "old47_only": 180,
+    "both": 0,
+    "neither": 22
+  },
+  "manifest_sha256": "b20d2dc0ef73fb5aff72c5602c948199903ad7030e1d1edb1b9a6bb2bccd69a2",
+  "scripts_sha256": {
+    "compare_cp3_native.py": "23850be831233367b9b557cf59773bd4544a23da55f8d1c97681932d4a3bc421",
+    "report_cp3_native.py": "851d419ef0be6bb40eb60e7093ad6fbde7f8f0d1e7eccf25756e56aa61dd6a8c",
+    "validate_cp3_native.py": "8ef4d5a67a6dab1a4e0ced39becdc7a18c2c32b708a8683bc1df0dd52a1fa846"
+  },
+  "findings_sha256": "01c46baddcc270968684df82a20cfdc1c4cfffd3b124057d910c80dcd08d8a7b"
+}
