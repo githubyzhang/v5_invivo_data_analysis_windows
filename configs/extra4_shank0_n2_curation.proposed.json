@@ -1,0 +1,28 @@
+{
+  "state": "proposed_not_adopted",
+  "run_id": "n2-native-10080-01",
+  "putative_cluster_ids": [
+    6,
+    7,
+    11,
+    32,
+    33,
+    38,
+    41,
+    48,
+    49
+  ],
+  "analysis_interval_samples_half_open": [
+    100,
+    2999900
+  ],
+  "exposure_samples": 2999800,
+  "fs_hz": 10080,
+  "exposure_seconds": 297.5992063492063,
+  "original_subset_events": 18122,
+  "proposed_retained_events": 18121,
+  "boundary_events_omitted": 1,
+  "other_quality_handling": "Retain corrected raw guard/shared-core/short-ISI annotations; no additional event or time censoring. Generic detector coincidence unavailable. Flagged events are not guaranteed neuronal.",
+  "no_merges_or_splits_applied": true,
+  "original_sort_labels_unchanged": true
+}

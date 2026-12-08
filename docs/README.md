@@ -20,7 +20,8 @@ The [roadmap](development/roadmap.md#agreed-production-sequence) owns the agreed
 
 | Reference | Scope |
 | --- | --- |
-| [N1 production setup](development/rounds/2026-12-08-09-n1-native-production-setup.md) | Four validated 10,080-Hz preflight-only configurations; production sorting and curation still pending |
+| [N2 shank0 review](development/rounds/2026-12-08-10-n2-shank0-production-curation.md) | Fresh production sort, all 56 cluster proposals, nine-candidate subset and policy pending acceptance |
+| [N1 production setup](development/rounds/2026-12-08-09-n1-native-production-setup.md) | Four validated 10,080-Hz preflight-only configurations; each requires a separately authorized run configuration |
 | [Conversion acceptance](development/rounds/2026-12-08-01-conversion-v2-acceptance.md) and [corrected quality review](development/rounds/2026-12-08-02-corrected-recording-quality.md) | Verified native-int16 preparation and persistent raw quality issues |
 | [CP1 integration](development/rounds/2026-12-08-04-cp1-native-int16-preflight.md) and [CP2 sort](development/rounds/2026-12-08-05-cp2-native-int16-sort.md) | Native shank0 engineering/comparison run at historical 10,000 Hz; not the new 10,080-Hz production run |
 | [CP3 comparison](development/rounds/2026-12-08-06-cp3-historical-native-comparison.md) and [CP4 focused review](development/rounds/2026-12-08-07-cp4-focused-native-review.md) | Correspondence and curation proposals; original run-qualified identities remain essential |
