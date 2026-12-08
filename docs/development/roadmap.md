@@ -1,8 +1,14 @@
 # Windows Kilosort4 roadmap
 
-Updated: 2026-12-08. This is the single current tracker. **Next: N3 fresh shank1 production sorting and curation**, followed by native-int16 sorting and curation of each shank, then one joint four-shank sort. The user accepted this sequence and confirmed **10,080 Hz** as the physical and new production sorting rate.
+Updated: 2026-12-08. This is the single current tracker. **Next: reconcile Bombcell/review policy, then N3 with the validated signed-scale runner**, followed by native-int16 sorting and curation of each shank, then one joint four-shank sort. The user accepted this sequence and confirmed **10,080 Hz** as the physical and new production sorting rate.
 
-Latest round: [N2 shank0 production curation](rounds/2026-12-08-10-n2-shank0-production-curation.md), [report](../../results/extra4_shank0/n2-curation02/index.html), [56-cluster ledger](../reviews/2026-12-08-n2-shank0-proposals.csv). Fresh 10,080-Hz sorting and full-cluster proposals are complete: **9 putative candidates, 39 holds, 8 withheld**. Subset and boundary/annotation policy await explicit acceptance. [N1 preflight](rounds/2026-12-08-09-n1-native-production-setup.md) governs the remaining prepared inputs/configurations.
+Latest round: [N2P corrected-polarity sort](rounds/2026-12-08-13-n2p-corrected-polarity-sort.md), [comparison](../../results/extra4_shank0/n2p-comparison02/index.html). Runtime-guarded signed scale is validated. Fresh shank0 has exactly the same 39,325 event times, 56 cluster assignments and 18 good / 38 MUA labels as N2; templates/PC features/saved preprocessing reverse sign. Review evidence remains applicable, without automatic acceptance.
+
+Prior audit: [native-input polarity](rounds/2026-12-08-12-native-input-polarity-audit.md), [runtime receipt](../../results/extra4_shank0/n2-polarity-audit03/audit.json). Converter output is correct; installed Kilosort 4.1.7 drops `invert_sign` in the post-drift detection reader. Saved N2 preprocessing confirms the unintended polarity. The integration correction and fresh comparison are now completed in N2P; the original audit remains preserved evidence.
+
+Previous follow-up: [N2 Bombcell trial](rounds/2026-12-08-11-n2-bombcell-trial.md), [comparison report](../../results/extra4_shank0/n2-bombcell02/comparison02/index.html). All 56 clusters classified; polarity-aligned trial gives 5 GOOD / 32 MUA / 18 NOISE / 1 NON-SOMA, with calibration, low-count and refractory-uncertainty caveats. No scientific adoption.
+
+Production review: [N2 shank0 production curation](rounds/2026-12-08-10-n2-shank0-production-curation.md), [report](../../results/extra4_shank0/n2-curation02/index.html), [56-cluster ledger](../reviews/2026-12-08-n2-shank0-proposals.csv). Fresh 10,080-Hz sorting and full-cluster proposals are complete: **9 putative candidates, 39 holds, 8 withheld**. Subset and boundary/annotation policy await explicit acceptance. [N1 preflight](rounds/2026-12-08-09-n1-native-production-setup.md) governs the remaining prepared inputs/configurations.
 
 ## Current state and decisions
 
@@ -43,7 +49,7 @@ Do not add unit counts from alternative runs or pool their detections. Source el
 
 ## Execution boundaries and references
 
-N1 and N2 are complete; N3 is next. Remaining prepared configurations reject sorting until separately authorized run configurations are recorded. Shank0 production sorting is complete; no native subset or exposure policy has been accepted. Source exclusions are reviewed per shank, using corrected-data evidence; there is no universal clipping-percentage rule or automatic exclusion of the same binary index elsewhere. Historical source1921 exclusion maps from old shank0 binary248 to native481. Existing time masks are evidence/proposals for new subsets, not automatically adopted policy.
+N1 and N2 proposals are complete. The authorized Bombcell trial and polarity audit are complete. N2P corrected and validated signed-scale handling and reran shank0 with exact event/cluster equivalence. Reconcile remaining classification-policy decisions before N3; create new signed-scale configurations rather than launching the preserved N1 positive-scale preparations. Remaining prepared configurations reject sorting until separately authorized run configurations are recorded. Shank0 production sorting is complete; no native subset or exposure policy has been accepted. Source exclusions are reviewed per shank, using corrected-data evidence; there is no universal clipping-percentage rule or automatic exclusion of the same binary index elsewhere. Historical source1921 exclusion maps from old shank0 binary248 to native481. Existing time masks are evidence/proposals for new subsets, not automatically adopted policy.
 
 Keep original sample indices and binary width intact when omitting electrodes. No new interpolation, zero filling or destructive preprocessing is adopted. N1 reconciled sorter/reporting clocks and prepared tested native helpers; N2 validated its report adapter against the production output; J1 must verify joint behavior rather than assuming that shank IDs alone isolate processing.
 
@@ -56,7 +62,9 @@ HR1/HR2 and the collaborator survey remain historical assessments. The former HR
 
 W18 preservation/handoff follows the new final-release checkpoint. Routine preservation continues throughout: Git does not back up ignored recordings/results. Verify destination and copied artifacts before claiming backup completion. Preserve historical v1, conversion/comparison evidence and both native workflows. Sharing artifacts remain historical; [report/package guide](../README.md#reports-and-sharing).
 
-Scope remains extra_4. Extra_5/6, stimulation analysis, SpikeInterface adoption, cross-recording matching and biological synchrony conclusions remain deferred.
+Deferred user discussion: native-int16 export suitability, calibration metadata and comparison with centered counts/calibrated float32; no format change authorized or made.
+
+Scope remains extra_4. Extra_5/6, stimulation analysis, broader SpikeInterface adoption, cross-recording matching and biological synchrony conclusions remain deferred.
 
 ## Historical checkpoints
 

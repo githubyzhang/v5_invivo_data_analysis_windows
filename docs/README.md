@@ -20,6 +20,9 @@ The [roadmap](development/roadmap.md#agreed-production-sequence) owns the agreed
 
 | Reference | Scope |
 | --- | --- |
+| [N2P correction and rerun](development/rounds/2026-12-08-13-n2p-corrected-polarity-sort.md) | Validated signed-scale path; exact event/cluster equivalence with N2, corrected waveform polarity |
+| [Native polarity audit](development/rounds/2026-12-08-12-native-input-polarity-audit.md) | Correct package export; confirmed Kilosort post-drift sign propagation defect; correction/rerun gate |
+| [N2 Bombcell trial](development/rounds/2026-12-08-11-n2-bombcell-trial.md) | All 56 clusters compared; diagnostic labels and integration caveats, no adoption |
 | [N2 shank0 review](development/rounds/2026-12-08-10-n2-shank0-production-curation.md) | Fresh production sort, all 56 cluster proposals, nine-candidate subset and policy pending acceptance |
 | [N1 production setup](development/rounds/2026-12-08-09-n1-native-production-setup.md) | Four validated 10,080-Hz preflight-only configurations; each requires a separately authorized run configuration |
 | [Conversion acceptance](development/rounds/2026-12-08-01-conversion-v2-acceptance.md) and [corrected quality review](development/rounds/2026-12-08-02-corrected-recording-quality.md) | Verified native-int16 preparation and persistent raw quality issues |

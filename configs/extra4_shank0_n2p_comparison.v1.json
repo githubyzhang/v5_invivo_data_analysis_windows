@@ -1,0 +1,21 @@
+{
+  "state": "corrected_sort_validated_no_subset_adoption",
+  "run": "n2p-signed-scale-01",
+  "comparator": "n2-native-10080-01",
+  "report": "results/extra4_shank0/n2p-comparison02/index.html",
+  "result": "Exact same events, cluster assignments, amplitudes and automatic labels; exact sign reversal of templates, PC features and saved preprocessing.",
+  "pinned_files": {
+    "scripts/run_native_signed.py": "e926f67e7e4163e3692ddb564734f06c7857b442a734a009f685b6eb8bf9e0f5",
+    "scripts/native_signed_reader.py": "c446d0bf6afb39e762876b7126965f859e092444fb51e40d98768073eaa28ffd",
+    "scripts/compare_n2p_signed.py": "3c7d947651579e6fbed3b73b006a4941eaab9f34c87408a3a2602081ec36c19f",
+    "scripts/validate_n2p_exact.py": "2b23b770449569e7fb63cc7bc7e9b9d202084f5084ac152b72021e0140e1ad6f",
+    "tests/test_native_signed_reader.py": "52a4a4ac4fd7f2cb98d2addf9fc416f080576aa6303b02324c4348ae30e7cd99",
+    "configs/extra4_shank0_n2p_signed.json": "f2a2ffff1ddb2bae776694e565f0f18f1bba9aaef254878592b0792829863292",
+    "results/extra4_shank0/n2p-comparison02/manifest.json": "e50ca501bc5b6d46801776ca02ce34f3524a6ec497f3434306f22e9981ffb8f9",
+    "results/extra4_shank0/n2p-signed-scale-01/output-manifest.json": "6d68bc6202c761f29e092a3e1b05f4ca6ca3a2b11629b2c77720aff332a31726",
+    "results/extra4_shank0/n2-native-10080-01/output-manifest.json": "5e5aea6b5a71bf7bf8f354459fca0a1e8823cae499b54d2468cec6a6879ba7d7",
+    "results/extra4_shank0/n2p-exact-validation01.json": "f9e1a0ceebd9094b340b8865247cbee47c4b930de0c05ce8df11867691091b74",
+    "results/n2p-regression.log": "67acdb678defa4385a11911f8fd2367c95b65be3023053c89e61349481f86cee"
+  },
+  "deferred_discussion": "Native-int16 suitability: ADC count representation versus centered counts and calibrated float32."
+}

@@ -1,0 +1,44 @@
+{
+  "state": "diagnostic_comparison_not_adopted",
+  "package": "bombcell",
+  "version": "0.94",
+  "date": "2026-12-08",
+  "n2_commit": "d040b4d",
+  "report": "results/extra4_shank0/n2-bombcell02/comparison02/index.html",
+  "counts": {
+    "GOOD": 5,
+    "MUA": 32,
+    "NOISE": 18,
+    "NON-SOMA": 1
+  },
+  "good_clusters": [
+    7,
+    11,
+    30,
+    32,
+    33
+  ],
+  "polarity_adjustment": "Second disposable sorter-input copy templates multiplied by -1; original outputs unchanged; mechanism follow-up pending.",
+  "pinned_files": {
+    "scripts/run_n2_bombcell.py": "2f646791a8cbb3ccc5e8245619b3869de7ac6f18b7e91e96de5935f8cf698b3d",
+    "scripts/review_n2_bombcell.py": "e924bd13c1813437f2d7b5fb99867548e453dabf68954f7a392708f85e09b1b2",
+    "docs/reviews/2026-12-08-n2-bombcell-comparison.csv": "3af1a8c499c071f464049a8f505ae31a2f21616b2829f36540e18d579e36fca9",
+    "results/extra4_shank0/n2-bombcell01/manifest.json": "d3ba5d9c1bb318ed7de1e10265f59bf264bae4bbe0005cc4c38313fe0e354db0",
+    "results/extra4_shank0/n2-bombcell02/manifest.json": "51844d2fd76347ccfe9f203b68c163ed128c2c0d46a67d90fa9fd4f28fb67ca4",
+    "results/extra4_shank0/n2-native-10080-01/output-manifest.json": "5e5aea6b5a71bf7bf8f354459fca0a1e8823cae499b54d2468cec6a6879ba7d7"
+  },
+  "validation": {
+    "state": "passed",
+    "clusters": 56,
+    "events": 39325,
+    "all_finite_waveform_correlations_positive": true,
+    "classification_replay": 56,
+    "excluded_binary481_absent": true,
+    "fs": 10080,
+    "spatial_decay_disabled_by_package": true,
+    "low_count_metric_skips": 12,
+    "package_sources_unmodified": true,
+    "independent_raw_peak_waveform_replays": 53,
+    "independent_computed_SNR_and_amplitude_replays": 44
+  }
+}
