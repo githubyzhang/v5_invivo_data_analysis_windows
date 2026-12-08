@@ -1,8 +1,8 @@
 # Windows Kilosort4 roadmap
 
-Updated: 2026-12-08. This is the single current tracker. **Next: N1 production setup**, followed by native-int16 sorting and curation of each shank, then one joint four-shank sort. The user accepted this sequence and confirmed **10,080 Hz** as the physical and new production sorting rate.
+Updated: 2026-12-08. This is the single current tracker. **Next: N2 fresh shank0 production sorting and curation**, followed by native-int16 sorting and curation of each shank, then one joint four-shank sort. The user accepted this sequence and confirmed **10,080 Hz** as the physical and new production sorting rate.
 
-Latest documentation round: [agreed native production plan and cleanup](rounds/2026-12-08-08-native-production-plan-and-cleanup.md). Latest scientific evidence: [CP4 focused review](rounds/2026-12-08-07-cp4-focused-native-review.md), [report](../../results/extra4_shank0/cp4-focused01/index.html), [12-row proposals](../reviews/2026-12-08-cp4-native-proposals.csv).
+Latest setup round: [N1 production preflight](rounds/2026-12-08-09-n1-native-production-setup.md), [report](../../results/extra4/n1-production-preflight01/index.html). Four 10,080-Hz preflight-only configurations validated; no production sorts launched. Latest documentation round: [agreed native production plan and cleanup](rounds/2026-12-08-08-native-production-plan-and-cleanup.md). Latest scientific evidence: [CP4 focused review](rounds/2026-12-08-07-cp4-focused-native-review.md), [report](../../results/extra4_shank0/cp4-focused01/index.html), [12-row proposals](../reviews/2026-12-08-cp4-native-proposals.csv).
 
 ## Current state and decisions
 
@@ -17,11 +17,11 @@ Plan acceptance is not scientific subset/policy acceptance. Original runs, label
 
 ## Agreed production sequence
 
-**Milestone 1: reviewed native-int16 extra_4 release from four independent shank sorts.** All new production sorts use 10,080 Hz. N1 must establish new explicit configurations; historical/CP2 configs remain frozen at their original rate. Shank0 receives a fresh production sort, and its cluster IDs must be rematched before reusing CP4 evidence.
+**Milestone 1: reviewed native-int16 extra_4 release from four independent shank sorts.** All new production sorts use 10,080 Hz. N1 established new explicit preflight-only configurations; historical/CP2 configs remain frozen at their original rate. Shank0 receives a fresh production sort, and its cluster IDs must be rematched before reusing CP4 evidence.
 
 | Round | Work | Reviewable outcome |
 | --- | --- | --- |
-| N1 — Production setup | Pin native-int16 input/calibration, mapping, 10,080-Hz settings, runtime and per-shank source-identified exclusions. Audit downstream time/rate assumptions and quality annotation compatibility. | Validated production specification and fresh destinations; no silent reuse of historical 10,000-Hz defaults. |
+| N1 — Complete: production setup | Pin native-int16 input/calibration, mapping, 10,080-Hz settings, runtime and per-shank source-identified exclusions. Audit downstream time/rate assumptions and quality annotation compatibility. | Validated production specification and fresh destinations; no silent reuse of historical 10,000-Hz defaults. |
 | N2 — Shank0 sort and curation | Fresh production sort; review every cluster and targeted counterparts of CP4 populations. | Complete decision/reason/evidence ledger, any justified merge/split proposals, subset and exposure-policy proposal. |
 | N3 — Shank1 sort and curation | Sort and review every cluster; use historical evidence as context. | Same per-shank deliverables. |
 | N4 — Shank2 sort and curation | Sort with validated source-identified exclusions; review all clusters and changed populations. | Same per-shank deliverables. |
@@ -43,9 +43,9 @@ Do not add unit counts from alternative runs or pool their detections. Source el
 
 ## Execution boundaries and references
 
-N1 is next; this documentation round does not launch sorting or change runtime configurations. Source exclusions are reviewed per shank, using corrected-data evidence; there is no universal clipping-percentage rule or automatic exclusion of the same binary index elsewhere. Historical source1921 exclusion maps from old shank0 binary248 to native481. Existing time masks are evidence/proposals for new subsets, not automatically adopted policy.
+N1 is complete; N2 is next. The prepared configurations reject sorting until separately authorized run configurations are recorded. No production sort or native subset acceptance has occurred. Source exclusions are reviewed per shank, using corrected-data evidence; there is no universal clipping-percentage rule or automatic exclusion of the same binary index elsewhere. Historical source1921 exclusion maps from old shank0 binary248 to native481. Existing time masks are evidence/proposals for new subsets, not automatically adopted policy.
 
-Keep original sample indices and binary width intact when omitting electrodes. No new interpolation, zero filling or destructive preprocessing is adopted. N1 must reconcile sorter and reporting clocks; J1 must verify joint behavior rather than assuming that shank IDs alone isolate processing.
+Keep original sample indices and binary width intact when omitting electrodes. No new interpolation, zero filling or destructive preprocessing is adopted. N1 reconciled sorter/reporting clocks and prepared tested native helpers; N2 must validate its report adapter; J1 must verify joint behavior rather than assuming that shank IDs alone isolate processing.
 
 [Windows quality reference](../WINDOWS_QUALITY.md) owns scoped scientific contracts; [Windows setup](windows-setup.md) owns environments/storage; [viewer guide](viewers.md) identifies historical launcher targets. The [Windows custom-detector guide](../CUSTOM_PIPELINE_WINDOWS.md) owns the independent Mac pipeline and sidecar semantics. Preserve full-2,048-channel coincidence definitions when projecting annotations onto shanks.
 

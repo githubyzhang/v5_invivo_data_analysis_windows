@@ -1,0 +1,251 @@
+{
+  "state": "validated_preflight_not_sorted",
+  "report": "results/extra4/n1-production-preflight01/index.html",
+  "manifest_sha256": "6a31702a3df2ec0e28ddd13b43f0072c9426af7eb7394368e796130d954082a7",
+  "summary": {
+    "state": "n1_preflight_complete_no_sorting",
+    "sorter_fs_hz": 10080,
+    "physical_fs_hz": 10080,
+    "shanks": [
+      {
+        "shank": 0,
+        "config": "configs/extra4_shank0_n2_native.proposed.json",
+        "config_sha256": "fc5a4d1d30e76b25985a38ebe4ed8cc6f1927e735fe9944db5caf8d475171d7d",
+        "active_channels": 511,
+        "excluded_source_channels": [
+          1921
+        ],
+        "excluded_binary_channels": [
+          481
+        ],
+        "settings_changes": {
+          "fs": [
+            10000,
+            10080
+          ],
+          "scale": [
+            1000000,
+            0.6103515625
+          ]
+        },
+        "samples": 3000000,
+        "duration_seconds": 297.6190476190476,
+        "production_path": "results/extra4_shank0/n2-native-10080-01",
+        "output_not_created": true,
+        "shared_core_samples": 1603
+      },
+      {
+        "shank": 1,
+        "config": "configs/extra4_shank1_n3_native.proposed.json",
+        "config_sha256": "6d5933c0b2358a0925d7a77aeedafce4c6e6a5cdbc73aac46736f8c5ec57d671",
+        "active_channels": 512,
+        "excluded_source_channels": [],
+        "excluded_binary_channels": [],
+        "settings_changes": {
+          "fs": [
+            10000,
+            10080
+          ],
+          "scale": [
+            1000000,
+            0.6103515625
+          ]
+        },
+        "samples": 3000000,
+        "duration_seconds": 297.6190476190476,
+        "production_path": "results/extra4_shank1/n3-native-10080-01",
+        "output_not_created": true,
+        "shared_core_samples": 0
+      },
+      {
+        "shank": 2,
+        "config": "configs/extra4_shank2_n4_native.proposed.json",
+        "config_sha256": "0f97cc6d5f6dbe33f54934256a651f2635e0b31575eb302dcd5e1ce37d9b77c0",
+        "active_channels": 510,
+        "excluded_source_channels": [
+          872,
+          353
+        ],
+        "excluded_binary_channels": [
+          216,
+          81
+        ],
+        "settings_changes": {
+          "fs": [
+            10000,
+            10080
+          ],
+          "scale": [
+            1000000,
+            0.6103515625
+          ]
+        },
+        "samples": 3000000,
+        "duration_seconds": 297.6190476190476,
+        "production_path": "results/extra4_shank2/n4-native-10080-01",
+        "output_not_created": true,
+        "shared_core_samples": 820
+      },
+      {
+        "shank": 3,
+        "config": "configs/extra4_shank3_n5_native.proposed.json",
+        "config_sha256": "13d5c2a7e0a1556164edef867b60954c2829eefa7aa60f271204b25f53c464cc",
+        "active_channels": 511,
+        "excluded_source_channels": [
+          2045
+        ],
+        "excluded_binary_channels": [
+          509
+        ],
+        "settings_changes": {
+          "fs": [
+            10000,
+            10080
+          ],
+          "scale": [
+            1000000,
+            0.6103515625
+          ]
+        },
+        "samples": 3000000,
+        "duration_seconds": 297.6190476190476,
+        "production_path": "results/extra4_shank3/n5-native-10080-01",
+        "output_not_created": true,
+        "shared_core_samples": 72005
+      }
+    ],
+    "reader_windows": 20,
+    "raw_waveform_replays": 12,
+    "cpu_cuda_checks": [
+      {
+        "shank": 0,
+        "device": "cpu",
+        "batch": 0,
+        "active_channels": 511,
+        "calibration_highpass_equivalence_exact": true
+      },
+      {
+        "shank": 0,
+        "device": "cpu",
+        "batch": 49,
+        "active_channels": 511,
+        "calibration_highpass_equivalence_exact": true
+      },
+      {
+        "shank": 0,
+        "device": "cuda",
+        "batch": 0,
+        "active_channels": 511,
+        "calibration_highpass_equivalence_exact": true
+      },
+      {
+        "shank": 0,
+        "device": "cuda",
+        "batch": 49,
+        "active_channels": 511,
+        "calibration_highpass_equivalence_exact": true
+      },
+      {
+        "shank": 1,
+        "device": "cpu",
+        "batch": 0,
+        "active_channels": 512,
+        "calibration_highpass_equivalence_exact": true
+      },
+      {
+        "shank": 1,
+        "device": "cpu",
+        "batch": 49,
+        "active_channels": 512,
+        "calibration_highpass_equivalence_exact": true
+      },
+      {
+        "shank": 1,
+        "device": "cuda",
+        "batch": 0,
+        "active_channels": 512,
+        "calibration_highpass_equivalence_exact": true
+      },
+      {
+        "shank": 1,
+        "device": "cuda",
+        "batch": 49,
+        "active_channels": 512,
+        "calibration_highpass_equivalence_exact": true
+      },
+      {
+        "shank": 2,
+        "device": "cpu",
+        "batch": 0,
+        "active_channels": 510,
+        "calibration_highpass_equivalence_exact": true
+      },
+      {
+        "shank": 2,
+        "device": "cpu",
+        "batch": 49,
+        "active_channels": 510,
+        "calibration_highpass_equivalence_exact": true
+      },
+      {
+        "shank": 2,
+        "device": "cuda",
+        "batch": 0,
+        "active_channels": 510,
+        "calibration_highpass_equivalence_exact": true
+      },
+      {
+        "shank": 2,
+        "device": "cuda",
+        "batch": 49,
+        "active_channels": 510,
+        "calibration_highpass_equivalence_exact": true
+      },
+      {
+        "shank": 3,
+        "device": "cpu",
+        "batch": 0,
+        "active_channels": 511,
+        "calibration_highpass_equivalence_exact": true
+      },
+      {
+        "shank": 3,
+        "device": "cpu",
+        "batch": 49,
+        "active_channels": 511,
+        "calibration_highpass_equivalence_exact": true
+      },
+      {
+        "shank": 3,
+        "device": "cuda",
+        "batch": 0,
+        "active_channels": 511,
+        "calibration_highpass_equivalence_exact": true
+      },
+      {
+        "shank": 3,
+        "device": "cuda",
+        "batch": 49,
+        "active_channels": 511,
+        "calibration_highpass_equivalence_exact": true
+      }
+    ],
+    "corrected_guard_channel_checks": 2048,
+    "final_second_bin_samples": 6240,
+    "final_second_bin_seconds": 0.6190476190476191,
+    "generic_coincidence": "unavailable_for_native_production; historical float16/10000-Hz detector warnings are not silently reused",
+    "quality_policy": "annotation only; raw flat minimum10 samples, guard padding500 samples retained from audited definition (49.603ms); shared core >=256 of512 raw channels; no temporal censoring adopted",
+    "boundary_policy": "201-sample complete waveform windows; [100,N-100), descriptive context filter only, no production event exclusion adopted",
+    "fixed_sample_settings": "batch_size60000, nt61, nt0min20 remain unchanged; physical durations change with fs. highpass300Hz and duplicate_spike_ms0.25 retain physical definitions.",
+    "disk_free_bytes": 2217785847808,
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "script_sha256": "0f4e92788eba42a09eb7cb5def8e1b926c9247d08a0b2f5a076edd8f285a5a95",
+    "limitations": "Reader/calibration/filtering and config preflight only; full whitening/drift/clustering not exercised. Historical baseline/curation scripts are not native-compatible; N2 must use production helpers and validate its report adapter. Joint runner remains J1."
+  },
+  "quality_input_hashes": {
+    "results/extra4/corrected-quality01/summary.json": "95db05d259a08f4251cf7f31ab2ad992719cf0a89ed43e73d597c03efd7d8503",
+    "results/extra4/corrected-quality01/channels.csv": "cb0ad5a6b066ef232c7d55f0cb68cf411a59adcd1aca5d24fc6a1b8721ab18cb",
+    "results/extra4/corrected-quality01/flat_intervals.csv": "7ec3030916daa41da278dc0a27797e581c632ae9acb996a39b074c41838b67e4",
+    "results/extra4/corrected-quality01/concurrency.npz": "6ccb3f3a79a07dc6b53f4f28e5cdbee0a1a44a78edc72b5176da12323254bec6"
+  }
+}

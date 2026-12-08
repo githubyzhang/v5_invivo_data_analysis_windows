@@ -1,0 +1,55 @@
+{
+  "schema": "single-shank-sort-v1",
+  "state": "preflight_only",
+  "authorization": "N1 production setup authorized; sorting belongs to the subsequent shank round.",
+  "recording": "extra_4",
+  "shank_zero_based": 0,
+  "run_id": "n2-native-10080-01",
+  "output_path": "results/extra4_shank0/n2-native-10080-01",
+  "binary_path": "data/conversion-v2-extra4-01/kilosort-int16/shank-1.bin",
+  "probe_path": "data/conversion-v2-extra4-01/kilosort-int16/shank-1.probe.json",
+  "mapping_path": "results/extra4/n1-production-preflight01/shank0_channel_map.csv",
+  "samples": 3000000,
+  "binary_channels": 512,
+  "data_dtype": "int16",
+  "nominal_fs_hz": 10080,
+  "physical_fs_hz": 10080,
+  "settings_reference": "results/extra4_shank0/w7b-exclude248-01/run_contract.json",
+  "settings_overrides": {
+    "fs": 10080,
+    "scale": 0.6103515625
+  },
+  "excluded_binary_channels": [
+    481
+  ],
+  "do_CAR": true,
+  "invert_sign": true,
+  "save_preprocessed_copy": true,
+  "expected_versions": {
+    "kilosort": "4.1.7",
+    "torch": "2.11.0+cu128",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "faiss-cpu": "1.13.2"
+  },
+  "sorter_source_sha256": "cc9f1224ad49abad7a5f1d81c39b16d27169b76086781d2c0da328287c7be40a",
+  "seed_policy": "Kilosort internally sets NumPy/Torch/CUDA seeds to 1 after preprocessing; cluster_init_seed=5. No extra deterministic-algorithm override.",
+  "pinned_files": {
+    "data/conversion-v2-extra4-01/kilosort-int16/shank-1.bin": "a9c5039853fb2101f0dc84385a69d588da106275455a4cc5be074a47ac3da1a1",
+    "data/conversion-v2-extra4-01/kilosort-int16/shank-1.probe.json": "685456cb973b4bb1694f39c3cabc7bfab66bc6ac3900dee3d09e6365bc8a169c",
+    "data/conversion-v2-extra4-01/kilosort-int16/export.json": "d6582d56a759888296426151307a342bf249df2485ec26e951a8e7925f66e3ed",
+    "results/extra4/n1-production-preflight01/shank0_channel_map.csv": "1d3708dbea2662fb340c642e8535fb09487c60abda8e73ab3baa666def3397f9",
+    "results/extra4_shank0/w7b-exclude248-01/run_contract.json": "ea2e7538579a337a686a0ece19d1f4371f5363638881e1de2bfcd73ddf735dbf",
+    "scripts/run_sorting.py": "4762a89c28e939f9e1b293d28f87ca69ab6a4ed19e38578ddb9777d3cafaaab3",
+    "scripts/shank_input.py": "1615c358f888dca7ec8c48dc18570e291b0842632e2e27dfd3af3e6d518d2cdd",
+    "scripts/native_production.py": "3855103aa2a0729bb732498b36ee0e6cc88313b2829829368bcdd3be92b1f8c9",
+    ".venv/Lib/site-packages/kilosort/io.py": "470a28c3a72fd2b553002a7b5419e667533dee88984316c13ab0a2236867b9a0",
+    ".venv/Lib/site-packages/kilosort/preprocessing.py": "2329b288ae068361a937632a53461e6cceeb27e30191337e9b9a0fa7404d763d"
+  },
+  "scientific_scope": "Native production preparation, not scientific subset adoption; full original sample axis; no time masking.",
+  "channel_order": "package_source_ascending",
+  "excluded_source_channels": [
+    1921
+  ],
+  "export_metadata_path": "data/conversion-v2-extra4-01/kilosort-int16/export.json"
+}

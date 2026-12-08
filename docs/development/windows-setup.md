@@ -6,7 +6,7 @@ The inherited [Mac setup](setup.md) is historical; do not execute its dependency
 
 ## Native-input workflow and historical commands
 
-New production uses native-int16 ADC-count exports and the user-confirmed 10,080-Hz rate; see the [current sequence](roadmap.md#agreed-production-sequence). CP2 used 10,000 Hz for historical comparison. Do not edit its config or replay its existing output destination to start production; N1 prepares new explicit configurations and audits downstream time assumptions.
+New production uses native-int16 ADC-count exports and the user-confirmed 10,080-Hz rate; see the [current sequence](roadmap.md#agreed-production-sequence). CP2 used 10,000 Hz for historical comparison. Do not edit its config or replay its existing output destination to start production; [N1](rounds/2026-12-08-09-n1-native-production-setup.md) prepared four new preflight-only configurations and audited downstream time assumptions. Its report records validated inputs and the remaining native report-adapter work.
 
 The isolated `.venv-conversion-v2` contains the tested conversion package 2.0.0; root `.venv` remains the sorter environment. [Conversion acceptance](rounds/2026-12-08-01-conversion-v2-acceptance.md) owns versions, commands and validation. Exports are under `data/conversion-v2-extra4-01/kilosort-int16/`; `export.json` and matching probe files own source ordering and calibration. Package shank1 corresponds to project shank0. ADC counts are not input-referred volts; [CP1 integration](rounds/2026-12-08-04-cp1-native-int16-preflight.md) records reader scaling/polarity validation.
 
