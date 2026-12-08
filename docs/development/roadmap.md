@@ -45,6 +45,8 @@ Release requires complete cluster accounting, explicit subset/policy acceptance,
 
 ## Next work
 
+User-directed next sequence: [CP1–CP3 historical-versus-native-int16 comparison](rounds/2026-12-08-03-controlled-conversion-comparison-plan.md): validate package int16 integration → one fresh shank0 sort → compare with the frozen historical result. Native lossless int16 is the intended future sorter input. No float32 bridge or planned old-input reruns; the precision-only question may remain unanswered. Preserve source1921 exclusion through identity translation, validate reader scale/polarity and record all workflow differences. Planning only; no sorting launched.
+
 The user prioritized finishing extra_4 curation through held-cluster review on 2026-12-02. **Conversion validation and corrected-input quality/sorting design now take priority. Retain survey responses as historical assessments; resume HR3 only after input validity and the comparison plan are settled**, using the existing selected runs and the [frozen all-cluster ledger](../reviews/2026-11-24-w17-four-shank-ledger.csv). HR labels identify this follow-up sequence without renumbering W18's already documented preservation task. This is a work plan, not acceptance of additional units or policies.
 
 ### Held-cluster review sequence
