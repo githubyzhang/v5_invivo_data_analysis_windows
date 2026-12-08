@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-08",
+  "state": "diagnostic_only_no_adoption",
+  "report": "results/extra4/corrected-quality01/index.html",
+  "summary": {
+    "status": "passed_diagnostic_only",
+    "channels": 2048,
+    "samples_per_channel": 3000000,
+    "physical_fs": 10080,
+    "flat_minimum_samples": 10,
+    "padding_each_side_samples": 500,
+    "shared_threshold": 256,
+    "shared_population_per_shank": 512,
+    "totals": {
+      "zero_samples": 62722563,
+      "adc4095_samples": 0,
+      "old_flat_samples": 61394751,
+      "raw_flat_samples": 61394656,
+      "float16_only_flat_samples": 95,
+      "old_guard_samples": 73553647,
+      "raw_guard_samples": 73544552,
+      "float16_only_guard_samples": 9095,
+      "raw_zero_flat_samples": 61363201,
+      "raw_nonzero_flat_samples": 31455,
+      "raw_nonzero_runs": 3014,
+      "old_nonzero_runs": 3023
+    },
+    "shanks": [
+      {
+        "shank": 0,
+        "old_core_samples": 1603,
+        "raw_core_samples": 1603,
+        "old_only_core_samples": 0,
+        "raw_only_core_samples": 0,
+        "raw_peak_flat_channels": 451,
+        "raw_peak_zero_flat_channels": 451,
+        "raw_core_episodes": 9
+      },
+      {
+        "shank": 1,
+        "old_core_samples": 0,
+        "raw_core_samples": 0,
+        "old_only_core_samples": 0,
+        "raw_only_core_samples": 0,
+        "raw_peak_flat_channels": 119,
+        "raw_peak_zero_flat_channels": 119,
+        "raw_core_episodes": 0
+      },
+      {
+        "shank": 2,
+        "old_core_samples": 820,
+        "raw_core_samples": 820,
+        "old_only_core_samples": 0,
+        "raw_only_core_samples": 0,
+        "raw_peak_flat_channels": 267,
+        "raw_peak_zero_flat_channels": 267,
+        "raw_core_episodes": 2
+      },
+      {
+        "shank": 3,
+        "old_core_samples": 72005,
+        "raw_core_samples": 72005,
+        "old_only_core_samples": 0,
+        "raw_only_core_samples": 0,
+        "raw_peak_flat_channels": 511,
+        "raw_peak_zero_flat_channels": 511,
+        "raw_core_episodes": 77
+      }
+    ],
+    "hashes_unchanged": {
+      "data/conversion-v2-extra4-01/kilosort-int16/shank-1.bin": "a9c5039853fb2101f0dc84385a69d588da106275455a4cc5be074a47ac3da1a1",
+      "data/conversion-v2-extra4-01/kilosort-int16/shank-2.bin": "d1ddf391cb6c43e9bee0cd6f177e90d2bee19d0825236c669060ddb30263a359",
+      "data/conversion-v2-extra4-01/kilosort-int16/shank-3.bin": "79989bacd9517eec59748bb79d2c5c9c8957f78e1ba5064199973c556ca4582d",
+      "data/conversion-v2-extra4-01/kilosort-int16/shank-4.bin": "17c5056e0f46cce8d70e5c97d330238895e16925867f99598e74e24cf28af323"
+    },
+    "historical_flat_and_zero_counts_match_all_channels": true,
+    "historical_w14_guard_counts_match": true,
+    "historical_shank3_core_reproduced": true,
+    "old_reconstruction_basis": "Prior full comparison proved old == float16(raw/4096/-400) for every value; current export hashes match that audit.",
+    "corrected_voltage_basis": "Prior full comparison proved float32 preserves all ADC code distinctions; exact-run masks on raw counts equal corrected float32 masks.",
+    "no_sorting_or_exclusions_adopted": true,
+    "script_sha256": "099ee38173123f043558470665e51f3839c40788e18edcbab41ffe8b01f55eb6",
+    "elapsed_seconds": 169.2099959999323
+  },
+  "review": {
+    "focus_channels": [
+      {
+        "shank": 0,
+        "source_channel": 1921,
+        "old_binary": 248,
+        "new_binary": 481,
+        "zero_percent": 60.9167,
+        "old_guard_percent": 79.7529,
+        "raw_guard_percent": 79.7529,
+        "longest_raw_plateau_seconds": 1.905556
+      },
+      {
+        "shank": 2,
+        "source_channel": 353,
+        "old_binary": 148,
+        "new_binary": 81,
+        "zero_percent": 90.2095,
+        "old_guard_percent": 91.986,
+        "raw_guard_percent": 91.986,
+        "longest_raw_plateau_seconds": 44.889087
+      },
+      {
+        "shank": 2,
+        "source_channel": 872,
+        "old_binary": 54,
+        "new_binary": 216,
+        "zero_percent": 49.7517,
+        "old_guard_percent": 52.5713,
+        "raw_guard_percent": 52.5713,
+        "longest_raw_plateau_seconds": 17.970635
+      },
+      {
+        "shank": 3,
+        "source_channel": 2045,
+        "old_binary": 259,
+        "new_binary": 509,
+        "zero_percent": 47.0856,
+        "old_guard_percent": 49.5838,
+        "raw_guard_percent": 49.5838,
+        "longest_raw_plateau_seconds": 14.465079
+      }
+    ],
+    "shank_summary": [
+      {
+        "shank": 0,
+        "old_core_seconds": 0.159028,
+        "raw_core_seconds": 0.159028,
+        "changed_core_samples": 0,
+        "raw_peak_flat": 451,
+        "raw_guard_over_1pct": 1,
+        "raw_guard_over_10pct": 1
+      },
+      {
+        "shank": 1,
+        "old_core_seconds": 0.0,
+        "raw_core_seconds": 0.0,
+        "changed_core_samples": 0,
+        "raw_peak_flat": 119,
+        "raw_guard_over_1pct": 0,
+        "raw_guard_over_10pct": 0
+      },
+      {
+        "shank": 2,
+        "old_core_seconds": 0.081349,
+        "raw_core_seconds": 0.081349,
+        "changed_core_samples": 0,
+        "raw_peak_flat": 267,
+        "raw_guard_over_1pct": 191,
+        "raw_guard_over_10pct": 4
+      },
+      {
+        "shank": 3,
+        "old_core_seconds": 7.143353,
+        "raw_core_seconds": 7.143353,
+        "changed_core_samples": 0,
+        "raw_peak_flat": 511,
+        "raw_guard_over_1pct": 484,
+        "raw_guard_over_10pct": 6
+      }
+    ],
+    "rounding_example": {
+      "shank": 2,
+      "source_channel": 102,
+      "start": 418557,
+      "stop": 418568,
+      "raw_unique_codes": 2
+    }
+  },
+  "manifest_sha256": "fade8281febae2ec3349c5f61b233232bf419b488c66b2ec0f295b65ee259417",
+  "report_script_sha256": "dedd03a5bdddd10161369821f61babf497f620d76c739b7f6327cdbb0815536d",
+  "validation": {
+    "all_interval_concurrency_arrays_independently_rebuilt": true,
+    "direct_raw_old_new_hdf5_windows": [
+      {
+        "source_channel": 1921,
+        "start": 994301,
+        "stop": 1013549,
+        "old_and_new_exact": true
+      },
+      {
+        "source_channel": 353,
+        "start": 2547498,
+        "stop": 3000000,
+        "old_and_new_exact": true
+      },
+      {
+        "source_channel": 872,
+        "start": 2175871,
+        "stop": 2357055,
+        "old_and_new_exact": true
+      },
+      {
+        "source_channel": 2045,
+        "start": 1234335,
+        "stop": 1380183,
+        "old_and_new_exact": true
+      },
+      {
+        "source_channel": 102,
+        "start": 994382,
+        "stop": 1009194,
+        "old_and_new_exact": true
+      }
+    ],
+    "report_links_valid": true,
+    "figures_visually_reviewed": true
+  }
+}

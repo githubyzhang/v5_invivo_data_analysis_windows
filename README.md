@@ -2,6 +2,8 @@
 
 This is the single Windows project root for Kilosort4 sorting and downstream activity analysis. The Mac custom detector runs alongside it as a separate candidate-detection and quality-annotation pipeline; its defaults are not Kilosort defaults.
 
+**2026-12-08 input-quality update:** previous extra_4 results used float16-derived input. The [raw-conversion audit](docs/development/rounds/2026-12-08-01-conversion-v2-acceptance.md) tests corrected conversion; prior reports and surveys are preserved historical evidence pending corrected-input reassessment.
+
 Start with the [roadmap](docs/development/roadmap.md) for current status, pending decisions and the agreed next rounds. The [documentation map](docs/README.md) distinguishes active references from preserved history.
 
 | Need | Reference |

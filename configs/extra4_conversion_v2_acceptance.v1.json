@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "status": "conversion_validation_passed_not_sorting_or_scientific_adoption",
+  "report": "results/extra4/conversion-v2-audit01/index.html",
+  "round": "docs/development/rounds/2026-12-08-01-conversion-v2-acceptance.md",
+  "package_feedback": "docs/reviews/2026-12-08-converter-v2-package-feedback.md",
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "versions": {
+      "cnea-v5-data-conversion": "2.0.0",
+      "numpy": "2.5.5",
+      "h5py": "3.16.0"
+    },
+    "package_files": {
+      "cli.py": "00364be2d6edd461dd7971719b26763154d99af1ee56ae19c6054bc6bec9f18b",
+      "conversion.py": "afc839f7fa099d99b015fa285acc1499a697f8dfd691065aa0fde245af503a33",
+      "kilosort.py": "25fde20f295d28f123de24989fc5ce5444bff3297e9221957652ae345ff144f2",
+      "README.md": "9d0aba92fdac9841c95dcfe4ee466af95510a97c649201992ecd31787459a19b",
+      "validation.py": "98f09f15809da3618812cf226e28bc2e88f7182482a38ad45cb544d368e36963",
+      "__init__.py": "d639d94797e0d6c50b2a703dab813b88a3a3eac38526acacad42b26c15aaa9bb",
+      "__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279"
+    }
+  },
+  "settings": {
+    "voltage": {
+      "dataset": "signals",
+      "layout": "channels-samples",
+      "fs": 10080,
+      "adc_bits": 12,
+      "adc_range_v": 1.0,
+      "gain": -400.0,
+      "input_referred": true,
+      "offset": 0.0,
+      "channel_start": 0,
+      "channel_stop": 2048,
+      "output_dtype": "float32",
+      "compression": "lzf",
+      "block_channels": 2048,
+      "block_samples": 1000
+    },
+    "kilosort": {
+      "array": "in-vivo",
+      "split_shanks": true,
+      "fs": 10080,
+      "adc_range_v": 1.0,
+      "gain": -400.0,
+      "offset": 0.0,
+      "block_samples": 1000
+    },
+    "offset_basis": "Explicit zero-offset comparison; bounded source sample exactly matched historical float16 formula; no baseline subtraction",
+    "sample_rate_basis": "Project physical sampling rate 10080 Hz; no resampling"
+  },
+  "source_files": {
+    "C:\\DATA\\cnea_data\\invivo\\26-11-06\\0192\\extra_4.h5": {
+      "size": 24576142664,
+      "mtime_ns": 1793998032000000000,
+      "sha256": "0eaa44e365c33ba96eea9fb4fe830612bda7d6e7965de444897d356d09706b03"
+    },
+    "C:\\DATA\\cnea_data\\invivo\\26-11-06\\0192\\extra_4_signals.h5": {
+      "size": 12313887776,
+      "mtime_ns": 1794326724860000000,
+      "sha256": "3bedaa51bca65205dcc81e25ef48f249c9f1ea34346f4cfd7327e26269bd9755"
+    }
+  },
+  "sources_unchanged": true,
+  "comparison": {
+    "samples_per_channel": 3000000,
+    "channels": 2048,
+    "values_compared": 6144000000,
+    "raw_code_min": 0,
+    "raw_code_max": 3628,
+    "raw_unique_codes_observed": 3417,
+    "raw_code_mod4_hist": [
+      4630357735,
+      364031229,
+      486701712,
+      662909324
+    ],
+    "old_exact_float16_formula_mismatches": 0,
+    "old_rms_error_uv": 0.27244643612418684,
+    "old_max_abs_error_uv": 0.9155273437500346,
+    "float32_max_abs_error_uv": 0.00011175870905794083,
+    "input_adc_lsb_uv": 0.6103515625,
+    "all_4096_codes_float16_unique_levels": 2911,
+    "all_4096_codes_float32_unique_levels": 4096,
+    "raw_changing_adjacent_pairs": 5730553599,
+    "raw_changes_hidden_by_float16": 16335518,
+    "fraction_raw_changes_hidden": 0.0028506003334216436,
+    "old_equal_adjacent_pairs": 429779871,
+    "raw_equal_adjacent_pairs": 413444353,
+    "all_float32_values_exact_expected_cast": true,
+    "all_four_int16_binaries_equal_raw_counts": true,
+    "comparison_seconds": 387.29237250005826
+  },
+  "historical_shared_core": {
+    "interval_start": 994383,
+    "interval_stop_exclusive": 1011521,
+    "shank_zero_based": 3,
+    "source_channels": 512,
+    "minimum_equal_run_samples": 10,
+    "interval_is_historical_not_new_policy": true,
+    "old_flat_channel_sample_fraction": 0.9168744620871747,
+    "raw_flat_channel_sample_fraction": 0.9168744620871747,
+    "float16_only_flat_fraction": 0.0,
+    "raw_zero_channel_sample_fraction": 0.9203079870025674,
+    "raw_at4095_channel_sample_fraction": 0.0
+  },
+  "converted_output_sha256": {
+    "data/conversion-v2-extra4-01/extra_4_input_volts_float32.h5": "fc56629c97611f2946575f24c19884a89172785376aaebeb5fa457cdbb6bb8b5",
+    "data/conversion-v2-extra4-01/kilosort-int16/export.json": "d6582d56a759888296426151307a342bf249df2485ec26e951a8e7925f66e3ed",
+    "data/conversion-v2-extra4-01/kilosort-int16/shank-1.bin": "a9c5039853fb2101f0dc84385a69d588da106275455a4cc5be074a47ac3da1a1",
+    "data/conversion-v2-extra4-01/kilosort-int16/shank-1.probe.json": "685456cb973b4bb1694f39c3cabc7bfab66bc6ac3900dee3d09e6365bc8a169c",
+    "data/conversion-v2-extra4-01/kilosort-int16/shank-2.bin": "d1ddf391cb6c43e9bee0cd6f177e90d2bee19d0825236c669060ddb30263a359",
+    "data/conversion-v2-extra4-01/kilosort-int16/shank-2.probe.json": "68a9f3bd8b794e80570e374958307e91a82f343878b893873a1a9483e4eacd98",
+    "data/conversion-v2-extra4-01/kilosort-int16/shank-3.bin": "79989bacd9517eec59748bb79d2c5c9c8957f78e1ba5064199973c556ca4582d",
+    "data/conversion-v2-extra4-01/kilosort-int16/shank-3.probe.json": "9d312ede460ebe1d027ab98d3eda59dc9d2d20062562c0ffec0dd2aea6ab3b35",
+    "data/conversion-v2-extra4-01/kilosort-int16/shank-4.bin": "17c5056e0f46cce8d70e5c97d330238895e16925867f99598e74e24cf28af323",
+    "data/conversion-v2-extra4-01/kilosort-int16/shank-4.probe.json": "daa9894b48e4f441eef072b4acb1e2b6a048a24be786caac07bbce74190cd8bd"
+  },
+  "scripts_sha256": {
+    "scripts/audit_conversion_v2.py": "0855718bb65c39edcdf60467be3beecd39fe3f534d1daa353ad1f84816795f94",
+    "scripts/check_conversion_kilosort_reader.py": "50b956dbe6c5d3e0bdc432005814a90f09c83cf87eda523a0a90877cc8fc2413",
+    "scripts/report_conversion_v2.py": "91cda5e264304644d0a66e77819d3aaebc7ea1d20e08dd5c96db5db0fe4a6796"
+  },
+  "report_manifest_sha256": "4614317df7cea015a9537959b397f8c0a5f6c63172faaf81fd3369f7786e53d1",
+  "synthetic_checks_passed": 27,
+  "kilosort_reader_bundles_passed": 11,
+  "new_sorting_performed": false,
+  "original_release_modified": false
+}
