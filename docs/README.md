@@ -1,6 +1,6 @@
 # Documentation map and working convention
 
-Updated 2026-12-02. Start with the root README and the single current tracker, then read only the references relevant to the task. This project applies the supplied [documentation workflow](documentation-workflow.md) pragmatically.
+Updated 2026-12-08. Start with the root README and the single current tracker, then read only the references relevant to the task. This project applies the supplied [documentation workflow](documentation-workflow.md) pragmatically.
 
 ## Active references
 
@@ -14,14 +14,26 @@ Updated 2026-12-02. Start with the root README and the single current tracker, t
 | [Windows custom detector](CUSTOM_PIPELINE_WINDOWS.md) | Separate `.venv-detector` workflow and quality sidecar |
 | [Dated rounds](development/rounds/) | What changed, what was validated and what remained unresolved at that date |
 
+## Native-input evidence
+
+The [roadmap](development/roadmap.md#agreed-production-sequence) owns the agreed N1–N6 / J1–J4 schedule. Conversion and comparison validation do not constitute native production curation or acceptance.
+
+| Reference | Scope |
+| --- | --- |
+| [Conversion acceptance](development/rounds/2026-12-08-01-conversion-v2-acceptance.md) and [corrected quality review](development/rounds/2026-12-08-02-corrected-recording-quality.md) | Verified native-int16 preparation and persistent raw quality issues |
+| [CP1 integration](development/rounds/2026-12-08-04-cp1-native-int16-preflight.md) and [CP2 sort](development/rounds/2026-12-08-05-cp2-native-int16-sort.md) | Native shank0 engineering/comparison run at historical 10,000 Hz; not the new 10,080-Hz production run |
+| [CP3 comparison](development/rounds/2026-12-08-06-cp3-historical-native-comparison.md) and [CP4 focused review](development/rounds/2026-12-08-07-cp4-focused-native-review.md) | Correspondence and curation proposals; original run-qualified identities remain essential |
+
 ## Decisions and preserved evidence
+
+The following acceptance records govern the historical float16-derived v1 only. They are not automatically adopted for native-input runs.
 
 | Reference | Scope and interpretation |
 | --- | --- |
-| [W17 release metadata](../configs/extra4_release.v1.json) and [combined ledger](reviews/2026-11-24-w17-four-shank-ledger.csv) | Authoritative reviewed four-shank scientific v1: accepted identities, policies, all-cluster accounting and validation provenance. |
-| [Selected-run registry](../configs/extra4_working_runs.v1.json) | One adopted run per shank; alternative sorts are evidence, not populations to mix. |
+| [W17 release metadata](../configs/extra4_release.v1.json) and [combined ledger](reviews/2026-11-24-w17-four-shank-ledger.csv) | Authoritative historical reviewed four-shank scientific v1: accepted identities, policies, all-cluster accounting and validation provenance. |
+| [Selected-run registry](../configs/extra4_working_runs.v1.json) | One historical adopted run per shank; alternative sorts are evidence, not populations to mix. |
 | [W16D acceptance](../configs/extra4_shanks123_curated_v1.json) and [accepted ledger](reviews/2026-11-24-w16d-accepted-curation-ledger.csv) | Accepted shanks1-3 subsets and separately accepted exposure policy; supersedes earlier proposals without rewriting them. |
-| [W12 acceptance ledger](reviews/2026-11-24-w12-curation-ledger.csv) and [revision](../configs/extra4_shank0_curated_v1.json) | Current accepted shank0 subset. Acceptance fields supersede earlier wording retained in reasons. |
+| [W12 acceptance ledger](reviews/2026-11-24-w12-curation-ledger.csv) and [revision](../configs/extra4_shank0_curated_v1.json) | Historical accepted shank0 subset. Acceptance fields supersede earlier wording retained in reasons. |
 | [Adopted shank0 policy](../configs/extra4_shank0_analysis_policy.v1.json) | Accepted boundary/exposure and annotation policy; not automatic acceptance for other shanks |
 | [W13 release](../configs/extra4_shank0_release.v1.json) and [expansion procedure](development/extra4-expansion.md) | Hash-pinned checkpoint and procedure as of W13. Statements about future W14 work are historical; use the roadmap and W14 contract for subsequent implementation. Do not edit the pinned procedure. |
 | [W14 input/proposal metadata](../configs/extra4_remaining_shanks_w14.proposed.json) and [channel ledger](reviews/2026-11-24-w14-channel-proposals.csv) | Verified inputs and proposed channel decisions; a commit does not adopt exclusions |
@@ -33,9 +45,11 @@ Keep existing reference paths and frozen bytes intact. If a pinned reference bec
 
 ## Reports and sharing
 
+These artifacts describe preserved historical v1. They do not include native-int16 production or the later CP/HR assessments.
+
 | Artifact | Intended use and limits |
 | --- | --- |
-| [Revised W17 HTML](../results/extra4/w17-report-revision02/index.html) | Current detailed project presentation, including all 186 decisions. Its local links require the project artifacts. |
+| [Revised W17 HTML](../results/extra4/w17-report-revision02/index.html) | Historical v1 detailed presentation, including all 186 decisions; predates native-input reassessment. Its local links require the project artifacts. |
 | [Corrected unit workbook](../results/extra4/w17-report-revision02/units.xlsx) and [CSV](../results/extra4/w17-report-revision02/units.csv) | Consistent 32-field export for all 41 accepted units. Prefer these to the frozen release's original union-schema unit CSV. Correction affects presentation, not acceptance or event counts; [revision record](development/rounds/2026-11-24-16-w17-report-revision.md). |
 | [Eight-page summary PDF](../outputs/extra4-team-sharing-v1/extra4-team-summary.pdf) | Standalone team overview, methods, limitations and compact accepted-unit tables. |
 | [Sharing ZIP](../outputs/extra4-team-sharing-v1.zip) | Summary PDF, corrected workbook/CSV, all-cluster decisions and portable HTML/evidence. Extract the whole ZIP before using relative links. Does not contain the comprehensive PDF, raw recording or event-level release. |

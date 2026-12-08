@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-08",
+  "state": "review_complete_no_adoption",
+  "report": "results/extra4_shank0/cp4-focused01/index.html",
+  "native_run": "cp2-native-int16-01",
+  "historical_run": "w7b-exclude248-01",
+  "targets": [
+    0,
+    1,
+    2,
+    3,
+    10,
+    18,
+    19,
+    20,
+    21,
+    30,
+    47,
+    48
+  ],
+  "proposals": "docs/reviews/2026-12-08-cp4-native-proposals.csv",
+  "proposal_sha256": "45a5ed574735566e3ef36feacd95d10c3c532a8631b8564cf778c383d97fd4ed",
+  "manifest_sha256": "80f0ee2a5f514a4c549f39d672693c24c9bf01f8a310fffb06aceed798dcd261",
+  "validation": {
+    "state": "passed",
+    "cluster_labels_and_R_replayed_with_installed_refract": 12,
+    "short_interval_pairs_replayed": 119,
+    "group_event_accounting_checks": 9,
+    "raw_HDF5_independent_event_feature_replays": 74,
+    "saved_PC_values_and_physical_channel_mapping_verified": true,
+    "input_and_both_sort_manifests_unchanged": true,
+    "proposal_rows": 12,
+    "script_sha256": "79a80beb1dea37da5bb6690333cd33ff88902f180dbed5981addf1778f7bd21d"
+  },
+  "scripts_sha256": {
+    "review_cp4_native.py": "ff6c427922aa4f081786be8948ec82d4edf8902ef995b160ca06f17dd216ed2e",
+    "report_cp4_native.py": "5de7de664ff442c872015e63972511e3f1e7d97e8493db144cad3a986471a43b",
+    "validate_cp4_native.py": "79a80beb1dea37da5bb6690333cd33ff88902f180dbed5981addf1778f7bd21d"
+  },
+  "next_proposed": "Bounded native C47 split assessment, C18/C20 merge assessment and C3 short-event attribution before subset proposal; no intervention adopted."
+}

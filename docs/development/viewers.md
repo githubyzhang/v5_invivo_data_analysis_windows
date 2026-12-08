@@ -5,7 +5,9 @@ The three environments and Python runtime are local to this project; no sibling 
 
 DLL repair (2026-11-22): active FAISS is pinned to 1.13.2, which loads with Smart App Control enabled. Kilosort imports and offscreen GUI construction pass; original pilot provenance remains unchanged. See the [repair round](rounds/2026-11-22-03-windows-dll-repair.md).
 
-**Launcher target:** Phy opens the historical all-channel pilot copy, not the selected without-248 run or accepted W12 subset. Use the [W12 report](../../results/extra4_shank0/w12-curated-v1/index.html) for accepted derived results; no accepted-subset Phy launcher has been configured.
+**Historical launcher targets:** Neither root launcher selects native-int16 production. The Kilosort GUI launcher still supplies the float32 pilot input; do not use its defaults for N1 production. Native viewing/setup belongs to the new run configuration and must preserve the matching dtype, scaling, sample rate and mapping.
+
+**Phy launcher target:** Phy opens the historical all-channel pilot copy, not the selected without-248 run or accepted W12 subset. Use the [W12 report](../../results/extra4_shank0/w12-curated-v1/index.html) for accepted derived results; no accepted-subset Phy launcher has been configured.
 
 Phy opens `viewing/pilot01-playground`, copied from the worker's later viewer workspace, including its existing UI/cache state. Only its copied params.py data path was changed. Raw data come from `data/extra4_shank0_float32.bin`. Saved curation affects this working copy, never the frozen pilot. The old viewer tour uses historical clusters 34/35, 26/29, 37/58, 31/33 and 45/48; those IDs must not be interpreted as selected-run cluster IDs. Preserve explicit revision records before scientific adoption; automated good is not a confirmed neuron.
 
