@@ -1,0 +1,43 @@
+{
+  "state": "proposal_not_adopted",
+  "run": "results/extra4_shank0/n2p-signed-scale-01",
+  "report": "results/extra4_shank0/n2p-subgroups01/index.html",
+  "parents": [
+    13,
+    29,
+    30,
+    40,
+    45,
+    46
+  ],
+  "proposed_candidate_groups": [
+    "13-A",
+    "30-A",
+    "40-A"
+  ],
+  "candidate_events": 2371,
+  "existing_nine_candidates_unchanged": true,
+  "full_subgroup_bombcell_labels_computed": false,
+  "source_sha256": {
+    "results/extra4_shank0/n2p-subgroups01/provisional-membership.csv": "21f3794f43e8628e100ef6ce185c186eab5d48391d9d9b272af947d10a4b3c77",
+    "results/extra4_shank0/n2p-subgroups01/subgroup-metrics.csv": "9bbe02086b115d516ddb5fc4546e0ffdae9479864bc81fbcfae6a16a179e36f7",
+    "results/extra4_shank0/n2p-subgroups01/bombcell-refractory.csv": "06348dd868a5120272bf33e46df04fcde875f90d6e315fdb48666f84b710222b",
+    "results/extra4_shank0/n2p-subgroups01/independent-validation.json": "e682bb65c4ee1dc3fc3155bf36157e25d3e092890a1123fb2e4772f067e26aeb",
+    "docs/reviews/2026-12-08-n2p-subgroup-proposals.csv": "7cc71500e6e83f05f23a809d876b141db2ca8070a02779852ba74b8a547e6e1f",
+    "results/extra4_shank0/n2p-signed-scale-01/output-manifest.json": "6d68bc6202c761f29e092a3e1b05f4ca6ca3a2b11629b2c77720aff332a31726"
+  },
+  "report_manifest_sha256": "40ed1b7b9039689a7909ee92bb203444ea9e796bae8c09aa554acb9168cb4e07",
+  "script_sha256": {
+    "scripts/check_n2p_subgroup_refractory.py": "ecaf1b205ec155f260cc1aaa78e5941367f351f9c3eb55c040cb1a5911e7ea99",
+    "scripts/investigate_n2p_subgroups.py": "646aa466b10db256c017bc2bef01e12839fdfd8097bb44f0aaa27c46dc663197",
+    "scripts/report_n2p_subgroups.py": "63d93db601a9fd8b3975262585d90a1fe131bf28b713e2206c5954165cb74ac4",
+    "scripts/review_n2p_subgroup_details.py": "862340972f76920b3f51b807a3c89398d93687c1373bb704fd5e70967908f7fa",
+    "scripts/validate_n2p_subgroups.py": "666314d6cfa8123eecfca9467ed43979123768d6a72d44a5dc9972048da4274b"
+  },
+  "validation": {
+    "local_links_and_images": 31,
+    "ledger_rows": 12,
+    "events": 4467,
+    "state": "passed"
+  }
+}

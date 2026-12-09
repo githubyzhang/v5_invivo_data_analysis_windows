@@ -1,6 +1,6 @@
 # Documentation map and working convention
 
-Updated 2026-12-08. Start with the root README and the single current tracker, then read only the references relevant to the task. This project applies the supplied [documentation workflow](documentation-workflow.md) pragmatically.
+Updated 2026-12-09. Start with the root README and the single current tracker, then read only the references relevant to the task. This project applies the supplied [documentation workflow](documentation-workflow.md) pragmatically.
 
 ## Active references
 
@@ -9,6 +9,8 @@ Updated 2026-12-08. Start with the root README and the single current tracker, t
 | [Project README](../README.md) | Purpose, preservation boundaries and entry points |
 | [Roadmap](development/roadmap.md) | Current status, agreed future rounds and open decisions |
 | [Windows setup](development/windows-setup.md) | Root environments, storage, recovery and reproduction commands |
+| [Three-stage curation workflow](CURATION_WORKFLOW.md) | Agreed strategy, stage boundaries, comparison deliverables and preservation |
+| [Stage 3 manual curation protocol v1 — draft](CURATION_PROTOCOL_V1.md) | Proposed manual decision rules, bounded review, stopping criteria and audit records; approval pending |
 | [Windows quality reference](WINDOWS_QUALITY.md) | Kilosort review/output contracts, explicitly scoped by round |
 | [Windows viewers](development/viewers.md) | Launcher targets and viewer limitations |
 | [Windows custom detector](CUSTOM_PIPELINE_WINDOWS.md) | Separate `.venv-detector` workflow and quality sidecar |

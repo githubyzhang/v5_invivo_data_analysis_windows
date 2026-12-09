@@ -1,8 +1,12 @@
 # Windows Kilosort4 roadmap
 
-Updated: 2026-12-08. This is the single current tracker. **Next proposed: focused shank0 subgroup recovery, then candidate/policy decisions and N3 with the validated signed-scale runner**, followed by native-int16 sorting and curation of each shank, then one joint four-shank sort. The user accepted this sequence and confirmed **10,080 Hz** as the physical and new production sorting rate.
+Updated: 2026-12-09. This is the single current tracker. **Next: review and approve manual curation protocol v1 before further curation**, then reconcile shank0 under that protocol and proceed to N3 with the validated signed-scale runner, followed by native-int16 sorting and curation of each shank, then one joint four-shank sort. The user accepted this sequence and confirmed **10,080 Hz** as the physical and new production sorting rate.
 
-Latest round: [N2P curation reconciliation](rounds/2026-12-08-14-n2p-curation-reconciliation.md), [report](../../results/extra4_shank0/n2p-reconciliation01/index.html), [56-cluster ledger](../reviews/2026-12-08-n2p-reconciliation.csv). Proposed **9 putative candidates / 29 holds / 18 withheld whole clusters**. Ten prior holds have concordant manual/Bombcell refractory failures; withholding does not rule out recoverable neuronal subgroups. First proposed recovery pass: C13/C29/C30/C40/C45/C46. No subset, policy, merge or split adopted.
+Latest round: [Three-stage strategy and protocol draft](rounds/2026-12-09-01-curation-strategy-protocol.md). The user agreed to preserve **S1 Kilosort output, S2 automated Bombcell assessment, and S3 protocol-based manual curation** as distinct results. The strategy is recorded in the [three-stage workflow](../CURATION_WORKFLOW.md); the separate [Stage 3 manual protocol v1](../CURATION_PROTOCOL_V1.md) is a draft awaiting review. Further curation and subgroup adoption are paused at this review checkpoint; drafting does not adopt any labels, subset or analysis policy.
+
+Prior evidence: [N2P focused subgroup investigation](rounds/2026-12-08-15-n2p-focused-subgroups.md), [report](../../results/extra4_shank0/n2p-subgroups01/index.html), [12-group conditional ledger](../reviews/2026-12-08-n2p-subgroup-proposals.csv). All six requested parents investigated. **C13-A / C30-A / C40-A are proposed recoverable candidates (2,371 events)**, not accepted units. C29/C45 splits are not recommended for adoption; C46-B has unresolved C43 coincidence. Full subgroup Bombcell labels have not been computed; refractory-only remeasurement is complete. Original 56-parent proposals remain preserved pending an explicit derived-ledger decision.
+
+Previous round: [N2P curation reconciliation](rounds/2026-12-08-14-n2p-curation-reconciliation.md), [report](../../results/extra4_shank0/n2p-reconciliation01/index.html), [56-cluster ledger](../reviews/2026-12-08-n2p-reconciliation.csv). Proposed **9 putative candidates / 29 holds / 18 withheld whole clusters**. Ten prior holds have concordant manual/Bombcell refractory failures; withholding does not rule out recoverable neuronal subgroups. The subsequent focused investigation above now supplies conditional subgroup proposals. No subset, policy, merge or split adopted.
 
 Prior round: [N2P corrected-polarity sort](rounds/2026-12-08-13-n2p-corrected-polarity-sort.md), [comparison](../../results/extra4_shank0/n2p-comparison02/index.html). Runtime-guarded signed scale is validated. Fresh shank0 has exactly the same 39,325 event times, 56 cluster assignments and 18 good / 38 MUA labels as N2; templates/PC features/saved preprocessing reverse sign. Review evidence remains applicable, without automatic acceptance.
 
@@ -23,18 +27,30 @@ Production review: [N2 shank0 production curation](rounds/2026-12-08-10-n2-shank
 
 Plan acceptance is not scientific subset/policy acceptance. Original runs, labels, ledgers, surveys and manifests remain unchanged. Automated good labels do not establish neuron identity.
 
+## Three-stage endpoint and immediate checkpoints
+
+The [three-stage workflow](../CURATION_WORKFLOW.md) owns the agreed strategy and comparison deliverables. The separate [Stage 3 protocol draft](../CURATION_PROTOCOL_V1.md) owns manual decision rules, records and proposed stopping criteria. Each selected run will retain original Kilosort output, the configured automated Bombcell result, and a separately versioned manual result with lineage for any split/merge. The release goal is a reproducible comparison and complete dispositions, not a ground-truth neuron count or zero holds.
+
+| Checkpoint | Outcome |
+| --- | --- |
+| Protocol review — current | User reviews v1 rules, bounded follow-up budget, exception policy and completion criteria. No new curation while pending. |
+| Shank0 reconciliation after approval | Reuse existing evidence; apply the approved checklist retrospectively, document exceptions, and decide on subgroup proposals without silently accepting them. Recompute applicable metrics for any adopted derived assignments. |
+| N3 onward | Apply the fixed protocol prospectively, including S2 Bombcell and a bounded S3 review for each shank. |
+
+Protocol approval is separate from acceptance of a unit ledger or exposure policy. Shank0 informed protocol development; shank1 is the first prospective application. Unresolved clusters can remain at a completed checkpoint. No restart of completed investigations is implied.
+
 ## Agreed production sequence
 
-**Milestone 1: reviewed native-int16 extra_4 release from four independent shank sorts.** All new production sorts use 10,080 Hz. N1 established new explicit preflight-only configurations; historical/CP2 configs remain frozen at their original rate. Shank0 receives a fresh production sort, and its cluster IDs must be rematched before reusing CP4 evidence.
+**Milestone 1: native-int16 extra_4 release with three-stage results for four independent shank sorts.** All new production sorts use 10,080 Hz. N1 established new explicit preflight-only configurations; historical/CP2 configs remain frozen at their original rate. Shank0 receives a fresh production sort, and its cluster IDs must be rematched before reusing CP4 evidence.
 
 | Round | Work | Reviewable outcome |
 | --- | --- | --- |
 | N1 — Complete: production setup | Pin native-int16 input/calibration, mapping, 10,080-Hz settings, runtime and per-shank source-identified exclusions. Audit downstream time/rate assumptions and quality annotation compatibility. | Validated production specification and fresh destinations; no silent reuse of historical 10,000-Hz defaults. |
 | N2 — Complete: shank0 proposals | Fresh production sort; review every cluster and targeted counterparts of CP4 populations. | Complete decision/reason/evidence ledger, any justified merge/split proposals, subset and exposure-policy proposal. |
-| N3 — Shank1 sort and curation | Sort and review every cluster; use historical evidence as context. | Same per-shank deliverables. |
-| N4 — Shank2 sort and curation | Sort with validated source-identified exclusions; review all clusters and changed populations. | Same per-shank deliverables. |
-| N5 — Shank3 sort and curation | Sort and review every cluster, including persistent shared-loss episodes and usable exposure. | Same deliverables with explicit time-exclusion proposal and matching event/duration accounting. |
-| N6 — Individual-shank release | Record explicit subset/policy acceptance; build derived results, combined ledger/report and reproducibility checks. | Milestone 1 achieved; one selected native production run per shank, all clusters accounted for. |
+| N3 — Shank1 sort and curation | Fresh signed-scale sort, pinned Bombcell assessment and prospective manual protocol review. | S1/S2/S3 results, complete disposition ledger and exposure-policy proposal. |
+| N4 — Shank2 sort and curation | Sort with validated source-identified exclusions; apply the same three-stage protocol. | S1/S2/S3 results and complete dispositions. |
+| N5 — Shank3 sort and curation | Apply the three-stage protocol, including persistent shared-loss episodes and usable exposure. | Same deliverables with explicit time-exclusion proposal and matching event/duration accounting. |
+| N6 — Individual-shank release | Record explicit subset/policy acceptance; build derived results, combined S1/S2/S3 comparison, complete ledger/report and reproducibility checks. | Milestone 1 achieved; one selected native production run per shank, all clusters accounted for. |
 
 Each shank round may split into A (sorting/evidence) and B (curation/decisions). Complete curation means every cluster has a justified disposition and any remaining hold names the missing evidence; it does not require forcing all holds into accepted or rejected categories. Acceptance can be recorded per shank before N6; N6 reconciles it and publishes the combined versioned release.
 
@@ -44,14 +60,14 @@ Each shank round may split into A (sorting/evidence) and B (curation/decisions).
 | --- | --- | --- |
 | J1 — Joint-run preparation | Validate combined native binary, global geometry, shank identities, exclusions and resource requirements. Extend/validate the current 512-channel runner as needed. Inspect installed-sorter preprocessing, reference, whitening, drift and spatial-neighborhood behavior across shanks. | Validated joint configuration; explicit differences from independent sorting; fresh output path. |
 | J2 — Joint sorting and comparison | Run once at 10,080 Hz; compare against N6 using original sample indices and source-aligned waveforms. | Account for preserved, lost, new, split and combined populations; no automatic label transfer. |
-| J3 — Joint curation | Screen every joint cluster, with focused review of changed/ambiguous populations and possible cross-shank duplicates. | Full decision ledger and explicit subset/policy proposals. |
+| J3 — Joint curation | Apply the approved three-stage strategy, with an explicitly reviewed joint-run scope for cross-shank duplicate checks. | S1/S2/S3 results, full decision ledger and explicit subset/policy proposals. |
 | J4 — Workflow comparison and release choice | Compare isolation, stability, artifact exposure, recovery and resource cost; record the user's primary-result choice and accepted subset/policy. | Milestone 2 achieved: reviewed final comparison and versioned primary release. |
 
 Do not add unit counts from alternative runs or pool their detections. Source electrode IDs, not binary columns or repeated cluster numbers, establish mapping across formats. Review any cross-shank neuron-identity ambiguity explicitly.
 
 ## Execution boundaries and references
 
-N1 and N2 proposals are complete. The authorized Bombcell trial and polarity audit are complete. N2P corrected and validated signed-scale handling and reran shank0 with exact event/cluster equivalence. Reconciliation proposals are complete; review the proposed focused recovery and candidate/policy decisions before N3; create new signed-scale configurations rather than launching the preserved N1 positive-scale preparations. Remaining prepared configurations reject sorting until separately authorized run configurations are recorded. Shank0 production sorting is complete; no native subset or exposure policy has been accepted. Source exclusions are reviewed per shank, using corrected-data evidence; there is no universal clipping-percentage rule or automatic exclusion of the same binary index elsewhere. Historical source1921 exclusion maps from old shank0 binary248 to native481. Existing time masks are evidence/proposals for new subsets, not automatically adopted policy.
+N1 and N2 proposals are complete. The authorized Bombcell trial and polarity audit are complete. N2P corrected and validated signed-scale handling and reran shank0 with exact event/cluster equivalence. Reconciliation and focused recovery are complete as development evidence. Review and approve protocol v1 before further curation or subgroup adoption, then reconcile existing shank0 proposals before N3; create new signed-scale configurations rather than launching the preserved N1 positive-scale preparations. Remaining prepared configurations reject sorting until separately authorized run configurations are recorded. Shank0 production sorting is complete; no native subset or exposure policy has been accepted. Source exclusions are reviewed per shank, using corrected-data evidence; there is no universal clipping-percentage rule or automatic exclusion of the same binary index elsewhere. Historical source1921 exclusion maps from old shank0 binary248 to native481. Existing time masks are evidence/proposals for new subsets, not automatically adopted policy.
 
 Keep original sample indices and binary width intact when omitting electrodes. No new interpolation, zero filling or destructive preprocessing is adopted. N1 reconciled sorter/reporting clocks and prepared tested native helpers; N2 validated its report adapter against the production output; J1 must verify joint behavior rather than assuming that shank IDs alone isolate processing.
 

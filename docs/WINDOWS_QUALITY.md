@@ -1,5 +1,7 @@
 # Windows quality methods and output contracts
 
+Current strategy: [three-stage curation workflow](CURATION_WORKFLOW.md). Proposed Stage 3 decision rules: [manual curation protocol v1](CURATION_PROTOCOL_V1.md), drafted 2026-12-09 and awaiting approval. The round-scoped contracts below remain preserved methods; they do not automatically adopt the new protocol or any native subset.
+
 **Validated correction:** [N2P](development/rounds/2026-12-08-13-n2p-corrected-polarity-sort.md) uses signed scale −0.6103515625 with invert_sign=False and runtime guards at every reader construction. The fresh shank0 sort preserves exact N2 event membership and corrects waveform polarity. New native runs must use this versioned integration; original positive-scale preparations remain historical. Scientific subset/policy acceptance is still pending.
 
 **2026-12-08 polarity amendment:** The [end-to-end native input audit](development/rounds/2026-12-08-12-native-input-polarity-audit.md) confirms that installed Kilosort 4.1.7 drops `invert_sign` when rebuilding its post-drift reader. Prior direct-reader/config validation did not establish actual detection-path polarity. The converter preserves ADC counts correctly. Native production adoption is gated on corrected integration and a fresh shank0 comparison; frozen evidence remains unchanged.
