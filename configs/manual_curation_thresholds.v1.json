@@ -1,0 +1,73 @@
+{
+  "G1": {
+    "raw_amplitude_min_uv": 40,
+    "duration_us": [
+      100,
+      1150
+    ],
+    "duration_uncertain_margin_samples": 1,
+    "max_peaks": 2,
+    "max_troughs": 1,
+    "max_baseline_fraction": 0.3,
+    "max_second_peak_trough_ratio": 0.8,
+    "non_somatic_review_ratio": 0.8
+  },
+  "G4": {
+    "min_events_each_quarter": 20,
+    "min_centered_waveform_correlation": 0.9,
+    "max_anchor_amplitude_ratio": 2,
+    "max_local_centroid_separation_um": 30
+  },
+  "G5": {
+    "local_radius_um": 150,
+    "top_neighbors": 3,
+    "additional_centered_raw_correlation": 0.8,
+    "coincidence_tolerance_samples": 2,
+    "min_unique_coincident_events_each": 3,
+    "min_coincidence_fraction_either": 0.05,
+    "min_common_pc_channels": 3,
+    "min_events_each_for_silhouette": 50,
+    "max_balanced_events_each": 256,
+    "silhouette_support": 0.25,
+    "silhouette_review_below": 0.1,
+    "automatic_isolation_decision": false
+  },
+  "G6": {
+    "any_flag_requires_review": true,
+    "priority_peak_guard_fraction": 0.01,
+    "priority_peak_guard_events": 5,
+    "any_boundary_or_shared_core_is_priority": true,
+    "automatic_rejection_fraction": null
+  },
+  "G7": {
+    "min_two_component_refit_ARI": 0.95,
+    "max_fraction_posterior_below_09": 0.01,
+    "complete_event_accounting": true,
+    "stability_implies_neuron_identity": false
+  },
+  "schema": "manual-curation-thresholds-v1",
+  "state": "user_approved",
+  "approval_date": "2026-12-09",
+  "source_proposal": "configs/extra4_shank0_gate_thresholds.proposed.json",
+  "source_proposal_sha256": "93925aa431ba5f40f8b5376eb93f6422afed68d0134c7dafe8da3620d9602fbf",
+  "G2": {
+    "R_less_than": 0.2,
+    "Q_less_than": 0.2,
+    "both_required": true
+  },
+  "G3": {
+    "max_contamination": 0.1,
+    "confidence": 0.9,
+    "tauR_range_seconds": [
+      0.001,
+      0.01
+    ],
+    "tauC_seconds": 0.00025,
+    "status_values": {
+      "1": "pass",
+      "0": "uncertain",
+      "-1": "fail"
+    },
+    "reference_parameters": "results/extra4_shank0/n2-bombcell02/parameters-resolved.json"
+  }
+}

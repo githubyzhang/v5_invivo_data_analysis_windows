@@ -1,6 +1,6 @@
 # Three-stage curation workflow
 
-Date: 2026-12-09. **Agreed project strategy.** Scope: native-int16 extra_4, 10,080 Hz, initially independent shank sorts. This document defines the three result sets, their relationship, and the overall deliverable. The separate [Stage 3 manual curation protocol v1](CURATION_PROTOCOL_V1.md) defines the proposed review method and remains a draft awaiting approval. Agreement on this workflow does not approve that protocol or adopt scientific results.
+Date: 2026-12-09. **Agreed project strategy.** Scope: native-int16 extra_4, 10,080 Hz, initially independent shank sorts. This document defines the three result sets, their relationship, and the overall deliverable. The separate [Stage 3 manual curation protocol v1](CURATION_PROTOCOL_V1.md) defines the review method and was approved and frozen on 2026-12-09. Protocol approval and adoption of scientific results are separate decisions.
 
 ## 1. Objective and completion
 
@@ -34,6 +34,6 @@ Freeze the approved protocol, S1/S2/S3 metadata and final ledger. Later revision
 
 Finn prepares evidence and recommendations, recording AI assistance explicitly. The user approves the manual protocol and separately adopts scientific decisions and the exposure policy. Committing files does not imply scientific acceptance.
 
-Review the Stage 3 protocol before further curation. After approval, reconcile existing shank0 work retrospectively, preserving its original proposals, then apply the method prospectively to shank1. Existing exploratory groups are not automatically adopted. The [roadmap](development/roadmap.md) owns the current schedule; the [manual protocol](CURATION_PROTOCOL_V1.md) owns detailed review rules, metric interpretation, escalation limits and stopping criteria.
+Apply the approved Stage 3 protocol to existing shank0 work retrospectively, preserving its original proposals, then apply the method prospectively to shank1. Existing exploratory groups are not automatically adopted. The [roadmap](development/roadmap.md) owns the current schedule; the [manual protocol](CURATION_PROTOCOL_V1.md) owns detailed review rules, metric interpretation, escalation limits and stopping criteria.
 
 Each later shank and the joint-run comparison retain these three distinguishable stages. A different sorting run or Bombcell configuration is a separately identified result, not a silent replacement. The [Windows quality reference](WINDOWS_QUALITY.md) retains implementation contracts and earlier round-scoped methods.

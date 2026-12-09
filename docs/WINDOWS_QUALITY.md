@@ -1,6 +1,6 @@
 # Windows quality methods and output contracts
 
-Current strategy: [three-stage curation workflow](CURATION_WORKFLOW.md). Proposed Stage 3 decision rules: [manual curation protocol v1](CURATION_PROTOCOL_V1.md), drafted 2026-12-09 and awaiting approval. The round-scoped contracts below remain preserved methods; they do not automatically adopt the new protocol or any native subset.
+Current strategy: [three-stage curation workflow](CURATION_WORKFLOW.md). Frozen Stage 3 decision rules: [manual curation protocol v1](CURATION_PROTOCOL_V1.md), approved and frozen 2026-12-09. The round-scoped contracts below remain preserved methods; they do not automatically adopt the new protocol or any native subset.
 
 **Validated correction:** [N2P](development/rounds/2026-12-08-13-n2p-corrected-polarity-sort.md) uses signed scale −0.6103515625 with invert_sign=False and runtime guards at every reader construction. The fresh shank0 sort preserves exact N2 event membership and corrects waveform polarity. New native runs must use this versioned integration; original positive-scale preparations remain historical. Scientific subset/policy acceptance is still pending.
 

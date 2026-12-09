@@ -4,7 +4,7 @@ This is the single Windows project root for Kilosort4 sorting and downstream act
 
 **Production direction:** native-int16 extra_4 sorting and curation, shank by shank, then one joint four-shank comparison. The user confirmed 10,080 Hz for production. The [roadmap](docs/development/roadmap.md) owns the agreed rounds and current state. Historical float16-derived results and the 10,000-Hz native comparison remain preserved evidence; no native production subset is accepted yet.
 
-The agreed [three-stage workflow](docs/CURATION_WORKFLOW.md) preserves three distinct results: original Kilosort output, automated Bombcell assessment, and protocol-based manual curation. [Manual protocol v1](docs/CURATION_PROTOCOL_V1.md) is drafted for review; further curation awaits protocol approval.
+The agreed [three-stage workflow](docs/CURATION_WORKFLOW.md) preserves three distinct results: original Kilosort output, automated Bombcell assessment, and protocol-based manual curation. [Manual protocol v1](docs/CURATION_PROTOCOL_V1.md) is approved and frozen; shank0 reconciliation precedes prospective shank1 use. Unit acceptance remains separate.
 
 Start with the [roadmap](docs/development/roadmap.md) for current status, pending decisions and the agreed next rounds. The [documentation map](docs/README.md) distinguishes active references from preserved history.
 

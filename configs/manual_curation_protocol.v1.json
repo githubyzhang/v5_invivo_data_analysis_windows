@@ -1,0 +1,15 @@
+{
+  "schema": "manual-curation-protocol-freeze-v1",
+  "state": "user_approved_frozen",
+  "approval_date": "2026-12-09",
+  "authorization": "User agreed proposed thresholds and requested freeze protocol v1 and reconcile shank0 before shank1.",
+  "scope": "native-int16 extra_4; shank0 retrospective, shank1 prospective",
+  "hash_encoding": "UTF-8 text with LF newlines",
+  "files": {
+    "docs/CURATION_PROTOCOL_V1.md": "754fceb555a6a2083cd5e17d72a37769fbc5151c62ed87bad7148f44005acc64",
+    "configs/manual_curation_thresholds.v1.json": "eadac24ab108d5af25d5f6b31af1835ddb33c90e50c4bcde3deae183a6d904b4"
+  },
+  "scientific_subset_adopted": false,
+  "exposure_policy_adopted": false,
+  "changes_require_new_protocol_version": true
+}
