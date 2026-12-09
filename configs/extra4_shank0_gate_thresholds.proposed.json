@@ -1,0 +1,67 @@
+{
+  "state": "proposed_not_adopted",
+  "calibration_scope": "Retrospective shank0; previous manual proposals are not ground truth; no sensitivity/specificity estimated.",
+  "G1": {
+    "raw_amplitude_min_uv": 40,
+    "duration_us": [
+      100,
+      1150
+    ],
+    "duration_uncertain_margin_samples": 1,
+    "max_peaks": 2,
+    "max_troughs": 1,
+    "max_baseline_fraction": 0.3,
+    "max_second_peak_trough_ratio": 0.8,
+    "non_somatic_review_ratio": 0.8
+  },
+  "G4": {
+    "min_events_each_quarter": 20,
+    "min_centered_waveform_correlation": 0.9,
+    "max_anchor_amplitude_ratio": 2,
+    "max_local_centroid_separation_um": 30
+  },
+  "G5": {
+    "local_radius_um": 150,
+    "top_neighbors": 3,
+    "additional_centered_raw_correlation": 0.8,
+    "coincidence_tolerance_samples": 2,
+    "min_unique_coincident_events_each": 3,
+    "min_coincidence_fraction_either": 0.05,
+    "min_common_pc_channels": 3,
+    "min_events_each_for_silhouette": 50,
+    "max_balanced_events_each": 256,
+    "silhouette_support": 0.25,
+    "silhouette_review_below": 0.1,
+    "automatic_isolation_decision": false
+  },
+  "G6": {
+    "any_flag_requires_review": true,
+    "priority_peak_guard_fraction": 0.01,
+    "priority_peak_guard_events": 5,
+    "any_boundary_or_shared_core_is_priority": true,
+    "automatic_rejection_fraction": null
+  },
+  "G7": {
+    "min_two_component_refit_ARI": 0.95,
+    "max_fraction_posterior_below_09": 0.01,
+    "complete_event_accounting": true,
+    "stability_implies_neuron_identity": false
+  },
+  "result_path": "results/extra4_shank0/gate-calibration02",
+  "source_pins": {
+    "results/extra4_shank0/n2-curation02/clusters.csv": "c8c41c634d675bb810e8917b59dc9247fb32d64186359f44da7538d8ab6e61ce",
+    "results/extra4_shank0/n2-curation02/quarters.csv": "341212a1ebfd04ffd55dcb193f1265978679f39fec08c5b3e483b0ff8c478119",
+    "results/extra4_shank0/n2-curation02/means.npz": "63743779f80cc630f8d2c9b1079392381675661abcd60d525b0351bf519b1ebe",
+    "results/extra4_shank0/n2-bombcell02/metrics.json": "a1dbfcd692f46032339d0753aca58b023141623d1d09cc4d0924811184bddeb3",
+    "results/extra4_shank0/n2-bombcell02/parameters-resolved.json": "7f9d8c3ba9e0a4263193e66db0fd88432727e261c34af85708960e684b5ddcbb",
+    "docs/reviews/2026-12-08-n2p-reconciliation.csv": "7d1a3862f7a50a52d3746963a48bb646fbe86795e14e4ebd022cce1b26de413b",
+    "results/extra4_shank0/n2p-subgroups01/report-manifest.json": "40ed1b7b9039689a7909ee92bb203444ea9e796bae8c09aa554acb9168cb4e07",
+    "results/extra4_shank0/n2p-signed-scale-01/output-manifest.json": "6d68bc6202c761f29e092a3e1b05f4ca6ca3a2b11629b2c77720aff332a31726"
+  },
+  "ledger_sha256": "23424175b766c179b992287106eb318fb0d22df0211aed1b611670e087197350",
+  "output_manifest_sha256": "76f7c403cb0821e2073236016191eada3b7f1892f020b811f6bc13bed389f335",
+  "script_sha256": {
+    "scripts/evaluate_shank0_gates.py": "4e36bee874461486921dc4aeaae19ce3d8ac5397edea4bd137b986c9e7bc6a5a",
+    "scripts/report_shank0_gate_calibration.py": "83cac57884a301b63e967b738dcff0a41512218427c123658b6dc3025d02cafe"
+  }
+}
