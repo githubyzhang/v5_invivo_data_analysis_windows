@@ -6,6 +6,8 @@ This is the single Windows project root for Kilosort4 sorting and downstream act
 
 The agreed [three-stage workflow](docs/CURATION_WORKFLOW.md) preserves three distinct results: original Kilosort output, automated Bombcell assessment, and protocol-based manual curation. [Manual protocol v1](docs/CURATION_PROTOCOL_V1.md) is approved and frozen; [shank0 reconciliation](results/extra4_shank0/protocol-v1-reconciliation01/index.html) is complete before prospective shank1 use. [N3 shank1 review](results/extra4_shank1/n3-report01/index.html) is complete with seven proposed units; shank1 acceptance remains pending.
 
+The [reusable curation runner](docs/CURATION_RUNNER.md) prepares the automated assessment and review evidence from run configurations, with manual decisions stored separately and regression checks on shank0/shank1.
+
 Start with the [roadmap](docs/development/roadmap.md) for current status, pending decisions and the agreed next rounds. The [documentation map](docs/README.md) distinguishes active references from preserved history.
 
 | Need | Reference |

@@ -1,8 +1,10 @@
 # Windows Kilosort4 roadmap
 
-Updated: 2026-12-09. This is the single current tracker. **Current: N3 shank1 sorting and protocol-v1 curation complete; seven-unit subset and exposure policy proposed for review.** N4/N5 cover the remaining shanks with the validated signed-scale runner, followed by the individual-shank release and one joint four-shank sort. The user accepted this sequence and confirmed **10,080 Hz** as the physical and new production sorting rate.
+Updated: 2026-12-09. This is the single current tracker. **Current: reusable workflow consolidation before N4 is complete.** N3 is committed/pushed; its seven-unit subset and exposure policy remain proposed. N4/N5 cover the remaining shanks, followed by the independent-shank release and one joint four-shank sort, at the confirmed **10,080 Hz**.
 
-Latest round: [N3 prospective shank1 curation](rounds/2026-12-09-07-n3-shank1-protocol-v1.md), [report](../../results/extra4_shank1/n3-report01/index.html), [33-cluster ledger](../reviews/2026-12-09-n3-shank1-proposals.csv). S1:11,365 events,33 clusters (9 good/24 mua). S2:4 GOOD/1 MUA/27 NOISE/1 NON-SOMA;23 NOISE are low-count metric skips. S3:**7 proposed putative /11 hold /15 withhold**. Candidates1,4,7,10,11,24,25 contain10,583 events; no subset or shank1 policy adopted. N4 was not launched.
+Latest round: [Workflow consolidation](rounds/2026-12-09-08-workflow-consolidation.md), [runner guide](../CURATION_RUNNER.md). Shared execution, separate manual ledgers and two-shank regression replace round-specific copies for subsequent independent-shank work. No N4 run or new subset/policy acceptance occurred.
+
+Prior round: [N3 prospective shank1 curation](rounds/2026-12-09-07-n3-shank1-protocol-v1.md), [report](../../results/extra4_shank1/n3-report01/index.html), [33-cluster ledger](../reviews/2026-12-09-n3-shank1-proposals.csv). S1:11,365 events,33 clusters (9 good/24 mua). S2:4 GOOD/1 MUA/27 NOISE/1 NON-SOMA;23 NOISE are low-count metric skips. S3:**7 proposed putative /11 hold /15 withhold**. Candidates1,4,7,10,11,24,25 contain10,583 events; no subset or shank1 policy adopted. N4 was not launched.
 
 Prior round: [v1 freeze and shank0 reconciliation](rounds/2026-12-09-05-protocol-v1-shank0-reconciliation.md), [report](../../results/extra4_shank0/protocol-v1-reconciliation01/index.html), [56-parent ledger](../reviews/2026-12-09-protocol-v1-shank0.csv). Proposed counts remain **9 putative /29 hold /18 withhold**, now with explicit numerical-gate outcomes and manual exceptions. C1 remains unresolved relative to C7; C33/C38 retain documented temporal exceptions. Three exploratory subgroup candidates remain conditional and outside the nine-parent subset. User accepted the nine-parent subset and boundary/annotation exposure policy on 2026-12-09; see [acceptance](../../configs/extra4_shank0_native_curated.v1.json). The derived subset retains18,121 events over297.599206s. N3 is authorized.
 
@@ -43,6 +45,7 @@ The [three-stage workflow](../CURATION_WORKFLOW.md) owns the agreed strategy and
 | --- | --- |
 | Protocol review — complete | User approved thresholds; v1 method and parameters are hash-pinned. No scientific subset adoption. |
 | Shank0 reconciliation — accepted | All56 parent dispositions reconciled under v1; nine candidates and boundary/annotation policy accepted. Exploratory subgroups remain unadopted. Recompute applicable metrics for any later adopted assignment changes. |
+| Workflow consolidation — complete | Reusable runner, explicit manual ledgers and shank0/shank1 regression; see [guide](../CURATION_RUNNER.md). |
 | N3 — proposals complete | First prospective v1 application:7 proposed candidates /11 holds /15 withholds. Review subset and exposure policy; N4 remains the next planned round. |
 
 Protocol approval is separate from acceptance of a unit ledger or exposure policy. Shank0 informed protocol development; shank1 is the first prospective application. Unresolved clusters can remain at a completed checkpoint. No restart of completed investigations is implied.

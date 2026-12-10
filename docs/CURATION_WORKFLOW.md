@@ -37,3 +37,5 @@ Finn prepares evidence and recommendations, recording AI assistance explicitly. 
 Apply the approved Stage 3 protocol to existing shank0 work retrospectively, preserving its original proposals, then apply the method prospectively to shank1. Existing exploratory groups are not automatically adopted. The [roadmap](development/roadmap.md) owns the current schedule; the [manual protocol](CURATION_PROTOCOL_V1.md) owns detailed review rules, metric interpretation, escalation limits and stopping criteria.
 
 Each later shank and the joint-run comparison retain these three distinguishable stages. A different sorting run or Bombcell configuration is a separately identified result, not a silent replacement. The [Windows quality reference](WINDOWS_QUALITY.md) retains implementation contracts and earlier round-scoped methods.
+
+Implementation: the [reusable runner](CURATION_RUNNER.md) owns execution commands, separate decision-ledger inputs and regression checks. It implements this strategy without replacing the frozen manual protocol or granting scientific acceptance.
