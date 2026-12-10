@@ -1,8 +1,10 @@
 # Windows Kilosort4 roadmap
 
-Updated: 2026-12-09. This is the single current tracker. **Current: shank0 nine-unit subset and exposure policy accepted; N3 shank1 authorized and in progress.** N3 follows with the validated signed-scale runner, then native-int16 sorting and curation of each shank, then one joint four-shank sort. The user accepted this sequence and confirmed **10,080 Hz** as the physical and new production sorting rate.
+Updated: 2026-12-09. This is the single current tracker. **Current: N3 shank1 sorting and protocol-v1 curation complete; seven-unit subset and exposure policy proposed for review.** N4/N5 cover the remaining shanks with the validated signed-scale runner, followed by the individual-shank release and one joint four-shank sort. The user accepted this sequence and confirmed **10,080 Hz** as the physical and new production sorting rate.
 
-Latest round: [v1 freeze and shank0 reconciliation](rounds/2026-12-09-05-protocol-v1-shank0-reconciliation.md), [report](../../results/extra4_shank0/protocol-v1-reconciliation01/index.html), [56-parent ledger](../reviews/2026-12-09-protocol-v1-shank0.csv). Proposed counts remain **9 putative /29 hold /18 withhold**, now with explicit numerical-gate outcomes and manual exceptions. C1 remains unresolved relative to C7; C33/C38 retain documented temporal exceptions. Three exploratory subgroup candidates remain conditional and outside the nine-parent subset. User accepted the nine-parent subset and boundary/annotation exposure policy on 2026-12-09; see [acceptance](../../configs/extra4_shank0_native_curated.v1.json). The derived subset retains18,121 events over297.599206s. N3 is authorized.
+Latest round: [N3 prospective shank1 curation](rounds/2026-12-09-07-n3-shank1-protocol-v1.md), [report](../../results/extra4_shank1/n3-report01/index.html), [33-cluster ledger](../reviews/2026-12-09-n3-shank1-proposals.csv). S1:11,365 events,33 clusters (9 good/24 mua). S2:4 GOOD/1 MUA/27 NOISE/1 NON-SOMA;23 NOISE are low-count metric skips. S3:**7 proposed putative /11 hold /15 withhold**. Candidates1,4,7,10,11,24,25 contain10,583 events; no subset or shank1 policy adopted. N4 was not launched.
+
+Prior round: [v1 freeze and shank0 reconciliation](rounds/2026-12-09-05-protocol-v1-shank0-reconciliation.md), [report](../../results/extra4_shank0/protocol-v1-reconciliation01/index.html), [56-parent ledger](../reviews/2026-12-09-protocol-v1-shank0.csv). Proposed counts remain **9 putative /29 hold /18 withhold**, now with explicit numerical-gate outcomes and manual exceptions. C1 remains unresolved relative to C7; C33/C38 retain documented temporal exceptions. Three exploratory subgroup candidates remain conditional and outside the nine-parent subset. User accepted the nine-parent subset and boundary/annotation exposure policy on 2026-12-09; see [acceptance](../../configs/extra4_shank0_native_curated.v1.json). The derived subset retains18,121 events over297.599206s. N3 is authorized.
 
 Protocol freeze: [v1 method](../CURATION_PROTOCOL_V1.md), [frozen thresholds](../../configs/manual_curation_thresholds.v1.json), [hash/approval record](../../configs/manual_curation_protocol.v1.json). User approved thresholds and authorized shank0 reconciliation on 2026-12-09. No unit subset or exposure policy is adopted by this approval.
 
@@ -41,7 +43,7 @@ The [three-stage workflow](../CURATION_WORKFLOW.md) owns the agreed strategy and
 | --- | --- |
 | Protocol review — complete | User approved thresholds; v1 method and parameters are hash-pinned. No scientific subset adoption. |
 | Shank0 reconciliation — accepted | All56 parent dispositions reconciled under v1; nine candidates and boundary/annotation policy accepted. Exploratory subgroups remain unadopted. Recompute applicable metrics for any later adopted assignment changes. |
-| N3 onward | Apply the fixed protocol prospectively, including S2 Bombcell and a bounded S3 review for each shank. |
+| N3 — proposals complete | First prospective v1 application:7 proposed candidates /11 holds /15 withholds. Review subset and exposure policy; N4 remains the next planned round. |
 
 Protocol approval is separate from acceptance of a unit ledger or exposure policy. Shank0 informed protocol development; shank1 is the first prospective application. Unresolved clusters can remain at a completed checkpoint. No restart of completed investigations is implied.
 
@@ -52,8 +54,8 @@ Protocol approval is separate from acceptance of a unit ledger or exposure polic
 | Round | Work | Reviewable outcome |
 | --- | --- | --- |
 | N1 — Complete: production setup | Pin native-int16 input/calibration, mapping, 10,080-Hz settings, runtime and per-shank source-identified exclusions. Audit downstream time/rate assumptions and quality annotation compatibility. | Validated production specification and fresh destinations; no silent reuse of historical 10,000-Hz defaults. |
-| N2 — Complete: shank0 proposals | Fresh production sort; review every cluster and targeted counterparts of CP4 populations. | Complete decision/reason/evidence ledger, any justified merge/split proposals, subset and exposure-policy proposal. |
-| N3 — Shank1 sort and curation | Fresh signed-scale sort, pinned Bombcell assessment and prospective manual protocol review. | S1/S2/S3 results, complete disposition ledger and exposure-policy proposal. |
+| N2 — Complete: shank0 accepted | Fresh production sort; review every cluster and targeted counterparts of CP4 populations. | Complete decision/reason/evidence ledger, any justified merge/split proposals, subset and exposure-policy proposal. |
+| N3 — Complete; acceptance pending | Fresh signed-scale sort, pinned Bombcell assessment and prospective manual protocol review. | S1/S2/S3 results, complete disposition ledger and exposure-policy proposal. |
 | N4 — Shank2 sort and curation | Sort with validated source-identified exclusions; apply the same three-stage protocol. | S1/S2/S3 results and complete dispositions. |
 | N5 — Shank3 sort and curation | Apply the three-stage protocol, including persistent shared-loss episodes and usable exposure. | Same deliverables with explicit time-exclusion proposal and matching event/duration accounting. |
 | N6 — Individual-shank release | Record explicit subset/policy acceptance; build derived results, combined S1/S2/S3 comparison, complete ledger/report and reproducibility checks. | Milestone 1 achieved; one selected native production run per shank, all clusters accounted for. |

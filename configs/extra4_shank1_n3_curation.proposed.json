@@ -1,0 +1,70 @@
+{
+  "state": "curation_complete_proposals_pending",
+  "run": "n3-signed-scale-01",
+  "protocol": "v1",
+  "clusters": 33,
+  "events": 11365,
+  "counts": {
+    "withhold": 15,
+    "propose_putative": 7,
+    "hold": 11
+  },
+  "candidates": [
+    1,
+    4,
+    7,
+    10,
+    11,
+    24,
+    25
+  ],
+  "candidate_events": 10583,
+  "holds": [
+    3,
+    5,
+    6,
+    9,
+    15,
+    16,
+    17,
+    23,
+    26,
+    27,
+    29
+  ],
+  "withholds": [
+    0,
+    2,
+    8,
+    12,
+    13,
+    14,
+    18,
+    19,
+    20,
+    21,
+    22,
+    28,
+    30,
+    31,
+    32
+  ],
+  "exposure_policy_proposed": {
+    "half_open_samples": [
+      100,
+      2999900
+    ],
+    "seconds": 297.5992063492063,
+    "other_quality_flags": "annotations",
+    "candidate_boundary_exclusions": 0
+  },
+  "assignment_changes": false,
+  "adopted": false,
+  "report": "results/extra4_shank1/n3-report01/index.html",
+  "validation_sha256": "992cf38ff49812432f2c2eb89361abd4285dadeb6c1f8d7b8282351ac33ddbc2",
+  "report_manifest_sha256": "68946e52a23f87d89bcc7c01c2f07bcec42629b4a809b9fdf4f519d8cdcd1d46",
+  "run_manifest_sha256": "4d1c2c184b6d0a2195fa21352fc8d32dfe697017e6b841a079d7242ac350c108",
+  "evidence_manifest_sha256": "a4830dd0c228715da84072babf3e60b4facc12d10b86e94c93e1f70211d9b0df",
+  "gate_manifest_sha256": "2b25669d7297cdcfcec6b9ed4ab99e9fa6bacb0e8fb05417c8ee8b8586818997",
+  "bombcell_manifest_sha256": "e15ffa5ef054ccbf5274e34e0fd93048ae4b1854a0181084ed4bfe182728bc88"
+}

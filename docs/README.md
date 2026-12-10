@@ -22,6 +22,8 @@ The [roadmap](development/roadmap.md#agreed-production-sequence) owns the agreed
 
 | Reference | Scope |
 | --- | --- |
+| [N3 shank1 protocol-v1 curation](development/rounds/2026-12-09-07-n3-shank1-protocol-v1.md) | First prospective v1 application;33 clusters,7 proposed units; subset/policy acceptance pending |
+| [Native shank0 acceptance](development/rounds/2026-12-09-06-shank0-acceptance.md) | Nine accepted putative units and boundary/annotation policy;18,121 retained events |
 | [N2P correction and rerun](development/rounds/2026-12-08-13-n2p-corrected-polarity-sort.md) | Validated signed-scale path; exact event/cluster equivalence with N2, corrected waveform polarity |
 | [Native polarity audit](development/rounds/2026-12-08-12-native-input-polarity-audit.md) | Correct package export; confirmed Kilosort post-drift sign propagation defect; correction/rerun gate |
 | [N2 Bombcell trial](development/rounds/2026-12-08-11-n2-bombcell-trial.md) | All 56 clusters compared; diagnostic labels and integration caveats, no adoption |
