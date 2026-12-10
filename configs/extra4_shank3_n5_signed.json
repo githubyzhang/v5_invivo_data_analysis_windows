@@ -1,0 +1,60 @@
+{
+  "schema": "single-shank-sort-v1",
+  "state": "authorized_diagnostic_run",
+  "authorization": "User authorized N5 shank3 sorting and curation through the reusable workflow and frozen protocol v1.",
+  "recording": "extra_4",
+  "shank_zero_based": 3,
+  "run_id": "n5-signed-scale-01",
+  "output_path": "results/extra4_shank3/n5-signed-scale-01",
+  "binary_path": "data/conversion-v2-extra4-01/kilosort-int16/shank-4.bin",
+  "probe_path": "data/conversion-v2-extra4-01/kilosort-int16/shank-4.probe.json",
+  "mapping_path": "results/extra4/n1-production-preflight01/shank3_channel_map.csv",
+  "samples": 3000000,
+  "binary_channels": 512,
+  "data_dtype": "int16",
+  "nominal_fs_hz": 10080,
+  "physical_fs_hz": 10080,
+  "settings_reference": "results/extra4_shank3/w15c-exclude25901/run_contract.json",
+  "settings_overrides": {
+    "fs": 10080,
+    "scale": -0.6103515625
+  },
+  "excluded_binary_channels": [
+    509
+  ],
+  "do_CAR": true,
+  "invert_sign": false,
+  "save_preprocessed_copy": true,
+  "expected_versions": {
+    "kilosort": "4.1.7",
+    "torch": "2.11.0+cu128",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "faiss-cpu": "1.13.2"
+  },
+  "sorter_source_sha256": "cc9f1224ad49abad7a5f1d81c39b16d27169b76086781d2c0da328287c7be40a",
+  "seed_policy": "Kilosort internally sets NumPy/Torch/CUDA seeds to 1 after preprocessing; cluster_init_seed=5. No extra deterministic-algorithm override.",
+  "pinned_files": {
+    "data/conversion-v2-extra4-01/kilosort-int16/shank-4.bin": "17c5056e0f46cce8d70e5c97d330238895e16925867f99598e74e24cf28af323",
+    "data/conversion-v2-extra4-01/kilosort-int16/shank-4.probe.json": "daa9894b48e4f441eef072b4acb1e2b6a048a24be786caac07bbce74190cd8bd",
+    "data/conversion-v2-extra4-01/kilosort-int16/export.json": "d6582d56a759888296426151307a342bf249df2485ec26e951a8e7925f66e3ed",
+    "results/extra4/n1-production-preflight01/shank3_channel_map.csv": "6023b8c8ecec7800a5e42e592c1958ea3b900883e7b0c619dd8e634d8e78d002",
+    "results/extra4_shank3/w15c-exclude25901/run_contract.json": "b3e261adc9ab5a3b1c63a9d4d93e33a8f249cec3511d4ecfeaacc067e167a1af",
+    "scripts/run_sorting.py": "4762a89c28e939f9e1b293d28f87ca69ab6a4ed19e38578ddb9777d3cafaaab3",
+    "scripts/shank_input.py": "1615c358f888dca7ec8c48dc18570e291b0842632e2e27dfd3af3e6d518d2cdd",
+    "scripts/native_production.py": "3855103aa2a0729bb732498b36ee0e6cc88313b2829829368bcdd3be92b1f8c9",
+    ".venv/Lib/site-packages/kilosort/io.py": "470a28c3a72fd2b553002a7b5419e667533dee88984316c13ab0a2236867b9a0",
+    ".venv/Lib/site-packages/kilosort/preprocessing.py": "2329b288ae068361a937632a53461e6cceeb27e30191337e9b9a0fa7404d763d",
+    "scripts/run_native_signed.py": "e926f67e7e4163e3692ddb564734f06c7857b442a734a009f685b6eb8bf9e0f5",
+    "scripts/native_signed_reader.py": "c446d0bf6afb39e762876b7126965f859e092444fb51e40d98768073eaa28ffd",
+    "configs/manual_curation_protocol.v1.json": "faeb3ff778d504f077c75284bf30972534c018a374eb15e9c442206adf10b9a9"
+  },
+  "scientific_scope": "Authorized native shank3 three-stage assessment; subset and exposure policy require separate user acceptance.",
+  "channel_order": "package_source_ascending",
+  "excluded_source_channels": [
+    2045
+  ],
+  "export_metadata_path": "data/conversion-v2-extra4-01/kilosort-int16/export.json",
+  "polarity_contract": "signed-scale-v1",
+  "preflight_config_sha256": "13d5c2a7e0a1556164edef867b60954c2829eefa7aa60f271204b25f53c464cc"
+}

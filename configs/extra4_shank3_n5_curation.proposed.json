@@ -1,0 +1,124 @@
+{
+  "state": "curation_complete_proposals_pending",
+  "run": "n5-signed-scale-01",
+  "protocol": "v1",
+  "clusters": 43,
+  "events": 17349,
+  "counts": {
+    "propose_putative": 10,
+    "hold": 22,
+    "withhold": 11
+  },
+  "candidates": [
+    0,
+    4,
+    9,
+    11,
+    13,
+    14,
+    15,
+    19,
+    20,
+    30
+  ],
+  "candidate_events": 15199,
+  "holds": [
+    1,
+    2,
+    3,
+    6,
+    7,
+    8,
+    10,
+    12,
+    16,
+    17,
+    18,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    31,
+    32,
+    33,
+    39,
+    41
+  ],
+  "withholds": [
+    5,
+    27,
+    28,
+    29,
+    34,
+    35,
+    36,
+    37,
+    38,
+    40,
+    42
+  ],
+  "exposure_policy_proposed": {
+    "half_open_samples": [
+      100,
+      2999900
+    ],
+    "additional_excluded_intervals": [
+      [
+        993883,
+        1012596
+      ],
+      [
+        1063475,
+        1065605
+      ],
+      [
+        1527582,
+        1532040
+      ],
+      [
+        1550034,
+        1561335
+      ],
+      [
+        1697525,
+        1705694
+      ],
+      [
+        2250767,
+        2260336
+      ],
+      [
+        2675956,
+        2691110
+      ],
+      [
+        2969351,
+        2981417
+      ]
+    ],
+    "additional_exclusion_reason": "N1 shared core (>=256/512 simultaneously raw-flat channels) expanded by500 samples on each side with overlaps merged; core plus shoulder",
+    "padding_samples": 500,
+    "core_samples": 72005,
+    "shoulder_samples": 9555,
+    "retained_samples": 2918240,
+    "seconds": 289.5079365079365,
+    "other_quality_flags": "annotations",
+    "candidate_boundary_exclusions": 0,
+    "candidate_shared_core_exclusions": 16,
+    "candidate_shoulder_exclusions": 21,
+    "candidate_retained_events": 15162
+  },
+  "assignment_changes": false,
+  "adopted": false,
+  "manual_ledger": "configs/manual_decisions/extra4_shank3.v1.json",
+  "report": "results/extra4_shank3/n5-review01/index.html",
+  "manual_ledger_sha256": "7debae77356ed374f2d62248bc88e666eb6f0b23bc34f9c3ed20e9c751a66b70",
+  "report_manifest_sha256": "c9e4b0dbb96344a97441b7df551021c916dc8eaeff7caf9609d8e4e3f1bcf88d",
+  "run_manifest_sha256": "43856a7be0e628bdf013b30d6060388b78dc9e59a0fec8e73543abe5b80e400e",
+  "evidence_manifest_sha256": "8937524a0a175871932fea93b4e96208482a70edc0f9365a0573f8ca4b8c6e39",
+  "bombcell_manifest_sha256": "5a061c9db76661d95cc645b439524b0f3244b941be6f829f31c904c7d3ecaa48",
+  "exposure_manifest_sha256": "12eaca7b19eb30aa6c7bfd5ad6a3a9edf7ef4af65384a8939f496ef484d7ae2b",
+  "exposure_validation_sha256": "37ad366a5c068c923a211f3c8b9d32fe5751d38eb248f52ea24a057c37fc2ab9"
+}

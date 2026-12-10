@@ -8,6 +8,7 @@ Use configuration-driven entrypoints for new work. The [archive catalog](../arch
 | Full comparison with preserved baseline | `validate_curation_workflow.py` |
 | Independent checks without a historical baseline | `validate_curation_evidence.py` (raw ADC/windows, quality counts, quarter correlations and pair timing) |
 | Declared manual follow-up | `build_manual_followup.py --config ... --plan ... --output ...` (saved flag contact sheets and explicit diagnostic PC contrasts; never adopts a split) |
+| Shared-exposure diagnostic | `review_shared_exposure.py --config ... --output ... --padding-samples ...`; independent checks with `validate_shared_exposure.py` (no adoption or event edits) |
 | Guarded signed-scale sorting | `run_native_signed.py`, `native_signed_reader.py`; normally invoked through the workflow |
 | Separate imported detector | `run_custom_pipeline.py`, `annotate_kilosort_from_custom.py`, `validate_custom_pipeline.py`; [scope](../docs/CUSTOM_PIPELINE_WINDOWS.md) |
 | Runtime check / historical GUI | `check_sorting_runtime.py`, `launch_kilosort.py`; the GUI uses pilot defaults, not guarded native production |
@@ -21,7 +22,7 @@ In particular, `native_production.validate_contract` retains the superseded posi
 
 ## Archived code and tests
 
-Round-specific W/HR/CP/N2/N3 generators, validators and old detector research code remain at their original paths for manifests, report links, tests and import dependencies. Their status is `archived_in_place` in the catalog unless retained as a shared helper or operational tool. Do not copy another round script to implement N4: extend the reusable workflow and explicit ledger instead. Historical script reproduction requires its original inputs and a deliberate new-output adaptation; many scripts contain fixed completed destinations.
+Round-specific W/HR/CP/N2/N3 generators, validators and old detector research code remain at their original paths for manifests, report links, tests and import dependencies. Their status is `archived_in_place` in the catalog unless retained as a shared helper or operational tool. Do not copy another round script for later shanks: extend the reusable workflow and explicit ledger instead. Historical script reproduction requires its original inputs and a deliberate new-output adaptation; many scripts contain fixed completed destinations.
 
 `analysis/` and most `legacy/` code belong to the earlier Mac detector. `custom_pipeline/mac_2026_11_23/` is the separately imported, immutable package. Never merge these import roots. Root tests include historical reproduction tests as well as active workflow tests; the focused production checks are documented in [Windows setup](../docs/development/windows-setup.md#local-runtime).
 

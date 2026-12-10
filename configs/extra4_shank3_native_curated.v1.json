@@ -1,0 +1,74 @@
+{
+  "schema": "native-manual-subset-v1",
+  "state": "user_accepted",
+  "acceptance_date": "2026-12-09",
+  "authorization": "User explicitly accepted the shank3 subset and exposure policy and the pending shank1 subset and policy; authorized N6.",
+  "run_id": "n5-signed-scale-01",
+  "accepted_cluster_ids": [
+    0,
+    4,
+    9,
+    11,
+    13,
+    14,
+    15,
+    19,
+    20,
+    30
+  ],
+  "protocol": "configs/manual_curation_protocol.v1.json",
+  "proposal": "configs/extra4_shank3_n5_curation.proposed.json",
+  "proposal_sha256": "fcd1819ec5095b75676dfe5acf47ad174ec051c46897c82d8b12193b13899a1a",
+  "exposure_policy": {
+    "retained_half_open_samples": [
+      100,
+      2999900
+    ],
+    "additional_excluded_intervals": [
+      [
+        993883,
+        1012596
+      ],
+      [
+        1063475,
+        1065605
+      ],
+      [
+        1527582,
+        1532040
+      ],
+      [
+        1550034,
+        1561335
+      ],
+      [
+        1697525,
+        1705694
+      ],
+      [
+        2250767,
+        2260336
+      ],
+      [
+        2675956,
+        2691110
+      ],
+      [
+        2969351,
+        2981417
+      ]
+    ],
+    "exclude_incomplete_boundary_context": true,
+    "other_quality_flags": "annotations",
+    "fs_hz": 10080,
+    "additional_exclusion_reason": "N1 shared core (>=256/512 simultaneously raw-flat channels) expanded by500 samples on each side with overlaps merged; core plus shoulder",
+    "padding_samples": 500
+  },
+  "retained_events": 15162,
+  "excluded_boundary_events": 0,
+  "retained_duration_seconds": 289.5079365079365,
+  "assignment_edits": false,
+  "derived_output": null,
+  "excluded_shared_core_events": 16,
+  "excluded_shoulder_events": 21
+}

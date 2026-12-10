@@ -1,0 +1,26 @@
+{
+  "run_id": "n5-signed-scale-01",
+  "stopping_rule": "One bounded follow-up per connected issue; resolve or hold, no iterative threshold search or assignment adoption.",
+  "questions": [
+    "Do C0, C11 and C15 feature tails/branches differ in source-aligned raw waveform or footprint?",
+    "Are C1/C2 and C25/C26 demonstrably separate or unresolved same-footprint populations? Inspect their existing pair and raw-event packets.",
+    "Do C12/C13 and C30/C31 low silhouette warnings represent overlap or distinct source footprints?",
+    "Does shared core plus 500-sample padding remove disrupted acquisition exposure while preserving stable away waveforms? Compare counts and matching durations, not neuron identity.",
+    "Review all saved flag categories and sparse/raw exceptions; do not interpret missing Bombcell metrics as artifact proof."
+  ],
+  "pc1_contrasts": {
+    "0": [
+      -3,
+      -3
+    ],
+    "11": [
+      3,
+      3
+    ],
+    "15": [
+      3,
+      3
+    ]
+  },
+  "exposure_padding_samples": 500
+}

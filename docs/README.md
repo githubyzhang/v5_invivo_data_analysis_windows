@@ -18,7 +18,7 @@ Start with [README](../README.md) and the [roadmap](development/roadmap.md). Cur
 
 ## Decisions and preserved evidence
 
-Current native manual ledgers live in `configs/manual_decisions/`; acceptance requires a separate registry. The shank0 accepted registry is [here](../configs/extra4_shank0_native_curated.v1.json). Later-shank proposals remain separate; the roadmap owns their status. Never infer acceptance from a commit, an automated label or a passed validation.
+Current native manual ledgers live in `configs/manual_decisions/`; acceptance requires a separate registry. Native acceptance registries use `configs/extra4_shank*_native_curated.v1.json`; proposals remain separate. The roadmap owns their status and links. Never infer acceptance from a commit, an automated label or a passed validation.
 
 [Dated rounds](development/rounds/) and [review ledgers](reviews/) preserve original reasoning and historical decisions at their existing paths. The [W13 expansion procedure](development/extra4-expansion.md) is pinned historical procedure, not the native production roadmap. The pre-Windows Mac methods/setup pages are compatibility pointers to archived documents; immutable imported detector docs remain within `custom_pipeline/`.
 

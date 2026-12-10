@@ -56,6 +56,10 @@ For a declared bounded question, `build_manual_followup.py` accepts the same wor
 
 The shared report now provides decision-count/ID summaries and an all-cluster evidence page linking raw samples, internal features, flags and selected pairs. Optional ledger `review_sections` contain authored interpretation and proposed policy; rendering does not adopt them.
 
+For a declared shared-loss question, `review_shared_exposure.py --config ... --output ... --padding-samples 500` compares interior, core, shoulder, away and core-only-clear domains with matching event/duration counts and fixed-channel raw means. Padding is explicit and is not adopted merely by running the diagnostic. `validate_shared_exposure.py --config ... --report ... --output ...` independently reconstructs the mask by prefix-sum membership and checks counts, rates and saved raw means. Preserve fresh output paths.
+
+Optional ledger `supporting_reports` entries (`title`, `path`) link standalone reports with `index.html`; their manifests are verified and pinned by the workflow. They carry diagnostic evidence, not implicit scientific acceptance.
+
 ## What remains manual
 
 The software prepares evidence and enforces record consistency; it does not decide neuron identity. Review waveform/feature structure, resolve ambiguities, write reasons and any gate exceptions, and obtain explicit subset/policy acceptance. Hold is a valid endpoint. Split/merge lineage, population-specific investigations, and accepted-event exports remain separate tasks; this runner does not fabricate them.

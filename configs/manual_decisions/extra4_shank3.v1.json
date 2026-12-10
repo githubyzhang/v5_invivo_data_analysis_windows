@@ -1,0 +1,518 @@
+{
+  "schema": "manual-decision-ledger-v1",
+  "run_id": "n5-signed-scale-01",
+  "protocol": "v1",
+  "acceptance_registry": null,
+  "decisions": [
+    {
+      "cluster_id": 0,
+      "events": 5064,
+      "decision": "propose_putative",
+      "reason": "Dominant negative source2043 spike with stable quarters and passing R/Q and Bombcell refractory confidence. The bounded PC contrast retains the same peak/footprint and similar amplitude; retain one unchanged parent with the disclosed phase/short-event limitations.",
+      "exceptions": "G2: Passing population screens do not mean zero contamination:16 gaps<2ms include3<1ms, with possible repeated detection of one deflection at1086548/1086552. No event editing is adopted. | G5: C0/C1 have different source-aligned amplitude maxima, separated common-PC clouds and union R0.269; silhouette0.231 is uncertain, not proof. C0 branch peaks remain source2043 with149.1/144.4uV PTP; centered r0.839 improves to0.905 at+1sample. This diagnostic supports retaining the parent, not a validated split or proven phase mechanism. Sparse C3 lacks evidence of duplication. | G6: Core/shoulder contain flat/ramping acquisition context. Propose common core+500-sample exclusion; remaining guard samples retain local spikes as annotations. Away waveform remains consistent.",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_0.png",
+      "internal_structure_review": true
+    },
+    {
+      "cluster_id": 1,
+      "events": 753,
+      "decision": "hold",
+      "reason": "Stable spike-like population, but C1/C2 share peak source1983 and nearly the same footprint with a timing shift. Common PCs separate but silhouette0.226 is uncertain; separate-neuron versus split-detection identity remains unresolved. No merge adopted.",
+      "exceptions": "",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_1.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 2,
+      "events": 58,
+      "decision": "hold",
+      "reason": "Plausible spikes but Q0.456 fails, quarter counts are low and C1 shares the same peak/footprint. One boundary detection also lacks context. Hold the pair identity; no automatic merge or second-neuron count.",
+      "exceptions": "",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_2.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 3,
+      "events": 22,
+      "decision": "hold",
+      "reason": "Twenty-two plausible negative events on source1779, but sparse quarters and Q0.5 do not establish isolated single-unit activity. The raw sample is not sufficient to call the population artifact.",
+      "exceptions": "",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_3.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 4,
+      "events": 513,
+      "decision": "propose_putative",
+      "reason": "Consistent source1663 negative spike, continuous feature cloud, passing R/Q and stable quarter amplitude/footprint. Sparse neighboring clusters have different peaks and low source-aligned similarity; no duplication trigger.",
+      "exceptions": "G3: Uncertain contamination confidence is not failure;513 events, passing R/Q, stable raw waveform and continuous features support the manual exception. | G5: Selected sparse neighbors have different maxima, raw r at most0.307 and no coincidence trigger; missing common-PC scores are not treated as measured separation. | G6: Two peak and eight near-neighbor flags were reviewed; local spikes persist amid neighboring flat signal. One shoulder event is excluded by the proposed common policy; other flags remain annotations.",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_4.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 5,
+      "events": 1,
+      "decision": "withhold",
+      "reason": "The single event is embedded in irregular oscillatory/background structure without a convincing centered multielectrode spike population. No stability or isolation evidence supports inclusion; this is not proof that every underlying deflection is non-neuronal.",
+      "exceptions": "",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_5.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 6,
+      "events": 7,
+      "decision": "hold",
+      "reason": "Five complete-context events include plausible negative spikes, while two start-boundary detections include the only short pair. Low-count identity and stability remain unresolved; do not infer noise from skipped Bombcell metrics.",
+      "exceptions": "",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_6.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 7,
+      "events": 16,
+      "decision": "hold",
+      "reason": "The fifteen complete-context events retain a plausible local negative waveform, but one large start-boundary outlier, Q0.309 and sparse quarters prevent a supported single-unit conclusion.",
+      "exceptions": "",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_7.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 8,
+      "events": 7,
+      "decision": "hold",
+      "reason": "Seven plausible source1139 spikes are too sparse for refractory and temporal-stability evidence. Variable background alone does not establish artifact domination.",
+      "exceptions": "",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_8.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 9,
+      "events": 151,
+      "decision": "propose_putative",
+      "reason": "Consistent dominant negative source831 raw spike, passing R/Q and stable four-quarter waveform. The independent Bombcell raw mean confirms the trough despite its automated morphology warnings. C10 has a different footprint and supported common-PC separation.",
+      "exceptions": "G1: Bombcell retains two-trough/peak-ratio warnings and NOISE. Both its calibrated raw mean and the independent manual raw mean show a dominant negative trough on source831; four-quarter r0.964 and consistent sampled raw events support a manual morphology exception, not altered metrics. | G3: Confidence uncertain; passing R/Q and stable151-event population support a qualified exception. | G5: C9/C10 silhouette0.275 plus differing relative waveform amplitudes and30um peak offset support separate populations; no coincidence trigger. C40 is an unsupported sparse boundary/off-center case. | G6: The sole neighborhood flag shows a local spike while a neighbor is flat; retain annotation.",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_9.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 10,
+      "events": 103,
+      "decision": "hold",
+      "reason": "Consistent spike-like source767 waveform, but Q0.286 fails and refractory confidence remains uncertain with a low-count quarter. C9 separation is supported; single-parent purity remains unresolved.",
+      "exceptions": "",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_10.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 11,
+      "events": 1705,
+      "decision": "propose_putative",
+      "reason": "Stable negative source447 population with passing R/Q and Bombcell refractory confidence. The bounded feature-tail contrast preserves the local morphology and footprint; a nearby maximum switches to source511 without establishing a separate population.",
+      "exceptions": "G5: Feature-tail contrast local r0.902 (0.923 at+1sample); source447/source511 PTP changes from100.8/96.9 to78.7/90.7uV, a switch between nearby already-strong channels. Continuous/tail structure and similar local waveform support a parent-level exception, not proof of identity. Neighbor raw r<=0.369 and no duplicate participation trigger; unavailable common-PC metrics remain disclosed. | G6: Five peak and40 neighborhood flags include large ramps. Proposed common shoulder exclusion removes three events; remaining sampled flags preserve local spikes. Away mean remains consistent.",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_11.png",
+      "internal_structure_review": true
+    },
+    {
+      "cluster_id": 12,
+      "events": 139,
+      "decision": "hold",
+      "reason": "Raw waveform and quarters are convincing, but Q0.20139 narrowly exceeds the frozen0.2 gate. Do not round it into a pass. C13 has a different footprint despite poor common-PC silhouette; refractory confidence for C12 remains uncertain.",
+      "exceptions": "",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_12.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 13,
+      "events": 1459,
+      "decision": "propose_putative",
+      "reason": "Consistent source243 negative waveform with passing R/Q and Bombcell refractory confidence, stable quarter footprint and continuous features. C12 differs in spatial amplitude distribution; low common-PC silhouette alone does not establish a merge.",
+      "exceptions": "G2: One3-sample pair1177814/1177817 may be repeated detection of one deflection; disclose it despite passing R/Q and Bombcell confidence. No silent deduplication. | G5: C12/C13 silhouette0.029 triggers review, but peaks differ94.9um and the common-electrode amplitude pattern/footprint differs; only one near-coincident pair. Other neighbors show low raw similarity and no participation trigger. Retain separately; PC overlap alone does not justify merging. | G6: Peak/near flags preserve local spikes with occasional flat/ramping context. One shoulder event is removed by the proposed policy; others remain annotations.",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_13.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 14,
+      "events": 2282,
+      "decision": "propose_putative",
+      "reason": "Stable source2038 negative population with passing R/Q and Bombcell refractory confidence. C15 has a distinct source2046 footprint and numerous cross-events inconsistent with treating the union as one clean parent; retain separately.",
+      "exceptions": "G5: C14/C15 silhouette0.198 is uncertain, but peaks differ60um, relative source amplitudes differ and their union R0.418 fails. C15 branch contrast remains anchored on source2046 rather than C14 source2038. No pair meets the coincidence participation trigger; sparse C16 does not establish duplication. | G6: One core and two shoulder events are removed by the proposed common policy; other neighborhood loss flags retain local waveform evidence as annotations.",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_14.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 15,
+      "events": 2963,
+      "decision": "propose_putative",
+      "reason": "The two PC branches retain the same source2046 peak, essentially equal raw amplitude and matching local waveform after a one-sample diagnostic shift. Passing refractory/stability checks support one unchanged putative parent; phase variation is a possible explanation, not proven neuron identity.",
+      "exceptions": "G5: Declared PC contrast has2378/585 events with the same source2046 peak and98.1/98.0uV PTP; centered r0.892 improves to0.935 at-1sample. The waveform/footprint supports one unchanged parent despite feature bimodality; a phase mechanism is plausible but unproven. C14 has a distinct footprint and poor union refractory metric. No exploratory subgroup is adopted. | G6: Five short-pair examples and all saved peak/near flags were reviewed. Three shoulder events accompany large ramps and are excluded under the proposed common policy; other guards retain plausible local spikes and remain annotations.",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_15.png",
+      "internal_structure_review": true
+    },
+    {
+      "cluster_id": 16,
+      "events": 4,
+      "decision": "hold",
+      "reason": "Four plausible negative source1842 events lack the counts and temporal coverage needed to establish single-unit identity. No demonstrated artifact mechanism justifies calling them noise.",
+      "exceptions": "",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_16.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 17,
+      "events": 7,
+      "decision": "hold",
+      "reason": "Seven plausible source1714 events retain a local negative spike but have insufficient refractory and quarter evidence; keep unresolved.",
+      "exceptions": "",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_17.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 18,
+      "events": 24,
+      "decision": "hold",
+      "reason": "Twenty-three complete-context events have a plausible negative spike amid variable background, plus one boundary detection. Q0.5 and unstable sparse-quarter means leave identity unresolved.",
+      "exceptions": "",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_18.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 19,
+      "events": 777,
+      "decision": "propose_putative",
+      "reason": "Strong source1470 negative spike, continuous features, passing R/Q and stable amplitude/footprint across quarters. C20 has a different spatial maximum and common-electrode amplitude pattern; no duplicate trigger.",
+      "exceptions": "G3: Uncertain confidence, not failure;777 consistent spikes, passing R/Q and stable quarters support a manual exception. | G5: C20 differs108.2um with a different common-electrode amplitude pattern; other selected neighbors have raw r<=0.331 and no duplicate trigger. Missing common-PC support remains disclosed. | G6: Twelve near-neighbor flags show preserved local spikes despite flat neighboring channels; retain annotations, with no core/shoulder events.",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_19.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 20,
+      "events": 71,
+      "decision": "propose_putative",
+      "reason": "Seventy-one consistently centered source1330 spikes, passing R/Q and a distinct footprint support a low-rate putative candidate. Sparse quarters and uncertain Bombcell confidence remain explicit exceptions, not demonstrated high purity.",
+      "exceptions": "G3: Low-count confidence remains uncertain;71 consistently centered spikes and passing R/Q support a qualified manual exception. | G4: Minimum quarter count9 and r0.889 are uncertain; quarter amplitude ratio1.062, centroid shift3.90um and visibly preserved central morphology support retention despite background variation. This is not a proven stable high-count unit. | G5: C19/C21 have different source footprints and low raw similarity; no coincidence trigger. Common-PC support is unavailable and not manufactured. | G6: Both neighborhood-flag examples preserve local negative spikes; keep annotations.",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_20.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 21,
+      "events": 26,
+      "decision": "hold",
+      "reason": "Twenty-six events show plausible source1266 spikes but substantial background variation, Q0.240 and sparse-quarter uncertainty. Insufficient evidence for acceptance or artifact domination.",
+      "exceptions": "",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_21.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 22,
+      "events": 31,
+      "decision": "hold",
+      "reason": "Thirty-one source1086 spikes remain plausible, but Q0.5 and strong quarter/background variation leave unchanged-parent purity unresolved.",
+      "exceptions": "",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_22.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 23,
+      "events": 22,
+      "decision": "hold",
+      "reason": "Twenty-two strong negative source946 events occur with incomplete temporal coverage and Q0.20233 just outside the frozen gate. Their apparent spikes do not resolve low-count isolation.",
+      "exceptions": "",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_23.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 24,
+      "events": 28,
+      "decision": "hold",
+      "reason": "Twenty-eight plausible source826 events pass R/Q but lack a whole-quarter population and Bombcell metric support. Background variation and limited coverage prevent a confident single-unit proposal.",
+      "exceptions": "",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_24.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 25,
+      "events": 154,
+      "decision": "hold",
+      "reason": "Stable source634 spikes pass R/Q, but C26 shares the same peak/footprint and overlaps in common-PC space. The seven-event counterpart cannot establish separation or a validated merge; hold the connected identity question.",
+      "exceptions": "",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_25.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 26,
+      "events": 7,
+      "decision": "hold",
+      "reason": "Seven plausible spikes share source634 and the C25 footprint/feature region. Insufficient temporal and isolation evidence to accept a second unit or merge assignments.",
+      "exceptions": "",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_26.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 27,
+      "events": 1,
+      "decision": "withhold",
+      "reason": "Only one start-boundary detection, with no complete raw context or recurrent population. Exclude from the current subset; no biological identity can be established.",
+      "exceptions": "",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_27.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 28,
+      "events": 1,
+      "decision": "withhold",
+      "reason": "Only one start-boundary detection, with no complete raw context or recurrent population. Exclude from the current subset.",
+      "exceptions": "",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_28.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 29,
+      "events": 1,
+      "decision": "withhold",
+      "reason": "Single sample0 detection lacks complete context and repeatable population evidence. Exclude from the current subset.",
+      "exceptions": "",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_29.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 30,
+      "events": 214,
+      "decision": "propose_putative",
+      "reason": "Strong, repeatable source1457 negative/rebound waveform with passing R/Q and stable quarters. C31 has a different source footprint and waveform despite low shared-PC silhouette. Two core events occur during neighboring flat signal and motivate common-time exposure exclusion.",
+      "exceptions": "G3: Uncertain confidence, not failure;214 consistent high-amplitude events, no<2ms gaps and passing R/Q support an exception. | G5: C30/C31 silhouette0.079 is a review trigger, but their source peaks differ67.1um and waveforms/relative channel amplitudes differ markedly (raw r=-0.021); only one near-coincident pair. Do not merge. | G6: Two core events have neighboring flat traces; proposed common exclusion removes both. Remaining near-neighbor flags retain a repeatable local spike and stay annotated.",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_30.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 31,
+      "events": 100,
+      "decision": "hold",
+      "reason": "Plausible source1333 negative population but Q0.362, a short-event pair and sparse-quarter variation leave purity unresolved. C30 is spatially/morphologically distinct; do not merge because of low PC silhouette.",
+      "exceptions": "",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_31.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 32,
+      "events": 21,
+      "decision": "hold",
+      "reason": "Twenty-one source1077 events include plausible spikes amid pronounced baseline/quarter variation; Q0.309 and weak temporal evidence leave artifact contribution unresolved.",
+      "exceptions": "",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_32.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 33,
+      "events": 599,
+      "decision": "hold",
+      "reason": "Repeatable positive-leading source889 waveform with refractory support, but morphology and somatic interpretation remain unresolved; quarter correlation0.864 also triggers review. Bombcell NOISE alone does not establish artifact.",
+      "exceptions": "",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_33.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 34,
+      "events": 1,
+      "decision": "withhold",
+      "reason": "A lone positive transient in noisy context cannot support a recurrent unit, stability or isolation. Withhold from the current subset without claiming that the event is certainly non-neuronal.",
+      "exceptions": "",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_34.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 35,
+      "events": 1,
+      "decision": "withhold",
+      "reason": "Only a start-boundary detection; no complete context or population evidence supports inclusion.",
+      "exceptions": "",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_35.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 36,
+      "events": 1,
+      "decision": "withhold",
+      "reason": "Only a sample0 boundary detection; no complete context or population evidence supports inclusion.",
+      "exceptions": "",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_36.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 37,
+      "events": 1,
+      "decision": "withhold",
+      "reason": "Only a start-boundary detection; no complete context or population evidence supports inclusion.",
+      "exceptions": "",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_37.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 38,
+      "events": 2,
+      "decision": "withhold",
+      "reason": "One boundary event and one irregular off-center complete-context trace do not form a supported spike population. Same peak as C1/C2 does not rescue absent morphology/stability evidence.",
+      "exceptions": "",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_38.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 39,
+      "events": 5,
+      "decision": "hold",
+      "reason": "Five plausible centered negative source1212 spikes remain too sparse for single-unit isolation and stability. Hold rather than equating skipped metrics with noise.",
+      "exceptions": "",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_39.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 40,
+      "events": 2,
+      "decision": "withhold",
+      "reason": "One boundary event and one irregular complete trace without a consistent spatial spike population. No supported single-unit evidence.",
+      "exceptions": "",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_40.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 41,
+      "events": 4,
+      "decision": "hold",
+      "reason": "Four centered negative source1020 events confined to samples838075-840499 appear plausible, but the brief episode provides no across-recording stability or isolation evidence.",
+      "exceptions": "",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_41.png",
+      "internal_structure_review": false
+    },
+    {
+      "cluster_id": 42,
+      "events": 1,
+      "decision": "withhold",
+      "reason": "Only a start-boundary detection without complete context or recurrent unit evidence; exclude from the current subset.",
+      "exceptions": "",
+      "reviewer": "Finn (AI-assisted manual review)",
+      "date": "2026-12-09",
+      "evidence": "results/extra4_shank3/n5-workflow01/evidence/unit_42.png",
+      "internal_structure_review": false
+    }
+  ],
+  "followup_path": "results/extra4_shank3/n5-followup01",
+  "supporting_reports": [
+    {
+      "title": "Shared-core and shoulder exposure sensitivity",
+      "path": "results/extra4_shank3/n5-exposure02"
+    },
+    {
+      "title": "Bounded contrast measurements and C9 raw cross-check",
+      "path": "results/extra4_shank3/n5-review-notes01"
+    }
+  ],
+  "review_sections": [
+    {
+      "title": "Three separate results",
+      "text": "Kilosort:17,349 events /43 clusters (14 good,29 mua). Bombcell:5 GOOD,10 MUA,28 NOISE. Manual protocol v1:10 proposed putative candidates,22 holds,11 withholds. No assignments, original labels or frozen thresholds changed. These are proposals, not user acceptance or neuron ground truth."
+    },
+    {
+      "title": "Proposed subset",
+      "text": "C0,C4,C9,C11,C13,C14,C15,C19,C20,C30. The10 candidates contain15,199 original events. Each non-passing gate has an explicit manual resolution below. Rare short-interval/possible repeated detections remain disclosed; acceptance would not imply a perfectly pure event list."
+    },
+    {
+      "title": "Exposure proposal, not adopted",
+      "text": "Retain original samples[100,2999900), excluding the pinned N1 shared core (at least256/512 simultaneously raw-flat channels) expanded by500 samples on either side, with overlaps merged. This removes72,005 core samples and9,555 shoulder samples from both events and exposure, leaving2,918,240 samples /289.5079365079365 seconds. Candidate events would become15,162:16 core and21 shoulder events omitted, no candidate boundary events. Other channel/neighborhood guards remain annotations. No per-channel censoring or time-masked sorting is proposed."
+    },
+    {
+      "title": "Why retain the shoulder?",
+      "text": "Core examples contain flat acquisition traces, sometimes with plausible spikes on remaining channels. Shoulder examples include large baseline ramps, especially C0/C11/C13/C15. Core-only exclusion would retain these visibly disrupted periods. The500-sample margin (49.603ms per side) is a declared analysis convention, not a measured universal recovery time. Away means outside this mask, not guaranteed clean. Rate differences are observed-event sensitivities with matching duration, not corrected biological firing rates."
+    },
+    {
+      "title": "Bounded review and unresolved outcomes",
+      "text": "Reviewed all43 inventory and structure entries,538 time-spaced raw examples and195 saved flag examples. All903 pairs were screened numerically;54 pair panels are supplied. Visual pair review targeted connected identity warnings and candidate neighbors, not a claim that every pair panel was individually adjudicated. C1/C2 and C25/C26 remain unresolved; no merge is adopted. C33 is a repeatable positive-leading population held for interpretation, not declared noise solely from Bombcell. Sparse plausible spikes remain holds; boundary-only and unsupported irregular populations are withheld."
+    },
+    {
+      "title": "Manual exceptions and limits",
+      "text": "C0/C11/C15 raw contrasts support retaining their unchanged parents despite PC branches/tails, with quantitative limitations recorded. C9 remains Bombcell NOISE but has consistent negative raw evidence. C20 is a qualified low-count candidate. These interpretive exceptions are reviewable scientific judgments under v1, not automated classifications. No across-shank identity claim or validated split is made."
+    }
+  ]
+}

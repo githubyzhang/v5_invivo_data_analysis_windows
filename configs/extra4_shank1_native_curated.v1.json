@@ -1,0 +1,34 @@
+{
+  "schema": "native-manual-subset-v1",
+  "state": "user_accepted",
+  "acceptance_date": "2026-12-09",
+  "authorization": "User explicitly accepted the shank3 subset and exposure policy and the pending shank1 subset and policy; authorized N6.",
+  "run_id": "n3-signed-scale-01",
+  "accepted_cluster_ids": [
+    1,
+    4,
+    7,
+    10,
+    11,
+    24,
+    25
+  ],
+  "protocol": "configs/manual_curation_protocol.v1.json",
+  "proposal": "configs/extra4_shank1_n3_curation.proposed.json",
+  "proposal_sha256": "cb1387eb4ac349a2abf8e52140a469a43098a061d6a8097ac4f34ff57158a473",
+  "exposure_policy": {
+    "retained_half_open_samples": [
+      100,
+      2999900
+    ],
+    "additional_excluded_intervals": [],
+    "exclude_incomplete_boundary_context": true,
+    "other_quality_flags": "annotations",
+    "fs_hz": 10080
+  },
+  "retained_events": 10583,
+  "excluded_boundary_events": 0,
+  "retained_duration_seconds": 297.5992063492063,
+  "assignment_edits": false,
+  "derived_output": null
+}

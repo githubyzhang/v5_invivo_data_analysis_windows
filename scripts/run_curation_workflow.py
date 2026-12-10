@@ -54,6 +54,11 @@ def main():
         followup_manifest=local(ledger['followup_path'])/'manifest.json'
         verify_manifest(followup_manifest)
         sources.append(followup_manifest)
+    for item in ledger.get('supporting_reports',[]):
+        from run_sorting import verify_manifest
+        supporting_manifest=local(item['path'])/'manifest.json'
+        verify_manifest(supporting_manifest)
+        sources.append(supporting_manifest)
     save(out/'provenance.json',{p.relative_to(ROOT).as_posix():sha(p) for p in sources})
     manifest(out)
     print('COMPLETE',out)

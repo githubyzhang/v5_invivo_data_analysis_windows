@@ -37,6 +37,11 @@ def render(config, output, ledger):
     intro+='</table>'
     for section in ledger.get('review_sections',[]):
         intro+='<h2>'+esc(section['title'])+'</h2><p>'+esc(section['text'])+'</p>'
+    for item in ledger.get('supporting_reports',[]):
+        target=local(item['path'])/'index.html'
+        if not target.is_file(): raise ValueError('Missing supporting report: '+str(target))
+        href=os.path.relpath(target,output).replace(chr(92),'/')
+        intro+='<p><a href="'+esc(href)+'">'+esc(item['title'])+'</a></p>'
     intro+='<p><a href="gates/whole-cluster-gates.csv">Numerical gates CSV</a> Â· <a href="gates/all-pairs.csv">All-pair screen CSV</a> Â· <a href="manual-ledger.snapshot.json">Manual ledger</a></p>'
     (output/'index.html').write_text('<!doctype html><meta charset="utf-8"><title>Curation workflow review</title><style>body{font:16px system-ui;margin:32px}table{border-collapse:collapse}td,th{border:1px solid #ccc;padding:10px;vertical-align:top}td:nth-child(6){min-width:420px}</style><h1>'+esc(ledger['run_id'])+'</h1><p>Original Kilosort labels, configured Bombcell assessment and manual decisions remain separate. Holds are valid review endpoints; proposals are not acceptance.</p><p>'+esc(summary)+'</p>'+intro+'<h2>All-cluster decisions</h2><table><tr><th>Cluster</th><th>Kilosort</th><th>Bombcell</th><th>Events</th><th>Manual state</th><th>Reason and exceptions</th><th>Numeric gates</th><th>Evidence</th></tr>'+''.join(body)+'</table>',encoding='utf-8')
 
