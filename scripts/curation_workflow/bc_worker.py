@@ -1,6 +1,6 @@
 """Official Bombcell assessment of corrected signed-scale N3; original outputs immutable."""
 from pathlib import Path
-import json,hashlib,shutil,sys,importlib.metadata,subprocess,argparse
+import json,hashlib,shutil,sys,subprocess,argparse
 import numpy as np
 import matplotlib
 matplotlib.use('Agg')

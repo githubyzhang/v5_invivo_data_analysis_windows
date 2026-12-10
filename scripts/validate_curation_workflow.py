@@ -1,8 +1,7 @@
 """Read-only two-generation regression, including rebuilt evidence and decision lineage."""
 import argparse,json
-from pathlib import Path
 import numpy as np
-from curation_workflow.core import ROOT,local,read,save,rows,validate,compare_tables,manifest
+from curation_workflow.core import local,read,save,rows,validate,compare_tables
 
 def check(reference,result):
     config=read(result/'effective-config.json');cfg,ledger=validate(config)

@@ -6,7 +6,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from run_sorting import ROOT,read
 from .evidence import table,select
-from native_production import waveforms,FS
+from native_production import waveforms
 def run(config, output):
     RUN=ROOT/config["run"]; OUT=Path(output)
     dest=OUT/'visual20';dest.mkdir(exist_ok=False)

@@ -9,7 +9,6 @@ from run_sorting import ROOT,read,save,sha,verify_manifest
 from native_production import FS,waveforms,short_isi,second_edges,rate
 from curation_review import criteria,acg
 from review_pilot_round2 import cross_lags,features,pca_projection
-from compare_sorting_runs import matches
 
 def table(path,rows):
     with path.open('w',newline='',encoding='utf-8') as f:

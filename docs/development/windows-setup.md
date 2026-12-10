@@ -1,91 +1,50 @@
 # Windows setup and evidence recovery
 
-Updated: 2026-12-08. The only active project/repository root is `C:\Projects\invivo_extracellular_data_analysis`. The temporary nested `windows-kilosort` checkout has been flattened without changing Git history. The consolidation checkpoint was `92da0b2c30c70132a8cd4f44a6bb545e59fc463f` (then `master`, without a remote). As checked on 2026-12-02, the active branch is `main` and `origin` is `https://github.com/githubyzhang/v5_invivo_data_analysis_windows.git`. Use `git status` and `git remote -v` to inspect the current checkout; this historical checkpoint is not a reset target. The current Mac detector now has its own `.venv-detector`, source subset and root launcher; [its integration guide](../CUSTOM_PIPELINE_WINDOWS.md) owns setup and commands. It does not change the Kilosort environments.
-
-The inherited [Mac setup](setup.md) is historical; do not execute its dependency-install commands in the root Windows `.venv`. Use the separate [current detector guide](../CUSTOM_PIPELINE_WINDOWS.md) for `.venv-detector`.
-
-## Native-input workflow and historical commands
-
-New production uses native-int16 ADC-count exports and the user-confirmed 10,080-Hz rate; see the [current sequence](roadmap.md#agreed-production-sequence). CP2 used 10,000 Hz for historical comparison. Do not edit its config or replay its existing output destination to start production; [N1](rounds/2026-12-08-09-n1-native-production-setup.md) prepared four new preflight-only configurations and audited downstream time assumptions. Its report records validated inputs and the remaining native report-adapter work.
-
-The isolated `.venv-conversion-v2` contains the tested conversion package 2.0.0; root `.venv` remains the sorter environment. [Conversion acceptance](rounds/2026-12-08-01-conversion-v2-acceptance.md) owns versions, commands and validation. Exports are under `data/conversion-v2-extra4-01/kilosort-int16/`; `export.json` and matching probe files own source ordering and calibration. Package shank1 corresponds to project shank0. ADC counts are not input-referred volts; [CP1 integration](rounds/2026-12-08-04-cp1-native-int16-preflight.md) records reader scaling/polarity validation.
-
-The pilot commands below reproduce historical evidence. The current runner supports separate 512-channel shanks; joint 2,048-channel support remains J1 work. No native production launcher or joint runner is claimed here.
+The active root is `C:\Projects\invivo_extracellular_data_analysis`. Run commands from this folder. The [roadmap](roadmap.md) owns status; the [curation runner](../CURATION_RUNNER.md) owns production execution. Old bootstrap and pilot commands are in the [archived setup guide](../../archive/docs/pre-cleanup-2026-12-09/windows-setup.md).
 
 ## Local runtime
 
-`.python` contains Python 3.12.10. `.venv` contains the pilot package set with FAISS changed from 1.16.0 to 1.13.2 to resolve the Windows DLL block. `.venv-gui` adds Qt6 and references those local pilot packages; `.venv-phy` is unchanged. Active sorting and GUI locks are [requirements-windows-lock.txt](../../requirements-windows-lock.txt) and [requirements-windows-gui-lock.txt](../../requirements-windows-gui-lock.txt). Original locks remain frozen in the evidence; do not overwrite them. Both active environments pass pip check. No Mac environment is used.
+| Environment | Purpose and version evidence |
+| --- | --- |
+| `.python` | Local Python 3.12.10 runtime |
+| `.venv` | Kilosort 4.1.7, Torch 2.11.0+cu128, FAISS 1.13.2; [lock](../../requirements-windows-lock.txt) and each run's environment/contract |
+| `.venv-bombcell` | Bombcell 0.94; [reviewed parameter profile](../../configs/bombcell_native.v1.json), per-assessment environment lock and provenance |
+| `.venv-conversion-v2` | Tested conversion package 2.0.0; [acceptance record](rounds/2026-12-08-01-conversion-v2-acceptance.md) |
+| `.venv-gui` / `.venv-phy` | Qt6 Kilosort GUI / separate Qt5 Phy; [viewer guide](viewers.md) |
+| `.venv-detector` | Separate imported Mac detector; [setup and lock](../CUSTOM_PIPELINE_WINDOWS.md#source-and-environment) |
 
-**Resolved:** Smart App Control rejects the published FAISS 1.16.0 DLL on this machine but accepts the compatible 1.13.2 release. FAISS is the only changed dependency; Kilosort remains 4.1.7 and Torch remains 2.11.0+cu128. Nearest-neighbor results match NumPy, Kilosort's graph calculation and CUDA pass, and the GUI constructs/closes offscreen with explicit local INI settings. Smart App Control remains enabled; no security policy or installed upstream code was patched. This is runtime validation, not proof that future sorting is bitwise equivalent to the original pilot.
+Do not install root historical `requirements.txt` into the Windows sorter environment. Do not execute environments inside `worker_returns`. FAISS 1.13.2 resolves the documented Windows DLL failure while retaining Smart App Control; [repair record](rounds/2026-11-22-03-windows-dll-repair.md). A fresh environment recreation must honor matching package/CUDA versions and pass the signed-reader checks before sorting. Historical bootstrap helpers restore old packages and are archived operational tools, not current setup recipes.
 
-To apply the repair after restoring the historical environment:
-
-```powershell
-& ./.venv/Scripts/python.exe -B -m pip install --no-deps faiss-cpu==1.13.2
-& ./.venv/Scripts/python.exe -B -m pip check
-& ./.venv-gui/Scripts/python.exe -B scripts/check_sorting_runtime.py --gui --output results/NEW-RUNTIME-CHECK.json
-```
-
-For offline repair, use the retained wheel under `results/dll-repair-2026-11-22/wheels/` with `--no-index --no-deps`. Its SHA-256 is recorded in the repair round. A full recreation needs the matching CUDA PyTorch distribution from its cu128 index as well as the active lock. Avoid an unpinned FAISS upgrade; preserve changed versions in every future run's environment metadata.
-
-PowerShell from the project root:
+Routine checks (no sorting):
 
 ```powershell
-$py = '.\.venv\Scripts\python.exe'
-& $py -B -m pip check
-& $py -B scripts/review_units.py --evidence worker_returns/extra4_shank0/pilot01/received --output results/extra4_shank0/NEW-REVIEW-NAME
-# Optional inherited detector tests, with a Windows-local plotting cache:
-$env:MPLCONFIGDIR = Join-Path $PWD 'results/matplotlib-cache'
-& $py -B -m unittest discover -s tests
+.\.venv\Scripts\python.exe -m pip check
+.\.venv\Scripts\python.exe -m unittest discover -s tests -p test_native_signed_reader.py
+.\.venv\Scripts\python.exe -m unittest discover -s tests -p test_curation_workflow.py
 ```
 
-Use a new report output path every time. `report-manifest.json` is written last and marks completion. `pilot01-review01` is preserved as initial bootstrap evidence; `pilot01-review02-local` validates the consolidated environment. See [viewer instructions](viewers.md) for the root launch buttons.
-
-## Storage and preservation
-
-- `data/extra4_shank0_float32.bin`: historical float16-derived pilot binary; 6,144,000,000 bytes, SHA-256 `11cd033eb0bda858f7598123a795f198078cc227d98d92543e8ea88f9e12eff0`. Never modify it.
-- `data/w14-extra4-inputs01/`: historical float16-derived, verified shanks1-3 binaries, probes and maps. [W14 metadata](../../configs/extra4_remaining_shanks_w14.proposed.json) owns exact input identities and historical channel proposals; the [selected-run registry](../../configs/extra4_working_runs.v1.json) owns the subsequently adopted runs.
-- `configs/pilot01/`: byte-preserved config and original global/binary-channel geometry. Relative data paths are interpreted from the project root.
-- `worker_returns/extra4_shank0/pilot01/`: frozen return ZIP, verified extraction, and original recovery record. Historical absolute paths in that recovery record describe the original operation and are not current dependencies.
-- `worker_returns/worker-snapshot/`: entire former worker, including Git history, original environments, source data/results, viewer playground, later documentation and locks. This is ignored historical evidence, not an active project or environment. Its old absolute paths must remain unchanged.
-- `viewing/pilot01-playground/`: migrated mutable viewer copy. Only copied params.py points to the root data; original output/labels remain preserved. New GUI runs stay under viewing/gui_runs.
-- `results/migration-2026-11-22/`: complete before/after preservation manifest and migration checks. `get_started/`: original delivery package, ignored.
-
-The old sibling worker path is no longer needed. Originals have been preserved in the snapshot rather than discarded. Source data, evidence, outputs, viewer caches and all environments are ignored; source/configuration/docs and small locks are versioned. Do not use old environment executables inside the snapshot. To recover another copy of the frozen pilot, `scripts/recover_pilot.py --worker worker_returns/worker-snapshot --destination worker_returns/NEW-RECOVERY` can be run using root `.venv`.
-
-For future offline environment recreation, `scripts/create_local_environments.py --worker worker_returns/worker-snapshot` requires new destination runtime/environment directories and refuses existing ones. It restores the historical package versions including FAISS 1.16.0, regenerates paths/launchers, and checks archived locks without executing old environments. Apply the FAISS repair above afterward; active and historical locks intentionally differ.
-
-No original launcher was rerun. It assumes a complete original worker layout/transfer manifest; do not run it against the frozen return extraction. Any new sorting requires a distinct run name, resolved settings, source hashes and a recorded hypothesis.
+For execution/replay, use the [runner commands](../CURATION_RUNNER.md#commands). Separate shanks are supported; joint 2,048-channel execution remains J1 work. The GUI defaults are historical and bypass the guarded production path.
 
 ## Source recordings located on Windows
 
-User-supplied source directory (2026-11-22): `C:\DATA\cnea_data\invivo\26-11-06\0192`. Treat its contents as read-only. Read-only HDF5 header inspection confirms `extra_4_signals.h5`, `extra_5_signals.h5` and `extra_6_signals.h5` each contain float16 `signals` shaped `(2048, 3000000)`. The directory also contains earlier recordings/reference files and injection recordings. Injection-pattern signals have shapes `(2048, 24000000)` and `(2048, 9000000)` and remain separate scope.
+Read-only source directory: `C:\DATA\cnea_data\invivo\26-11-06\0192`. `extra_4.h5` is the original uint16 ADC recording; `extra_4_signals.h5` is the older float16-derived file. They are not interchangeable. Use the raw-derived native-int16 exports for new sorting, retaining both originals.
 
-W14 has completed and independently verified the remaining extra_4 shank exports; see its metadata above. Extra_5 export is outside the current milestone. W6 established the historical `extra_4_signals.h5` SHA-256 (`3bedaa51bca65205dcc81e25ef48f249c9f1ea34346f4cfd7327e26269bd9755`) and exact agreement of every mapped shank0 value with the verified pilot binary; native custom-detector arrays also match the Mac fixture. extra_5/6 header inspection alone is not full content/hash verification; establish their source hashes and mapping/export checks before new runs. The shank0 binary remains the pilot's authoritative sorting input. extra_6 and stimulation-period work remain deferred.
+`data/conversion-v2-extra4-01/kilosort-int16/` contains native binaries, probes and `export.json`. Package shank1 corresponds to project shank0. Binary columns use ascending source-electrode IDs. The [conversion acceptance](../../configs/extra4_conversion_v2_acceptance.v1.json) owns source/export hashes. Calibration is supplied by the signed reader; ADC counts are not input-referred voltage. The [quality reference](../WINDOWS_QUALITY.md) explains polarity and masks.
 
-The original `extra_4.h5` contains uint16 ADC data and is distinct from the float16 `extra_4_signals.h5`. The [conversion acceptance metadata](../../configs/extra4_conversion_v2_acceptance.v1.json) owns raw-source/export verification. Preserve both source files; use the raw-derived native-int16 export for new sorting.
+## Storage and preservation
 
-## Reproduce targeted Round 1 evidence
+- `data/`, `results/`, `outputs/`, `viewing/`, environments, `get_started/` and `worker_returns/` are ignored by Git. Commit/push does not back them up.
+- `worker_returns/worker-snapshot/` is the complete archived former worker, including its original history/environments/paths. It is not a second active checkout. Keep it unchanged.
+- `worker_returns/extra4_shank0/pilot01/` preserves the pilot return, verified extraction and recovery evidence. `data/extra4_shank0_float32.bin` and `data/w14-extra4-inputs01/` are historical float16-derived inputs.
+- `custom_pipeline/mac_2026_11_23/` is an immutable imported subset, verified by `UPSTREAM_FILES.json`. The complete detector package remains in `worker_returns/mac-current-pipeline-2026-11-23/received/`.
+- Mutable viewer copies belong under `viewing/`; frozen sorter outputs/labels are never edited in place. Native run metadata and the current ledgers identify the relevant sort.
+- Reproduction uses new result paths, explicit configs and original input identities. Verify a backup destination and copied hashes before calling it a backup.
 
-Use root `.venv`; choose a new output name. This reads the verified local binary and frozen results without running Kilosort or changing labels:
+The old sibling worker directory is not required. Frozen absolute paths describe earlier operations, not current dependencies. The [archive catalog](../../archive/README.md) explains why historical code and contracts retain their paths.
 
-```powershell
-& ./.venv/Scripts/python.exe -B scripts/review_pilot_round1.py --evidence worker_returns/extra4_shank0/pilot01/received --binary data/extra4_shank0_float32.bin --output results/extra4_shank0/NEW-ROUND1-REVIEW
-& ./.venv/Scripts/python.exe -B scripts/validate_round1_review.py --report results/extra4_shank0/NEW-ROUND1-REVIEW --evidence worker_returns/extra4_shank0/pilot01/received --binary data/extra4_shank0_float32.bin
-& ./.venv/Scripts/python.exe -B -m unittest discover -s tests -p test_round1_review.py
-```
+## Historical reproduction links
 
-The mechanical generator does not make curation decisions. Complete visual review, add findings/proposals and refresh the report manifest before handing off a finished packet. The finalized 2026-11-23 packet is `results/extra4_shank0/pilot01-round1/`; its methodology and file schemas are in [the quality contract](../WINDOWS_QUALITY.md#targeted-round-1-raw-review).
-## Reproduce Round 2 evidence
-
-Use a fresh output path for every execution. The completed reviewed packet is `results/extra4_shank0/pilot01-round2-reviewed`; `pilot01-round2` is an intermediate rendering. From the project root:
-
-```powershell
-$env:MPLCONFIGDIR = Join-Path $PWD 'results/matplotlib-cache'
-& ./.venv/Scripts/python.exe -B scripts/review_pilot_round2.py --evidence worker_returns/extra4_shank0/pilot01/received --binary data/extra4_shank0_float32.bin --output results/extra4_shank0/pilot01-round2-new --source-h5 C:/DATA/cnea_data/invivo/26-11-06/0192/extra_4_signals.h5
-& ./.venv/Scripts/python.exe -B scripts/validate_round2_review.py --report results/extra4_shank0/pilot01-round2-new --evidence worker_returns/extra4_shank0/pilot01/received --binary data/extra4_shank0_float32.bin
-& ./.venv/Scripts/python.exe -B scripts/review_pilot_clipping_guard.py --evidence worker_returns/extra4_shank0/pilot01/received --binary data/extra4_shank0_float32.bin --output results/extra4_shank0/pilot01-round2-new/clipping-guard
-& ./.venv/Scripts/python.exe -B -m unittest discover -s tests -p test_round2_review.py
-```
-
-Run the independent audit before adding the guard supplement or reviewed prose. Each refuses overwriting its existing destination. The HDF5 option performs a bounded read-only source comparison, not full-source hashing. Guard replay imports the inherited flat-mask helpers; it does not run the Mac detector or change Kilosort settings. After visual review, add findings and pending proposals separately, then refresh the root SHA-256 manifest recursively to include every file except the root manifest itself. The [quality contract](../WINDOWS_QUALITY.md#round-2-pair-disturbance-and-guard-review) defines the evidence and its limits.
+<a id="native-input-workflow-and-historical-commands"></a>
+<a id="reproduce-targeted-round-1-evidence"></a>
+<a id="reproduce-round-2-evidence"></a>
+Pilot bootstrap, FAISS repair commands, Round 1/2 reproduction and original storage details remain in the [archived setup guide](../../archive/docs/pre-cleanup-2026-12-09/windows-setup.md). They are scoped to those results and cannot be substituted for native production instructions.

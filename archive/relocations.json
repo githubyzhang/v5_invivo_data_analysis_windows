@@ -1,0 +1,72 @@
+[
+  {
+    "original_path": "docs/METHODS.md",
+    "archive_path": "archive/docs/mac-pre-windows/METHODS.md",
+    "original_sha256": "5ba0cef6bef24ae1d6b25b85483203c683d8bbe65611615bc480753118223e12",
+    "archive_sha256": "cdfbc86ac41c05ca8ad48528d4d763cb611923ff7e9df7b11d61ca01e9767037",
+    "change": "Archive notice and relative Markdown link relocation only"
+  },
+  {
+    "original_path": "docs/DECISIONS.md",
+    "archive_path": "archive/docs/mac-pre-windows/DECISIONS.md",
+    "original_sha256": "89a4b40374aa98a99b0e8fdb6579fe04e9b7a4704506e6c7c3755f514f2dc90a",
+    "archive_sha256": "4c9d328a9a697352eaf548796f02bc5ab8e2d68dbd701c293e4fd14761a12eec",
+    "change": "Archive notice and relative Markdown link relocation only"
+  },
+  {
+    "original_path": "docs/OUTPUTS.md",
+    "archive_path": "archive/docs/mac-pre-windows/OUTPUTS.md",
+    "original_sha256": "ba4fd2d69a1623e9e5fd041fc66ea6fd35697a3e0c0b4a98bdc0971effb4ed7c",
+    "archive_sha256": "58d56f0f42c96d24c46a660249ddb17c5975024ded12b5d2b9df32f82b2bb177",
+    "change": "Archive notice and relative Markdown link relocation only"
+  },
+  {
+    "original_path": "docs/PROGRESS.md",
+    "archive_path": "archive/docs/mac-pre-windows/PROGRESS.md",
+    "original_sha256": "5547ab67ff3c59ff81136da11e678456ffee45234b808fde260f885b86d43e88",
+    "archive_sha256": "0e7bea390b09689148a09a6674fd36ba48c66b74da3c9dc9a1bf1b9c12914f71",
+    "change": "Archive notice and relative Markdown link relocation only"
+  },
+  {
+    "original_path": "docs/VIEWER_HANDOFF.md",
+    "archive_path": "archive/docs/mac-pre-windows/VIEWER_HANDOFF.md",
+    "original_sha256": "ae38acfd3ad5abfdafb79267b01233d626584ee9c59b11dfa006b4c8f9ea21f4",
+    "archive_sha256": "8ddd4641f3207d2c6ed436d1c308cb3cd03128d7c01c29798f01a5871c7f8e22",
+    "change": "Archive notice and relative Markdown link relocation only"
+  },
+  {
+    "original_path": "docs/development/setup.md",
+    "archive_path": "archive/docs/mac-pre-windows/setup.md",
+    "original_sha256": "a05af73fc03517d9f1b2e553edc1b13f174d022023118b8dd1c82677694997c6",
+    "archive_sha256": "4ea0b46d388fcc6ef91cdab03aeeebf087120b88b18539e3206858156522c2ab",
+    "change": "Archive notice and relative Markdown link relocation only"
+  },
+  {
+    "original_path": "docs/WINDOWS_QUALITY.md",
+    "archive_path": "archive/docs/pre-cleanup-2026-12-09/WINDOWS_QUALITY.md",
+    "original_sha256": "cd833d8a6c5a756d65c592c4850ed301b2d4de8be291cf45f82b025a626e7acb",
+    "archive_sha256": "7714aa0cf575fb97bde17469c85b2b880e142029057c28ab1f00e5ecec56fca0",
+    "change": "Archive notice and relative Markdown link relocation only"
+  },
+  {
+    "original_path": "docs/development/windows-setup.md",
+    "archive_path": "archive/docs/pre-cleanup-2026-12-09/windows-setup.md",
+    "original_sha256": "301227262a4e39a43c4d09c9dd70586b5e1d79b7b73b21919a6e5ce087e0a271",
+    "archive_sha256": "39aea56ebdbfcc435c17c5c09c0a37aaad2b4073cfac7dbddc99c80b70938c57",
+    "change": "Archive notice and relative Markdown link relocation only"
+  },
+  {
+    "original_path": "docs/development/roadmap.md",
+    "archive_path": "archive/docs/pre-cleanup-2026-12-09/roadmap.md",
+    "original_sha256": "407ea23f327888524be1a3ce623d2cbfe1ebb6196b54861f552cb4557fe2d193",
+    "archive_sha256": "331f30c29cbccbe832ab1378567d4088f95ace4d6e26801211610726006a3ece",
+    "change": "Archive notice and relative Markdown link relocation only"
+  },
+  {
+    "original_path": "docs/README.md",
+    "archive_path": "archive/docs/pre-cleanup-2026-12-09/documentation-map.md",
+    "original_sha256": "6d1b575ae5cbaec61e49d941e390da7e79d7e560127a68732d59b24aa012587b",
+    "archive_sha256": "b1a8838d41772a174d2167211734999b325d6c4f37881abe29d9481d08edab7d",
+    "change": "Archive notice and relative Markdown link relocation only"
+  }
+]

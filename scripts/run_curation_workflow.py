@@ -1,5 +1,5 @@
 """Reusable entrypoint: existing sort replay, fresh evidence/BC, or explicit guarded sort."""
-import argparse, subprocess, sys
+import argparse, subprocess
 from pathlib import Path
 from threadpoolctl import threadpool_limits
 from curation_workflow.core import ROOT,read,save,local,fresh,validate,manifest,compare_tables,sha,sort_destination

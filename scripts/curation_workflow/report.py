@@ -1,7 +1,7 @@
 """Render judgments from a separate ledger. Never infer scientific acceptance."""
 import html, os
 from collections import Counter
-from .core import ROOT,read,rows,save,local
+from .core import read,rows,save,local
 
 def render(config, output, ledger):
     gates={int(r['cluster']):r for r in rows(output/'gates/whole-cluster-gates.csv')}

@@ -4,7 +4,6 @@ import csv,json,hashlib
 from collections import Counter
 import numpy as np
 from sklearn.metrics import silhouette_score
-from threadpoolctl import threadpool_limits
 from run_sorting import verify_manifest
 
 ROOT=Path(__file__).resolve().parents[2]

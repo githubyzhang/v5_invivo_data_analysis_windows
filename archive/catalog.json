@@ -1,0 +1,2640 @@
+{
+  "schema": "project-archive-catalog-v1",
+  "date": "2026-12-09",
+  "baseline_commit": "05af6dd",
+  "scope": "All 453 tracked files at start of cleanup; new archive and audit infrastructure is additional",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "status": "operational_support",
+      "reason": "Root launcher, lock or repository metadata retained"
+    },
+    {
+      "path": ".gitignore",
+      "status": "operational_support",
+      "reason": "Root launcher, lock or repository metadata retained"
+    },
+    {
+      "path": "AGENTS.md",
+      "status": "active_reference",
+      "reason": "Authoritative current reference or project convention"
+    },
+    {
+      "path": "Open Kilosort GUI.cmd",
+      "status": "operational_support",
+      "reason": "Root launcher, lock or repository metadata retained"
+    },
+    {
+      "path": "Open Sorted Results in Phy.cmd",
+      "status": "operational_support",
+      "reason": "Root launcher, lock or repository metadata retained"
+    },
+    {
+      "path": "README.md",
+      "status": "active_reference",
+      "reason": "Authoritative current reference or project convention"
+    },
+    {
+      "path": "analysis/activity_report.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "1e90407b32875d938ba7a56890f895aa1850e1e109d2959413bb4ebe0cccc8b5"
+    },
+    {
+      "path": "analysis/activity_slides.mjs",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "f44c60845ad2860b84054c01787ea2e272a58e710321896bcbd03e9265300dc1"
+    },
+    {
+      "path": "analysis/audit_focused_ma50.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "a979a9398d38712150f705119518fbd922cc0a3304b484940e5dad864d290ada"
+    },
+    {
+      "path": "analysis/audit_spike_outputs.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "204b56f00ce298c6a905010cf07aa0c608adf97afd48d2ba0055ff0007dd1ae8"
+    },
+    {
+      "path": "analysis/compare_detectors.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "480ecce42ea44b610ff8b700452237bc9ed69bd81a7a5e414486109168dc53f3"
+    },
+    {
+      "path": "analysis/compare_ma_windows.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "a4533e7c263b8be06965766c0fd40aba1f0fcbe845c11771cfb8f85299697c76"
+    },
+    {
+      "path": "analysis/detect_recordings.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "81db6237f07cbbc25917de4e32de2a16c88cf7a3ce1e45ce2b87c43ed3b6f8ea"
+    },
+    {
+      "path": "analysis/finalize_activity_report.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "be57ee01586d14c669efe7d01613b73824f3d3976d42f9fcb7fcbd2f0cb3779c"
+    },
+    {
+      "path": "analysis/fixed_reference_thresholds.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "35c992c37b64aa61b156c635ffbeac2c6d406d6276a7483aad625b548af34571"
+    },
+    {
+      "path": "analysis/focused_ma50_review.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "cd46e814decf16f0c114a17f5a7997346ed0bc228bddc372578c6cf5639a536a"
+    },
+    {
+      "path": "analysis/local_artifact_review.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "1a9ba8eccc1d4536c6ec060ab0b862569118268cd411ba7e3a4c9a4bd7b4f089"
+    },
+    {
+      "path": "analysis/pilot.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "1931ab10fd956bd5a9cd6df53c0e1fcd77ddc0a4af5db9168acdc83a56a6bf30"
+    },
+    {
+      "path": "analysis/prepare_kilosort_worker.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "22a9c266488a77f071a0449b6a77e7028202a8064ea55ac71023168a360700c9"
+    },
+    {
+      "path": "analysis/report_comparison.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "2e76db347b1d38de3e8921a3f17fb63ccc603f3d3737d3a03a128333a6770cda"
+    },
+    {
+      "path": "analysis/report_frozen_guards.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "e4b0d3b0f15581250453d4066872758c16326f7851ef44971d973ea0e43ee531"
+    },
+    {
+      "path": "analysis/report_local_artifacts.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "7e3347073274d392314fbbc40d188716d868b11302f815862c6d0edff6729fae"
+    },
+    {
+      "path": "analysis/report_shared_artifacts.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "a90f8fd29a0efdfd0877a0b37b44b1eebef2b700b6ff257c06da975de1a6dddc"
+    },
+    {
+      "path": "analysis/review_pilot.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "dbeb9fb500000b25f6a4408b636c732883c2efce2dc106fecd8dea8f47771dfb"
+    },
+    {
+      "path": "analysis/review_reference_stability.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "83f9f4d86dd32f6b9ddfe3dddad847626e48562127672a8b39c9f334b2e9c250"
+    },
+    {
+      "path": "analysis/review_stable_channels.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "e5c9256cb60d4b5f04cdf9783e572ff128a459c3852e1b57e80d57b4053e7d50"
+    },
+    {
+      "path": "analysis/shared_artifacts.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "070e5274936c0dfe4754fedfb3e77c8650808c6145e26c30e3d13078c6efc8de"
+    },
+    {
+      "path": "analysis/validate_frozen_guards.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "34f8ef1de5ddde58fdc282e9a65a0dea2119871e7bb79517080c54e477a09c39"
+    },
+    {
+      "path": "configs/bombcell_native.v1.json",
+      "status": "active_configuration",
+      "reason": "Current workflow, frozen protocol, selected run or explicit adoption/proposal"
+    },
+    {
+      "path": "configs/extra4_collaborator_survey.v1.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "c5944f48d278cb525923d09ecf60fcd523f07825e97222b985e35641ef09e6bc"
+    },
+    {
+      "path": "configs/extra4_conversion_v2_acceptance.v1.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "4a62407ead2378fa6781cb2ab0211210109558037b68d50f002e954c6d66762d"
+    },
+    {
+      "path": "configs/extra4_corrected_quality.v1.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "b47d0aa97e08eca24a62fb07db7e5312d02c16ba9ecb0fb12d095f59412a4d9d"
+    },
+    {
+      "path": "configs/extra4_cp1_acceptance.v1.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "a3cdf8abbb8b0b02c3e04cbab73dc66a811362f9138762cc6daf6d8d9f97ac77"
+    },
+    {
+      "path": "configs/extra4_cp2_native_result.v1.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "6b59e89d3e68e59918b43010f01a9ecb5b8afcbf7336d092d8f922f5899234b0"
+    },
+    {
+      "path": "configs/extra4_cp3_comparison.v1.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "408255887d427326ba7b974f2cb7bd6fceba751cea6fc3f6a375e10917811c6b"
+    },
+    {
+      "path": "configs/extra4_cp4_focused_review.v1.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "1076b0035ba13ab2a409345c0aa411f0ae586d2b41042bee066bbae61a8d27a7"
+    },
+    {
+      "path": "configs/extra4_detailed_pdf.v1.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "725d0250b3e690497e90b2f2777b0a2f8f83b3ab17924ffa656effd4c85ac46a"
+    },
+    {
+      "path": "configs/extra4_hr1_plan.v1.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "4b0d6c9f32c6e6689a196d45771982f765c54b81040e90facc25da743d39b485"
+    },
+    {
+      "path": "configs/extra4_hr2_review.v1.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "e11bf2262a14a005f86f201fbc51cbe2cab5269566d4f3e4593850ce684ffac7"
+    },
+    {
+      "path": "configs/extra4_n1_production_setup.v1.json",
+      "status": "active_configuration",
+      "reason": "Current workflow, frozen protocol, selected run or explicit adoption/proposal"
+    },
+    {
+      "path": "configs/extra4_pair_decisions.v1.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "e3dc7a2ec09875d4051b7cc8fc8940c4c8adddc404b08519b638465410c89957"
+    },
+    {
+      "path": "configs/extra4_pair_spatial.v1.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "81c58029397b2cd2a21c5facf779e01834a795b737ec93d22f411e5adec6a0c8"
+    },
+    {
+      "path": "configs/extra4_release.v1.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "88a06dfee6d5268543cb7b9f4818d728ca2a70e82b8a980f9b12760dd702b170"
+    },
+    {
+      "path": "configs/extra4_remaining_shanks_w14.proposed.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "1bef5139ac8ece54a5ded3f9284ee1da26dd8dff7038f3ff4585beae5ef22929"
+    },
+    {
+      "path": "configs/extra4_report_revision02.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "226cdbec9079090d3c572b70b6651027102d02af4b4be9424b184a989015a913"
+    },
+    {
+      "path": "configs/extra4_shank0_analysis_policy.proposed.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "dbf9068f906e9ee2661701fb77178e97a7531b354972b780ba50f0bfda70194a"
+    },
+    {
+      "path": "configs/extra4_shank0_analysis_policy.v1.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "aba7e39a7ba904a6433c3b5b2428c8903d2a3b95d44f2a7c6e212abb45e2842b"
+    },
+    {
+      "path": "configs/extra4_shank0_cp2_native.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "f09fd899da88ac3f38f72cc3fcc0197703e8e0f07a0f3bd835749470a2fcf6fb"
+    },
+    {
+      "path": "configs/extra4_shank0_cp2_native.proposed.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "d19ad96927eb489412340591d493eead020dba2136875702a346e81eafa8b255"
+    },
+    {
+      "path": "configs/extra4_shank0_curated_v1.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "e026c9f914d235188e9ae84fc58893c7ee8b8347ac06f2974a869764b6ed5300"
+    },
+    {
+      "path": "configs/extra4_shank0_gate_thresholds.proposed.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "93925aa431ba5f40f8b5376eb93f6422afed68d0134c7dafe8da3620d9602fbf"
+    },
+    {
+      "path": "configs/extra4_shank0_n2_bombcell.v1.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "678493cc158e6cd934ed3cdb859460aaef59d489e13d79fb2b507291b243b895"
+    },
+    {
+      "path": "configs/extra4_shank0_n2_curation.proposed.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "d52d84ad1f789693c722e1787f7b40aecb5253b66bdf51705ad523e7411b9485"
+    },
+    {
+      "path": "configs/extra4_shank0_n2_native.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "5b7ff2f65e16afd764f70bff3cfc04ccc058d5ccff9af5aa6abb13da2fb42ba7"
+    },
+    {
+      "path": "configs/extra4_shank0_n2_native.proposed.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "fc5a4d1d30e76b25985a38ebe4ed8cc6f1927e735fe9944db5caf8d475171d7d"
+    },
+    {
+      "path": "configs/extra4_shank0_n2_review.v1.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "0df883b1c68e24d74bc4a00a9d52e2b985facbcb8935e777c88237b10e70f18f"
+    },
+    {
+      "path": "configs/extra4_shank0_n2p_comparison.v1.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "4ce0f4335cd112abbe98bd992e70939aee190143f872182d67af7d7cf159f04f"
+    },
+    {
+      "path": "configs/extra4_shank0_n2p_signed.json",
+      "status": "active_configuration",
+      "reason": "Current workflow, frozen protocol, selected run or explicit adoption/proposal"
+    },
+    {
+      "path": "configs/extra4_shank0_n2p_subgroups.proposed.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "f4e077cfc53addfb9384438eecacaa2c9a4d6844121bf142c8ffb470427d3a4d"
+    },
+    {
+      "path": "configs/extra4_shank0_native_curated.v1.json",
+      "status": "active_configuration",
+      "reason": "Current workflow, frozen protocol, selected run or explicit adoption/proposal"
+    },
+    {
+      "path": "configs/extra4_shank0_protocol_v1.proposed.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "3e3fa130bf80f89c8502aa0906ca609933f12a2962a4551b7f97a3dec7c32a8f"
+    },
+    {
+      "path": "configs/extra4_shank0_release.v1.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "15ab96fc1ff02fcfefe6c1f9ba7552564f905187456c4940a4d6a8dd1f825aec"
+    },
+    {
+      "path": "configs/extra4_shank0_working_run.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "da607ccbb5b611b87afbf687a06be97d11970c7b45f5a03c56561c989ba015a7"
+    },
+    {
+      "path": "configs/extra4_shank1_baseline.v1.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "faf565c40344c945c76df5f17fef056b7830fc4923e989eaec970f96804a34ad"
+    },
+    {
+      "path": "configs/extra4_shank1_curation_w16a.proposed.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "6240f34e901020af31feda16ab757d3b92109689e956a5ccdb173413136a938e"
+    },
+    {
+      "path": "configs/extra4_shank1_n3_curation.proposed.json",
+      "status": "active_configuration",
+      "reason": "Current workflow, frozen protocol, selected run or explicit adoption/proposal"
+    },
+    {
+      "path": "configs/extra4_shank1_n3_native.proposed.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "6d5933c0b2358a0925d7a77aeedafce4c6e6a5cdbc73aac46736f8c5ec57d671"
+    },
+    {
+      "path": "configs/extra4_shank1_n3_signed.json",
+      "status": "active_configuration",
+      "reason": "Current workflow, frozen protocol, selected run or explicit adoption/proposal"
+    },
+    {
+      "path": "configs/extra4_shank1_w15a.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "39fd5e0fc60fa480512d9b836d33a9a959cd5d609a09c210e58c364742164c2a"
+    },
+    {
+      "path": "configs/extra4_shank2_curation_w16b.proposed.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "3a9c0fb2b33eaed1806e8f39380a3e40165cf65e77b2fbfd3a45ff2f1daaa535"
+    },
+    {
+      "path": "configs/extra4_shank2_n4_native.proposed.json",
+      "status": "prepared_historical_preflight",
+      "reason": "Not launchable production config; signed-scale successor required for authorized next shank",
+      "sha256": "0f97cc6d5f6dbe33f54934256a651f2635e0b31575eb302dcd5e1ce37d9b77c0"
+    },
+    {
+      "path": "configs/extra4_shank2_sensitivity.v1.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "29244132f846502a1ccd10339b8214668f40357cc502f22a64798a756df2a1a9"
+    },
+    {
+      "path": "configs/extra4_shank2_w15b_allchannels.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "0cabdd1f8fe609251e76d1a8fb33680168a30403ebc57c52a1395661576005eb"
+    },
+    {
+      "path": "configs/extra4_shank2_w15b_exclude54-148.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "026d6d22eb13cd1eb288502259c0f45b593da2315d062919bc7c7b41ee5185b6"
+    },
+    {
+      "path": "configs/extra4_shank3_curation_w16c.proposed.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "2a226b417a603676cb52e5361c46fdfc4b2c0ac4277ce594418ab441b5ebc303"
+    },
+    {
+      "path": "configs/extra4_shank3_n5_native.proposed.json",
+      "status": "prepared_historical_preflight",
+      "reason": "Not launchable production config; signed-scale successor required for authorized next shank",
+      "sha256": "13d5c2a7e0a1556164edef867b60954c2829eefa7aa60f271204b25f53c464cc"
+    },
+    {
+      "path": "configs/extra4_shank3_sensitivity.v1.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "e4f9e94f3538a6e4d828814f213bca71fa7e46eff0d3293738751521906c1e01"
+    },
+    {
+      "path": "configs/extra4_shank3_w15c_allchannels.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "8ed5c370279b0f40d2ee0a875de88e7e89d56c41a7fb85a1ea3acb303a5757c5"
+    },
+    {
+      "path": "configs/extra4_shank3_w15c_exclude259.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "00b1fec63fa2e276a2f5390fe490ee0193af2f627b28b1c8de0b87795a92afed"
+    },
+    {
+      "path": "configs/extra4_shanks123_curated_v1.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "9692ccbd9789d30d3e339d5c2e718dee39fd00a0169f07bf1c02a4b6581af015"
+    },
+    {
+      "path": "configs/extra4_shanks123_derived_v1.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "19cc7077e37f2f5ddd82f35a479908fbfbd246bec51a47297ab2cb2214d826f6"
+    },
+    {
+      "path": "configs/extra4_team_sharing.v1.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "8efd3b5ecd821d4c4a537959b065be346483ddde1e346a1b9a2983d387c1e744"
+    },
+    {
+      "path": "configs/extra4_w15d_checkpoint.v1.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "85d8ce2d23dda510e8b37f39ef73de0d8f5dfdaf8645865859e3685a9ef858dc"
+    },
+    {
+      "path": "configs/extra4_w16d_acceptance.proposed.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "56dcb0837a206fbd990965544364745dfd81f06b8db44cea6c3aefb50b273c6d"
+    },
+    {
+      "path": "configs/extra4_working_runs.v1.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "de0bf7d4de56220cde1d14df6e7a9c43c2ed16c1f62064b8eaba8b6c3d4b622f"
+    },
+    {
+      "path": "configs/extra4_working_runs_w15d.proposed.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "268932b86e8d8e691512b6f8c3061ca3eac6124c631f62a8a2dadc1ce01584e3"
+    },
+    {
+      "path": "configs/manual_curation_protocol.v1.json",
+      "status": "active_configuration",
+      "reason": "Current workflow, frozen protocol, selected run or explicit adoption/proposal"
+    },
+    {
+      "path": "configs/manual_curation_thresholds.v1.json",
+      "status": "active_configuration",
+      "reason": "Current workflow, frozen protocol, selected run or explicit adoption/proposal"
+    },
+    {
+      "path": "configs/manual_decisions/extra4_shank0.v1.json",
+      "status": "active_configuration",
+      "reason": "Current workflow, frozen protocol, selected run or explicit adoption/proposal"
+    },
+    {
+      "path": "configs/manual_decisions/extra4_shank1.v1.json",
+      "status": "active_configuration",
+      "reason": "Current workflow, frozen protocol, selected run or explicit adoption/proposal"
+    },
+    {
+      "path": "configs/pilot01/config.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "0e7d730ea9e68137a1bf573fa03239d578d9bc24e6f6ec2bd3705799546da5d3"
+    },
+    {
+      "path": "configs/pilot01/geometry/channel_map.csv",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "b500bbb01f9711e9d03c5b739c0468c208df684b17ee42ff6d6393d63202d44e"
+    },
+    {
+      "path": "configs/pilot01/geometry/probe.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "96fec85468dee3ab9bda45c5c47c6bf76cacb6609092273970714126d9600662"
+    },
+    {
+      "path": "configs/workflows/extra4_shank0.json",
+      "status": "active_configuration",
+      "reason": "Current workflow, frozen protocol, selected run or explicit adoption/proposal"
+    },
+    {
+      "path": "configs/workflows/extra4_shank1.json",
+      "status": "active_configuration",
+      "reason": "Current workflow, frozen protocol, selected run or explicit adoption/proposal"
+    },
+    {
+      "path": "custom_pipeline/README.md",
+      "status": "active_reference",
+      "reason": "Authoritative current reference or project convention"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/UPSTREAM_FILES.json",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "0c19aae113551d58da39e5fb323ca2d82ce0639e2109f536f4586c835a68851e"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/analysis/activity_report.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "3b62aeea4a33957547ca9adff51db00c71aedcb526519f5bb42ad83ad1ecf20a"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/analysis/audit_focused_ma50.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "34bd6d2749553471c317a169d1041e6c621333b9261377a8df5135f7ca2cce58"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/analysis/audit_spike_outputs.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "38ba30efc8d3c699189b322e5bf0262a7772b677491c1e4a5678224638a703fe"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/analysis/candidate_coincidence.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "7abe4763b85edbfdf339edfee925ab63a4ee5441bc208745983bfa5c203632a5"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/analysis/compare_coincidence_settings.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "6502436cc1c7f654b22ab161dfe4090f5da4a35fada10af833b8084e8a618056"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/analysis/compare_detectors.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "f09b3da3aac8662be9672eceeb0f80ed63f2a552557c32c3d4083eed586d347a"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/analysis/compare_ma_windows.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "9f436475806b66cf348dc1e4d8603be9c640a82d9655eb2b46220f2bfacbfecc"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/analysis/detect_recordings.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "a756b06f70576280f1c4a3091153412d1088f779e0d1a42f80c9351444430b7c"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/analysis/finalize_activity_report.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "6ccaf3d1747e317256ff58b4542bc58767ea3f41688f52495848682c302e3f17"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/analysis/fixed_reference_thresholds.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "a49e906a38040cba1d91f1a92dc5463b9ab526cac8984b9dbb3833778525ba83"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/analysis/focused_ma50_review.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "18cae5a84fe8cc16584f644f24670880e4d092d6a48957df15d473a6d2e1e729"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/analysis/local_artifact_review.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "0e2259571ba1fe4feb42590627b22f8c2c6646cdb5fafc1f66ba8dbf4040ddb7"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/analysis/package_current_pipeline.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "30a7a62c99f3cf57bfef93d3209c1aa91954ff5a950e2e2cbc7960988e81b87f"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/analysis/pilot.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "e25e5497eeb0caa95f7f52c123fe9fb8bdcc256212026bbde7501b3c6c1f0a65"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/analysis/prepare_kilosort_worker.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "4470b79e87ddeec527f292d092879e604c5146be08079112e0ddf38e3e625d2a"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/analysis/report_candidate_coincidence.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "4acdde2586b3607e84d04ff558e1920de802ac92d9af1904937bf42e45b11c72"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/analysis/report_comparison.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "94c23196ff939fdf27108944f2fba9a333d67520ac91b4bf6c62f20a2441d9b0"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/analysis/report_detection_features.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "f33b5dd1f52b85db721a43bae08db9e064a455d5c03c29828dd584c0f9b1700b"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/analysis/report_frozen_guards.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "373d6e59f010e46369593bf5a26da31ff822af8091a4b4d7c9d6697685f4d1d8"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/analysis/report_local_artifacts.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "196fea3a002660aa1c9107d1c9d7564e821ea03dee3f2208adfd0bdd4221b9b1"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/analysis/report_low_quorum.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "ed777b87e87730c8d2c11d57c2770c91cad98e00959271e2be912cd7674a27c0"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/analysis/report_shared_artifacts.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "78516fab789e7e43d9017f59675b100fdcca4c8df95961763492a35c6f6bc786"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/analysis/report_team_progress.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "ff0e4b539e2a517431e1072c731d5f6b7b153d3d3cfe82a817f873a4456d8a88"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/analysis/review_coincidence_independent.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "57b66134d9c78c578315acda0eeb70e77981eb58ece9e822f669c1039614241c"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/analysis/review_pilot.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "be2e6ff16b5c279413bbbcd8018fb63e7606a31dc162f252d16cbe530e816a9f"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/analysis/review_reference_stability.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "0ca71f8472ade6c2cdf5e965a028ef1558fcaf180172884335701013f504497b"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/analysis/review_stable_channels.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "dc2eff3352ee0e80551082189e2138128db6e7b90a5d1fb87cbeb679be89b139"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/analysis/shared_artifacts.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "4f4097c2f59f4d2e0adeeefff0cabe1cc66b890f01194bc5343d317213528f6f"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/analysis/validate_frozen_guards.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "55c6ecf8ce65939f4242a731904069418c6f9615a5bd86fba2d3187249df5076"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/docs/DECISIONS.md",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "f9943b8350f2a74e81db5adb93cf1122c26888cd5427664e077ba3a564e7f257"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/docs/METHODS.md",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "d6dfc53269753fb93d3d29c721cd12e3469aca77103ce5f30de3b3d072c6ba84"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/docs/OUTPUTS.md",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "3039f907548d2d01784caac8e607cf48f4d74ede312dc6986ac221a461e184fc"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/docs/VIEWER_HANDOFF.md",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "1b01913c21f0f5bc6afb13e52325ada859a4d5cabe28bef5220f48ddb069f81e"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/requirements.txt",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "db9ad3c3f3a32c2020e834731c48923697d2666e2066361e512c14b0f92e5486"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/tests/test_candidate_coincidence.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "c4ca69c783c7e83fb014b36b503f4cb9cf80f60a6eccbeab9d6d2f0f22a3d9e9"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/tests/test_comparison.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "8366c1e30dfcfa310aeb033d0d5331ac191b1aac8ef9d66330342647f9fd245f"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/tests/test_fixed_reference.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "bf857236369543b60fe31c965afe089f6a91a7ae07559d0587fe1c43c8769de5"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/tests/test_focused_review.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "43ca25c230fbada3783dcc8a6a29ed1275b52b011b4ca4f949af0ba2391596b4"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/tests/test_frozen_guards.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "f1dd690d5cac4379e668af00e6e2184397ae583ce004b34b6bdf722105b7d801"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/tests/test_local_artifacts.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "8fdec380d8fcafb86028e9381d141ac42bd49364da151125cf86ee435fec543a"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/tests/test_ma_windows.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "7610ca9c65063e9deb79b01879a1d9166de1aeccd4991a33710511af3aebb069"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/tests/test_pilot.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "f59a088eb43e75dba695e5ac06b8f2ee1fef8d4f574088342a283a7a70ccd1e5"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/tests/test_recording_pipeline.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "dcb8a130f1fb22aecdc620a1f3b99e6a0f39c4857ae5cf59f7e704b8fc650e8c"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/tests/test_shared_artifacts.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "80ee30336cc786166a0b0f9ec752e801c579293a73caff537807af96f40c631f"
+    },
+    {
+      "path": "custom_pipeline/mac_2026_11_23/verify_reference_outputs.py",
+      "status": "immutable_import",
+      "reason": "Manifest-bound detector package, distinct from older root analysis",
+      "sha256": "8f8a7e812f2f6eb10473a6183cac187ea2e534111f02e27552a24ba33b4681e2"
+    },
+    {
+      "path": "docs/CURATION_PROTOCOL_V1.md",
+      "status": "active_reference",
+      "reason": "Authoritative current reference or project convention"
+    },
+    {
+      "path": "docs/CURATION_RUNNER.md",
+      "status": "active_reference",
+      "reason": "Authoritative current reference or project convention"
+    },
+    {
+      "path": "docs/CURATION_WORKFLOW.md",
+      "status": "active_reference",
+      "reason": "Authoritative current reference or project convention"
+    },
+    {
+      "path": "docs/CUSTOM_PIPELINE_WINDOWS.md",
+      "status": "active_reference",
+      "reason": "Authoritative current reference or project convention"
+    },
+    {
+      "path": "docs/DECISIONS.md",
+      "status": "compatibility_pointer",
+      "reason": "Historical body moved to archive/docs/mac-pre-windows/DECISIONS.md"
+    },
+    {
+      "path": "docs/METHODS.md",
+      "status": "compatibility_pointer",
+      "reason": "Historical body moved to archive/docs/mac-pre-windows/METHODS.md"
+    },
+    {
+      "path": "docs/OUTPUTS.md",
+      "status": "compatibility_pointer",
+      "reason": "Historical body moved to archive/docs/mac-pre-windows/OUTPUTS.md"
+    },
+    {
+      "path": "docs/PROGRESS.md",
+      "status": "compatibility_pointer",
+      "reason": "Historical body moved to archive/docs/mac-pre-windows/PROGRESS.md"
+    },
+    {
+      "path": "docs/README.md",
+      "status": "relocated_reference",
+      "reason": "Historical body moved to archive/docs/pre-cleanup-2026-12-09/documentation-map.md"
+    },
+    {
+      "path": "docs/VIEWER_HANDOFF.md",
+      "status": "compatibility_pointer",
+      "reason": "Historical body moved to archive/docs/mac-pre-windows/VIEWER_HANDOFF.md"
+    },
+    {
+      "path": "docs/WINDOWS_QUALITY.md",
+      "status": "relocated_reference",
+      "reason": "Historical body moved to archive/docs/pre-cleanup-2026-12-09/WINDOWS_QUALITY.md"
+    },
+    {
+      "path": "docs/development/extra4-expansion.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "2ebd82bb22ad4f8844865cdfb55c3957f5dfd6f8e9d2ea26b5eacd8dab9b6193"
+    },
+    {
+      "path": "docs/development/roadmap.md",
+      "status": "relocated_reference",
+      "reason": "Historical body moved to archive/docs/pre-cleanup-2026-12-09/roadmap.md"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-20-01-documentation-organization.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "e134ac1375d655cec471e4685373e2f5148076ce140f0afd44eae070089affd9"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-21-01-kilosort-worker-package.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "0aa5bf65ed09f0df2925c20fcbcc6ca019d6faea745e769ece595c45e5501053"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-22-01-windows-bootstrap.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "312c5316bb941d13f89ce5345aa431c7595d089bfc98603cf050fef9a1bac8d5"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-22-02-project-consolidation.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "260ab342e2d20e9ab6182d1d2255b10339ea944e8c39c773000ba05e58d97435"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-22-03-windows-dll-repair.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "e1f61453d0f96d218bac12858c815ec1cf5e5a716465821cc667f6510baed8c3"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-23-01-pilot-review-round1.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "0d17d56a873776951ca3bd06bfce4070c86ddf73b1f0c369d2b1c3e5388bacaa"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-23-02-pilot-review-round2.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "5cd2fcf3eee765c7c9ce5e5b806794ab8c81c072e5fb3756ab1f4745731f5da2"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-23-03-custom-pipeline-integration.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "fcbba39d8f064ecf968b7ad9e21231fcea1ec708d9590fe8157825714899e084"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-23-04-w7a-artifact-review.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "08aac66a9d7001b3c0be55e4b46c629742a77ac375c9a05429bcc6cf00c9752a"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-23-05-w7b-channel248-comparison.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "64abaa172650edc57df67bb9e9445430100ae5280a7a01cf7c98f31a071c0a6f"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-23-06-w8-curation-checkpoint.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "66f87f4f8c504d0c5af91bc2988b20f1a2f0cc54be429d4c71395ca254b2870b"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-23-07-working-run-selection.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "1ceb09648f23c9c33bb09a47c48129ae3582cdd8235a22f345f675f71b8d1d48"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-23-08-extra4-roadmap-plan.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "dca979a2ff6d77b99dccc7846457204160262eca908acfca38cc3d991414f19a"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-23-09-w9-good-cluster-review.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "8217d0f33b947c3e994f2f8f47442211ccdd72db3ec94af3523aa0cb81517961"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-23-10-w10-population-review.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "c9b7b954cbccaac6e22a14555b41314a9b5ff707c60af270c6c7eca9304fe669"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-23-11-w11-exposure-policy.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "31a205246479a94eb9050b3d5425f7ba31976dd879cd0dd0bb8458bba7a8212f"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-24-01-w12-adopted-subset.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "cdea749b824389f33a9bff7fec44afc446c7133d625d51e8e747d7e65375c26b"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-24-02-w13-release-gate.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "7d756974a34c1c11e6f3bc83903a609b738ca66fdba55fc4fc3fd0ce17735bd7"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-24-03-w14-inputs-quality.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "42efd3a02a9d518574bc421d492ae72e2ee4f82e9c0505f4818392da5c5de926"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-24-04-extra4-release-plan.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "281b48a6c1c9f7e46ef36a48a4975e9965d9a3a6a5917e196efefe44bb77a4ee"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-24-05-documentation-cleanup.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "c9dd2a60d1466670a665dae7e379e5088f3adbb8c384cb595333c111c39219a6"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-24-06-w15a-shank1-baseline.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "6d390fc376ec609e139e6456b2913ba1fd0fb2c98e6535d47c620be7cedf3d9c"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-24-07-w15b-shank2-sensitivity.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "bc804aa7dabfb2449e2ae0e323183f1a420e8d54e04454f92dc845222a82e885"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-24-08-w15c-shank3-shared-episodes.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "19a13f542ed2a45dac0cc0718671e6e2a4b4f9db9701e03e49a4582c5c257c18"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-24-09-w15d-working-run-checkpoint.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "b91f12b7ff71a2dc61190ce6a98bc3b03b278a3beea308e0fbc82d666ebd0ade"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-24-10-w16a-shank1-curation.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "2f1e12b1b543168a06cd1081aa83d88d03a6bbcac0bf7209ca8b2986745f7de8"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-24-11-w16b-shank2-curation.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "b0b85b56617a5a47609fad168a9b628dc8dbfd27e267846885bfba5c57a6ba52"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-24-12-w16c-shank3-curation.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "394619b16c2522f0387201bf50ce3a54ac10a4d60fa512d9d6e2369eeac100e2"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-24-13-w16d-acceptance-proposal.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "5585cd8680ee4126e0f9992aeca5df2352dca0827d2aa48e79281e9c67d96c85"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-24-14-w16d-accepted-derived.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "8d3882a698a1831530147dfff66cda910810289cf9dfb8124f8560f7a6cee69c"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-24-15-w17-four-shank-release.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "bbd3e5de1a3a01f6310e2a41eb97c21ce6e79b74119658c0e8a7a9be095f0ab2"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-24-16-w17-report-revision.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "b4b162bfd55637fdc07b6ad057e6f2fcfd79b81685d26fba269f45362e13ec82"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-24-17-extra4-team-sharing.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "5409fdabaf0b68d6e9a68248bf5fa9d118e777c44fb40c40fae0d95abc2a29fd"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-24-18-extra4-detailed-pdf.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "f1efb3a58b9a5fff5ff539a0e996e3270ac85a57f5e86b59984120cdaee31741"
+    },
+    {
+      "path": "docs/development/rounds/2026-11-30-01-extra4-rail-audit.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "7c5358defc0812ad506e96a346f6311ad03378cdc9b97fee6fde8bb15c5095ef"
+    },
+    {
+      "path": "docs/development/rounds/2026-12-02-01-documentation-review.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "6b260c93fd22875fd192df7b45a3b313d063ce54c1fa064a62892afca14dd660"
+    },
+    {
+      "path": "docs/development/rounds/2026-12-02-02-held-cluster-review-plan.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "16013c011648b0a3165e6f213a599a4b83981da3bcf22d0e1fb64bebb28aaf39"
+    },
+    {
+      "path": "docs/development/rounds/2026-12-02-03-hr1-held-cluster-inventory.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "1b3459e4c5e3b2055154a71cff6d1ed20656ed94b526de7189423a9f267c8a19"
+    },
+    {
+      "path": "docs/development/rounds/2026-12-02-04-hr2-shank0-held-review.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "d3421374741df5df6d6b1e613e0593953209087897fd6069f596d890313546ef"
+    },
+    {
+      "path": "docs/development/rounds/2026-12-02-05-pair-spatial-waveforms.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "c84862f693f7ed37c07da578211052142a8a2db8bf48ce137af3e28eac6c143a"
+    },
+    {
+      "path": "docs/development/rounds/2026-12-03-01-pair-recommendations-survey.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "0ebde401c37cae3946bf1abbabc04dce8e5dafb54e5aba610aef157e7b92cb26"
+    },
+    {
+      "path": "docs/development/rounds/2026-12-03-02-collaborator-survey-package.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "5d56bf836d6d29190c28e7bf8cfab57e67d5903d0187485d9059d29c35e26180"
+    },
+    {
+      "path": "docs/development/rounds/2026-12-08-01-conversion-v2-acceptance.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "17c889b2f44c806474dcb39ad9dedb84b0edfa53540c89e2ba15fdaca8c5634e"
+    },
+    {
+      "path": "docs/development/rounds/2026-12-08-02-corrected-recording-quality.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "be83d135a4c777cdf386f7d6bdd6a3280281b39d733dd23076b46a7f21c40d31"
+    },
+    {
+      "path": "docs/development/rounds/2026-12-08-03-controlled-conversion-comparison-plan.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "7721df737b0c1f8e7d39ffc48df3b97843f552d0ac0abf25ee504e734235e0b3"
+    },
+    {
+      "path": "docs/development/rounds/2026-12-08-04-cp1-native-int16-preflight.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "6c7f73157e4d3c628cac39fba5d6f44c6b605034ada0863ce01e52a489d02096"
+    },
+    {
+      "path": "docs/development/rounds/2026-12-08-05-cp2-native-int16-sort.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "560fd36d158336786d1e09f10a095aa1303a4787c2bb8592fe25f6aaab48f159"
+    },
+    {
+      "path": "docs/development/rounds/2026-12-08-06-cp3-historical-native-comparison.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "e3cd14feefae3258c25e66b7de74c48fafc6bb936a06d1df42c9231f291f5609"
+    },
+    {
+      "path": "docs/development/rounds/2026-12-08-07-cp4-focused-native-review.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "0c17b8bd4cf1c000a687ae8c33fe8c86799a4544264bfcc99c83d77deb501ec9"
+    },
+    {
+      "path": "docs/development/rounds/2026-12-08-08-native-production-plan-and-cleanup.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "108720b0d429cab6c5210bc9fc356887d76fca7fd1094aabac78246012a4574a"
+    },
+    {
+      "path": "docs/development/rounds/2026-12-08-09-n1-native-production-setup.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "3f5d8d14a80fdd7241481494ccd3bb84059d9bccd97d97cd6669fd1cbd5e376d"
+    },
+    {
+      "path": "docs/development/rounds/2026-12-08-10-n2-shank0-production-curation.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "cb90c00ed81f9de7a0ec6f29f477921fb242916a668a918d349c0d8e19f2c049"
+    },
+    {
+      "path": "docs/development/rounds/2026-12-08-11-n2-bombcell-trial.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "747a8115e778c266d03c74b3c39e2f37a90a26c4b47ae0500c76bc642d768a01"
+    },
+    {
+      "path": "docs/development/rounds/2026-12-08-12-native-input-polarity-audit.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "67a736695d9552ad542c3f2b1ba486053adf2cfd90191f8abc24140cc2806bde"
+    },
+    {
+      "path": "docs/development/rounds/2026-12-08-13-n2p-corrected-polarity-sort.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "11c99e68449fc9fab7a9f0b4819967ec58aaa2660b80ad8f3a23ce1da1601f29"
+    },
+    {
+      "path": "docs/development/rounds/2026-12-08-14-n2p-curation-reconciliation.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "b159417531def6300b49321a1b9ab53f34da7be73ad83841baf31ca4d2bed70b"
+    },
+    {
+      "path": "docs/development/rounds/2026-12-08-15-n2p-focused-subgroups.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "fc2821d1e8cf953b6dafd507901c5fca8b74d975fafc7f6edb2b1f1783593951"
+    },
+    {
+      "path": "docs/development/rounds/2026-12-09-01-curation-strategy-protocol.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "5c5bb01215ea37770127b1b316904807ccc2aaf34305958d115239202fcc5625"
+    },
+    {
+      "path": "docs/development/rounds/2026-12-09-02-lean-manual-protocol.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "7887471531437df47e4818cc0dbed7e6833855ba9926bd6dbeb5078f695ac47f"
+    },
+    {
+      "path": "docs/development/rounds/2026-12-09-03-manual-curation-gates.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "ed5c751ac57bc2dcef196bd34f414eece3618dbc5cc2127eb62116776bc4959b"
+    },
+    {
+      "path": "docs/development/rounds/2026-12-09-04-shank0-gate-calibration.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "9efb8ab6422164418c7d793cf11fb25832dd9bfa25610e42f9173bc3a0d4dee4"
+    },
+    {
+      "path": "docs/development/rounds/2026-12-09-05-protocol-v1-shank0-reconciliation.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "1a1e635e3bb6c1f41fc2f910baeff00af5560f190c4e8505f67d94d43e96bc47"
+    },
+    {
+      "path": "docs/development/rounds/2026-12-09-06-shank0-acceptance.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "f27f1433702664be33dbe56acbfd4d267e8ed516722c8cd30b325a23876d9c59"
+    },
+    {
+      "path": "docs/development/rounds/2026-12-09-07-n3-shank1-protocol-v1.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "3b82afee7596b0da06d65a86a9cf139d992930d31bde289b05f9732ebe30d520"
+    },
+    {
+      "path": "docs/development/rounds/2026-12-09-08-workflow-consolidation.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "d8137151e9de7505bb277fb6e8a7e808a5ccfa269abce042c1c41fea91a8ab85"
+    },
+    {
+      "path": "docs/development/setup.md",
+      "status": "compatibility_pointer",
+      "reason": "Historical body moved to archive/docs/mac-pre-windows/setup.md"
+    },
+    {
+      "path": "docs/development/viewers.md",
+      "status": "active_reference",
+      "reason": "Authoritative current reference or project convention"
+    },
+    {
+      "path": "docs/development/windows-setup.md",
+      "status": "relocated_reference",
+      "reason": "Historical body moved to archive/docs/pre-cleanup-2026-12-09/windows-setup.md"
+    },
+    {
+      "path": "docs/documentation-workflow.md",
+      "status": "active_reference",
+      "reason": "Authoritative current reference or project convention"
+    },
+    {
+      "path": "docs/reviews/2026-11-23-kilosort-round1-findings.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "4b9fc21befed8de13cfe83d41f2dc137a6f66cc0249069e3ba12d3d602cc581d"
+    },
+    {
+      "path": "docs/reviews/2026-11-23-kilosort-round2-findings.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "51a760f9e68925c20bedcee19645672c52ba5705de0445ee5c95b03cf4ecd7c2"
+    },
+    {
+      "path": "docs/reviews/2026-11-23-w10-curation-proposals.csv",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "a3a6e2e10c27f97d4e83df4e1baabfcfb28379fcf7a40180a1f7ba4f80e46235"
+    },
+    {
+      "path": "docs/reviews/2026-11-23-w10-population-findings.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "ba7195ba91a1102653cfdc2963e59fdc6030fb42e332d6c5e8b0a9cc5b0c3d07"
+    },
+    {
+      "path": "docs/reviews/2026-11-23-w11-exposure-findings.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "e446fd054b9a352574a402b82b970586107436ece20fc9f98bd6a79ab130106d"
+    },
+    {
+      "path": "docs/reviews/2026-11-23-w7a-artifact-findings.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "9b92b73decead4b43c2e4e5706f4bf26396e48d39480bf9f5ebaae8b63b25cf3"
+    },
+    {
+      "path": "docs/reviews/2026-11-23-w7b-sensitivity-findings.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "6ea3b065f3dde350ea1766afe91db3e48396027b9f1ea86b44aac441835b4a28"
+    },
+    {
+      "path": "docs/reviews/2026-11-23-w8-curation-findings.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "4023c27767ad11bb42a10967e4149a5d1400a434394cb5af7fd93ac65930a0e5"
+    },
+    {
+      "path": "docs/reviews/2026-11-23-w8-curation-proposals.csv",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "f5ca37a3da4fade05b01b07f0018fd3cba46f54f9ed6ea1a4a1b176799aaeccd"
+    },
+    {
+      "path": "docs/reviews/2026-11-23-w9-curation-proposals.csv",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "1903f9585c636ed88e92208a1fff1fba6b40ba64ccc04a80c2e6ea0a605779e0"
+    },
+    {
+      "path": "docs/reviews/2026-11-23-w9-good-cluster-findings.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "e4db30e15129d255c5b36ff9b7743cbd35e1f26f50910c8f8e21824dd5e9a969"
+    },
+    {
+      "path": "docs/reviews/2026-11-24-w12-curated-subset.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "62e52ddefd6005d6329cc77c4ed7ab681ac11710f7e69f3dfea22b56b0b8efdf"
+    },
+    {
+      "path": "docs/reviews/2026-11-24-w12-curation-ledger.csv",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "d3e2e67c8e611aeaba014a0d5172c7eb39fa625acf0d21e2b610ec4e2fbb72ff"
+    },
+    {
+      "path": "docs/reviews/2026-11-24-w14-channel-proposals.csv",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "a05a787613be9945fc601afa8e7f422b65884ad03fba2dc6225e76798c8d46ac"
+    },
+    {
+      "path": "docs/reviews/2026-11-24-w14-input-channel-review.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "5d926f7d409dc68ca5bd6b1398da6e540258c275e0665a0a92fbd089eab38efc"
+    },
+    {
+      "path": "docs/reviews/2026-11-24-w16a-shank1-proposal-ledger.csv",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "953258dcd0797e916d39e53e604b8d30ee79e38427a70df1ea8293a06de1a35e"
+    },
+    {
+      "path": "docs/reviews/2026-11-24-w16b-shank2-proposal-ledger.csv",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "9860ada2360eafeeb08cb39cb87b9e50d0c012f7a47436408f9b4916d80b02ab"
+    },
+    {
+      "path": "docs/reviews/2026-11-24-w16c-shank3-proposal-ledger.csv",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "9083f16569e7b8c16503d1579042d872446b759bd4beeee7951368fd36cc1e59"
+    },
+    {
+      "path": "docs/reviews/2026-11-24-w16d-accepted-curation-ledger.csv",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "ad6e08cccc3649df95f158c041af2f442d55b43cdedfbdb764c5a7f8fbd0fbfc"
+    },
+    {
+      "path": "docs/reviews/2026-11-24-w17-four-shank-ledger.csv",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "68bf05b7cb9f58acd9f683eb6f7869574d11bb85ab99a290f7ab06a66dfb8110"
+    },
+    {
+      "path": "docs/reviews/2026-12-02-hr1-held-review-plan.csv",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "b81fd0c20c33ff621da5b57280c702aaa68670296eaab8f3b0eed67209d97e04"
+    },
+    {
+      "path": "docs/reviews/2026-12-02-hr2-shank0-findings.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "276424d8fd04ff5d1cfe4e28cae7341eda28393f0e908a348d424be228fc6d79"
+    },
+    {
+      "path": "docs/reviews/2026-12-02-hr2-shank0-hold-reassessment.csv",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "e39f66675163c98c32ca0411e0a2a71e4b6f5bb1288e43527c24ca0aa02448d1"
+    },
+    {
+      "path": "docs/reviews/2026-12-08-converter-v2-package-feedback.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "e494398f237c6bd68cae52f041957a8c15cb5896eab6d022baf2b75f6c6626c8"
+    },
+    {
+      "path": "docs/reviews/2026-12-08-cp3-native-comparison-findings.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "01c46baddcc270968684df82a20cfdc1c4cfffd3b124057d910c80dcd08d8a7b"
+    },
+    {
+      "path": "docs/reviews/2026-12-08-cp4-native-proposals.csv",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "45a5ed574735566e3ef36feacd95d10c3c532a8631b8564cf778c383d97fd4ed"
+    },
+    {
+      "path": "docs/reviews/2026-12-08-n2-bombcell-comparison.csv",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "3af1a8c499c071f464049a8f505ae31a2f21616b2829f36540e18d579e36fca9"
+    },
+    {
+      "path": "docs/reviews/2026-12-08-n2-shank0-proposals.csv",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "7f05e402b0650183915b3a0122ebc7a57058d2bb1268bc0e03b90126ebf0736f"
+    },
+    {
+      "path": "docs/reviews/2026-12-08-n2p-reconciliation.csv",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "7d1a3862f7a50a52d3746963a48bb646fbe86795e14e4ebd022cce1b26de413b"
+    },
+    {
+      "path": "docs/reviews/2026-12-08-n2p-subgroup-proposals.csv",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "7cc71500e6e83f05f23a809d876b141db2ca8070a02779852ba74b8a547e6e1f"
+    },
+    {
+      "path": "docs/reviews/2026-12-09-n3-shank1-proposals.csv",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "aaca3b88519085edebf5fe338b22a142401c2b1fb4dfe37a10cc51c25444da0e"
+    },
+    {
+      "path": "docs/reviews/2026-12-09-protocol-v1-shank0.csv",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "812dc3b25f24d8e25912e1ac52636b8dbbb1c9e6cb83a1b7ab47384b9529a646"
+    },
+    {
+      "path": "docs/reviews/2026-12-09-shank0-gate-evaluation.csv",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "23424175b766c179b992287106eb318fb0d22df0211aed1b611670e087197350"
+    },
+    {
+      "path": "docs/reviews/kilosort-pilot01-round1-proposals.csv",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "0445131ac5bccd43e023de2950429defd915a713ec3c238a9255efbcc18db471"
+    },
+    {
+      "path": "docs/reviews/kilosort-pilot01-round2-proposals.csv",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "dccebf3739cdf208008fd3bdcd8f11f10ba19de3adec766acc0e5d801ddc6538"
+    },
+    {
+      "path": "docs/reviews/ma50_user_review.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "d31fbb6d6a411319bcc4f11d61b849463d4d7eaf1bd61f78b1810bd9fed98415"
+    },
+    {
+      "path": "docs/reviews/provenance.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "bb86098f194fd685754e5d528cd18d355751598a79a0cce10d2147caa0493881"
+    },
+    {
+      "path": "handoffs/current-pipeline-windows-return-2026-11-23/ADAPTATION_PROVENANCE.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "67f3262907ce85ba078578c4e112b8532d426564b3de35116474838de44f3f17"
+    },
+    {
+      "path": "handoffs/current-pipeline-windows-return-2026-11-23/RETURN_MANIFEST.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "d5151d18bde3139b43a2bd48f12c3a6ab0392cfd12a3661504af8501fdea16dc"
+    },
+    {
+      "path": "handoffs/current-pipeline-windows-return-2026-11-23/RUN_REPORT.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "d918811947eb9cea5714982d95dffe5c8c2cf7a859f99c6b18a7f4f74adf4f07"
+    },
+    {
+      "path": "handoffs/current-pipeline-windows-return-2026-11-23/adapter-tests.log",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "68b8748cd360d96a6e3e87de1b9460c24ec5e6fee1e14f3015e3e061d718b70f"
+    },
+    {
+      "path": "handoffs/current-pipeline-windows-return-2026-11-23/kilosort_annotation_validation.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "9fd51ac3181e337ea8e244633f12d840e34fce9fbfe7d4cfd92dc5095695cf67"
+    },
+    {
+      "path": "handoffs/current-pipeline-windows-return-2026-11-23/pip-check.log",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "672aec65a45bed50e70229c70934a7eebf0462595c459b83023027645d57cccf"
+    },
+    {
+      "path": "handoffs/current-pipeline-windows-return-2026-11-23/reference-fixtures.log",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "3e29f147bf76ea825027c7e1c18e81d8773f13edc52d08e3a3be823000d7b133"
+    },
+    {
+      "path": "handoffs/current-pipeline-windows-return-2026-11-23/upstream-tests.log",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "48bf182ee25382adb98152ae76ffc1997f6218681bea0357dd79aa33a4fcbfc1"
+    },
+    {
+      "path": "handoffs/current-pipeline-windows-return-2026-11-23/validation.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "8bb1d618610d0266ee8f9a684c0312ffb907a907a8200ec99b4021743c3735ca"
+    },
+    {
+      "path": "handoffs/kilosort4-extra4-shank0/START_HERE.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "64838877e911a47ab7a1fcdfd4183e782d91a0cfd1f5de69b6780c384f3c9178"
+    },
+    {
+      "path": "handoffs/kilosort4-extra4-shank0/config.json",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "ca9e2cc10fe0dace9c436329f4c3d3ded6fd214107955ae3e2a76c07e26b05e6"
+    },
+    {
+      "path": "handoffs/kilosort4-extra4-shank0/docs/ENVIRONMENT.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "a979edc4c4e15d56e3045d83a6f389d76af4b4447262b73b76b88e6c6b2df103"
+    },
+    {
+      "path": "handoffs/kilosort4-extra4-shank0/docs/RETURN_CHECKLIST.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "f21f5ae893abc150af2acc485beae668161f8cdd8244accdd09d668a00a7e291"
+    },
+    {
+      "path": "handoffs/kilosort4-extra4-shank0/docs/WORK_ORDER.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "c62a092a385b7e81a12ce2df2750021a09a75113429099d78dbc0ecac9c10991"
+    },
+    {
+      "path": "handoffs/kilosort4-extra4-shank0/docs/roadmap.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "ad2a4a613cb264d6c5823b632bd7b70f4f2579de97a1c2067e2a10bdcc6a7f9e"
+    },
+    {
+      "path": "handoffs/kilosort4-extra4-shank0/requirements.in",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "b5ba5fb10145e45b1bce662ba740ddbd10ce218f11a8dbd1c1d45dfeadaad85d"
+    },
+    {
+      "path": "handoffs/kilosort4-extra4-shank0/scripts/run_pilot.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "49c5ea52aa84d594143952c67c17bb7d80f0959a3ad8fdf5e1576d1326a6adbb"
+    },
+    {
+      "path": "handoffs/kilosort4-extra4-shank0/scripts/verify_package.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "33a84d152208a7ba992ab59c8a33cc92b80f6a05cd2e43ed89922a2cb65a9380"
+    },
+    {
+      "path": "handoffs/windows-kilosort-independent/SCRIPT_PROVENANCE.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "1dbe305d313562bb2d578cd7c01f21d721d6b6d138aefc8418b624aade408bca"
+    },
+    {
+      "path": "handoffs/windows-kilosort-independent/START_HERE.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "23f789dc473b3ecc85c796e4fef1a88d5c1ff1e10343c703a05ecd1ed4d2da59"
+    },
+    {
+      "path": "handoffs/windows-kilosort-independent/WINDOWS_ROADMAP.md",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "54636a6fdb3c59f6572d490dbc653077eed62b009e6fe0394f2c855c6b6cb564"
+    },
+    {
+      "path": "handoffs/windows-kilosort-independent/environment-lock.txt",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "8049cd4ec810e1b42d4325e993fb5c8fc0b20f9f7c01e0ec84b0652474714f04"
+    },
+    {
+      "path": "legacy/detect_extracellular_spikes.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "8e7c23cc67f181e34a8759729e62bf29219743543b33c239bc8b896bf62780da"
+    },
+    {
+      "path": "legacy/utility/data_conversion.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "c2a9075969655eb2064e42ed7d2d73bb2cf2232ba4b1432b7f198522951c5076"
+    },
+    {
+      "path": "legacy/utility/file_read_write.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "827adf872715a97335cbce7bd11dc26c45315491aeb7ee3c0baf0fff21b14adc"
+    },
+    {
+      "path": "legacy/utility/gmm_cluster_pipeline.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "c24fd9a6c3a2719147f1884edeb972ebcc89f38a97be427a1bb174820c89c9b6"
+    },
+    {
+      "path": "legacy/utility/helpers.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "8ff769d1ce36c21ade9ac713be83b03f998b8636cd252bff0a47a12c8bffab5b"
+    },
+    {
+      "path": "legacy/utility/overlaying_plot.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "dd15d15e9ad67facc5aac7e51df7ea2620dbec0dbb35bd85169fc539f6829967"
+    },
+    {
+      "path": "legacy/utility/pca.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "70b99e86067be9b6df1c513ee6b03d11b1324741b4163b39fecb9c054b6e19bb"
+    },
+    {
+      "path": "legacy/utility/plotter_tools.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "bec4bfaa2b27b61e3da1fca649f9f022541e02190019e779e8fb6e10b0a05197"
+    },
+    {
+      "path": "legacy/utility/shank.py",
+      "status": "retained_helper",
+      "reason": "Current workflow dependency; standalone historical defaults are not production entrypoints"
+    },
+    {
+      "path": "legacy/utility/spike_detection.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "12c94fc886be9ce200f3cf4e7fd9eab4acba4d0f9598bf4b0e7aabb46f566090"
+    },
+    {
+      "path": "requirements-windows-detector-lock.txt",
+      "status": "operational_support",
+      "reason": "Root launcher, lock or repository metadata retained"
+    },
+    {
+      "path": "requirements-windows-gui-lock.txt",
+      "status": "operational_support",
+      "reason": "Root launcher, lock or repository metadata retained"
+    },
+    {
+      "path": "requirements-windows-lock.txt",
+      "status": "operational_support",
+      "reason": "Root launcher, lock or repository metadata retained"
+    },
+    {
+      "path": "requirements.txt",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "3d1217878b78c440d2855445b1e947452472a36e1d930330549f0f014b8df4d0"
+    },
+    {
+      "path": "scripts/annotate_kilosort_from_custom.py",
+      "status": "active_entrypoint",
+      "reason": "Current workflow dependency; standalone historical defaults are not production entrypoints"
+    },
+    {
+      "path": "scripts/audit_conversion_v2.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "0855718bb65c39edcdf60467be3beecd39fe3f534d1daa353ad1f84816795f94"
+    },
+    {
+      "path": "scripts/audit_corrected_quality.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "099ee38173123f043558470665e51f3839c40788e18edcbab41ffe8b01f55eb6"
+    },
+    {
+      "path": "scripts/audit_extra4_rails.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "536e7d3d08ac434a19178a3a109ea57b5079348de3ba9117fe35dff71d69bfe3"
+    },
+    {
+      "path": "scripts/audit_n2_polarity.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "79cb79386d155b8783b4c8fbf25853957f59365e127e613b3d2b28fe33a4eff7"
+    },
+    {
+      "path": "scripts/audit_w13_release.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "b28c5691869503b5d57bb525db2444a3943edb4323f22dea13f9c180d6f622a8"
+    },
+    {
+      "path": "scripts/build_extra4_detailed_pdf.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "ff6754cfcb0ea9bd6ceae462737634f3873720ca74b262816a251ac2041f2309"
+    },
+    {
+      "path": "scripts/build_extra4_team_report.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "e0f739a0b282ed0311bfccf84dbfd9d604c4b21c3ea98fef14a53daea0b6b50d"
+    },
+    {
+      "path": "scripts/build_pair_decision_report.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "760c24a05857f8428d1a253c8e89b21d6bd0284a3827fe1afd2443db5638aea7"
+    },
+    {
+      "path": "scripts/build_w12_curated.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "5c46e77c945a0e27debffd12797ac3aad92dfb0e5afeade273a0cce8bac4a04e"
+    },
+    {
+      "path": "scripts/build_w15d_checkpoint.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "7989557729ab16fa16c2592ab486bff418655fa8256d826cd4b1c711141483dc"
+    },
+    {
+      "path": "scripts/build_w16d_curated.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "62a334cad911abb64f333d335348debff60b81c4f291b5e4c6fabee60da0eec6"
+    },
+    {
+      "path": "scripts/build_w17_release.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "785f81cbd457dfa608116514f0565ed3bea7624ad0ad01fb45592f6bf087386a"
+    },
+    {
+      "path": "scripts/check_conversion_kilosort_reader.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "50b956dbe6c5d3e0bdc432005814a90f09c83cf87eda523a0a90877cc8fc2413"
+    },
+    {
+      "path": "scripts/check_n2p_subgroup_refractory.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "ecaf1b205ec155f260cc1aaa78e5941367f351f9c3eb55c040cb1a5911e7ea99"
+    },
+    {
+      "path": "scripts/check_sorting_runtime.py",
+      "status": "active_entrypoint",
+      "reason": "Current workflow dependency; standalone historical defaults are not production entrypoints"
+    },
+    {
+      "path": "scripts/checkpoint_w16c.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "a3e8181c5688073a97da28b6f18ac767624b0b3997ac52726133c7fc49cfbcdb"
+    },
+    {
+      "path": "scripts/compare_cp3_native.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "23850be831233367b9b557cf59773bd4544a23da55f8d1c97681932d4a3bc421"
+    },
+    {
+      "path": "scripts/compare_n2p_signed.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "3c7d947651579e6fbed3b73b006a4941eaab9f34c87408a3a2602081ec36c19f"
+    },
+    {
+      "path": "scripts/compare_sorting_runs.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "f5a9060717b77622a86a35a93d13162f476389d08518f5c72d373ccf11b1796a"
+    },
+    {
+      "path": "scripts/compare_w15c.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "db73eee768607959eb4a0c6a6a8584fed96e4c2ff366ad9a4613a07cf9a4f019"
+    },
+    {
+      "path": "scripts/create_local_environments.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "0c3e8a3aacff08b5014b9754a5af25f395bc80890c6dce328c5baa85f7a350a7"
+    },
+    {
+      "path": "scripts/curation_review.py",
+      "status": "retained_helper",
+      "reason": "Current workflow dependency; standalone historical defaults are not production entrypoints"
+    },
+    {
+      "path": "scripts/curation_workflow/__init__.py",
+      "status": "active_entrypoint",
+      "reason": "Current workflow dependency; standalone historical defaults are not production entrypoints"
+    },
+    {
+      "path": "scripts/curation_workflow/bc_worker.py",
+      "status": "active_entrypoint",
+      "reason": "Current workflow dependency; standalone historical defaults are not production entrypoints"
+    },
+    {
+      "path": "scripts/curation_workflow/bombcell_replay.py",
+      "status": "active_entrypoint",
+      "reason": "Current workflow dependency; standalone historical defaults are not production entrypoints"
+    },
+    {
+      "path": "scripts/curation_workflow/core.py",
+      "status": "active_entrypoint",
+      "reason": "Current workflow dependency; standalone historical defaults are not production entrypoints"
+    },
+    {
+      "path": "scripts/curation_workflow/evidence.py",
+      "status": "active_entrypoint",
+      "reason": "Current workflow dependency; standalone historical defaults are not production entrypoints"
+    },
+    {
+      "path": "scripts/curation_workflow/focused.py",
+      "status": "active_entrypoint",
+      "reason": "Current workflow dependency; standalone historical defaults are not production entrypoints"
+    },
+    {
+      "path": "scripts/curation_workflow/gates.py",
+      "status": "active_entrypoint",
+      "reason": "Current workflow dependency; standalone historical defaults are not production entrypoints"
+    },
+    {
+      "path": "scripts/curation_workflow/report.py",
+      "status": "active_entrypoint",
+      "reason": "Current workflow dependency; standalone historical defaults are not production entrypoints"
+    },
+    {
+      "path": "scripts/curation_workflow/visual.py",
+      "status": "active_entrypoint",
+      "reason": "Current workflow dependency; standalone historical defaults are not production entrypoints"
+    },
+    {
+      "path": "scripts/evaluate_n3_gates.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "feaf5bea0fd0f8b2e9bc8879db89986a3312c10424eed58ca883755801c67396"
+    },
+    {
+      "path": "scripts/evaluate_shank0_gates.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "4e36bee874461486921dc4aeaae19ce3d8ac5397edea4bd137b986c9e7bc6a5a"
+    },
+    {
+      "path": "scripts/export_w17_units.mjs",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "89216ea50a38c7eaaf10a60bd25ad26e91d2940856f3cc14ab0bdad3d8ccd28f"
+    },
+    {
+      "path": "scripts/finalize_w12_report.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "ce4b297189395b45eaf6368f9eefe15b7d2c7e378b0c962494b4ca4467dd157c"
+    },
+    {
+      "path": "scripts/investigate_n2p_subgroups.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "646aa466b10db256c017bc2bef01e12839fdfd8097bb44f0aaa27c46dc663197"
+    },
+    {
+      "path": "scripts/launch_kilosort.py",
+      "status": "active_entrypoint",
+      "reason": "Current workflow dependency; standalone historical defaults are not production entrypoints"
+    },
+    {
+      "path": "scripts/native_production.py",
+      "status": "retained_helper",
+      "reason": "Current workflow dependency; standalone historical defaults are not production entrypoints"
+    },
+    {
+      "path": "scripts/native_signed_reader.py",
+      "status": "active_entrypoint",
+      "reason": "Current workflow dependency; standalone historical defaults are not production entrypoints"
+    },
+    {
+      "path": "scripts/package_pair_survey.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "4693d9762be9edcf5a53ff345138575165e7e9c91a0e9301a7872685b2227aec"
+    },
+    {
+      "path": "scripts/pair_decision_assessments.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "b54dd6405cac93fc1296669d4ac09a3e02fdf473de7b8bf51a021879c90d7f61"
+    },
+    {
+      "path": "scripts/pair_decision_survey.html",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "abfcce8945de0e10b884487da8e12e5100305cc6412df2c68f8a1e550494ca51"
+    },
+    {
+      "path": "scripts/plan_hr1_holds.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "6ad7f3cdd3f3ee1cc0bd24dc5cfcd86aac0485f0aa3ca6d8152e5727ac6f8ac1"
+    },
+    {
+      "path": "scripts/plot_artifact_event_details.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "6eab8ff0ee5adae2db88d57ebba4f18aeb60b732fb34ea6df13727c0ca47a9a7"
+    },
+    {
+      "path": "scripts/prepare_n1_production.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "0f4e92788eba42a09eb7cb5def8e1b926c9247d08a0b2f5a076edd8f285a5a95"
+    },
+    {
+      "path": "scripts/prepare_w14_inputs.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "e8481b5d1606a14a68ee8aaef5aa95dd1a07e532a840f2eb574af0f3f71c125e"
+    },
+    {
+      "path": "scripts/prepare_w16d.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "b65661eabe32cbdf9594a314a6a5117b71383718efe889b73cd90197aa033c65"
+    },
+    {
+      "path": "scripts/reconcile_n2p_curation.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "2da98eee214aa9de142ff8698ef883719b8b4b9ffd6f452dd46c9fb52e893f73"
+    },
+    {
+      "path": "scripts/reconcile_protocol_v1_evidence.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "f1924c5583713a2da816459bd919a551d678c348429e01917ab20bc50ac465da"
+    },
+    {
+      "path": "scripts/recover_pilot.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "63b702f4a2f43d5e44e8ba3a9b337beb3f209072fb740a4deedecebfab30c4de"
+    },
+    {
+      "path": "scripts/report_conversion_v2.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "91cda5e264304644d0a66e77819d3aaebc7ea1d20e08dd5c96db5db0fe4a6796"
+    },
+    {
+      "path": "scripts/report_corrected_quality.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "dedd03a5bdddd10161369821f61babf497f620d76c739b7f6327cdbb0815536d"
+    },
+    {
+      "path": "scripts/report_cp3_native.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "851d419ef0be6bb40eb60e7093ad6fbde7f8f0d1e7eccf25756e56aa61dd6a8c"
+    },
+    {
+      "path": "scripts/report_cp4_native.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "5de7de664ff442c872015e63972511e3f1e7d97e8493db144cad3a986471a43b"
+    },
+    {
+      "path": "scripts/report_extra4_rails.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "fcb73ae3e60756dea235ff105d9586c226ee71e915970592459b4c9339a68c77"
+    },
+    {
+      "path": "scripts/report_hr2_shank0.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "a65479219fcdea674092065bc4160cc2e0869a6a62c2916847a8e1bdca918961"
+    },
+    {
+      "path": "scripts/report_n2_native.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "d460c912063fd5244087cdca66a2ee886d53bcbc740fc8d68258737dcba61ad9"
+    },
+    {
+      "path": "scripts/report_n2p_subgroups.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "63d93db601a9fd8b3975262585d90a1fe131bf28b713e2206c5954165cb74ac4"
+    },
+    {
+      "path": "scripts/report_n3_protocol_v1.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "1fa8f5f13a3668c9a281d586c4dc52435de715a5f854f2fcba12ec380f079d38"
+    },
+    {
+      "path": "scripts/report_protocol_v1_reconciliation.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "096ff086f7b563c92bb4aea7bcff4e822051d58e32c18e04425549acb7ef02e5"
+    },
+    {
+      "path": "scripts/report_shank0_gate_calibration.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "83cac57884a301b63e967b738dcff0a41512218427c123658b6dc3025d02cafe"
+    },
+    {
+      "path": "scripts/review_cp4_native.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "ff6c427922aa4f081786be8948ec82d4edf8902ef995b160ca06f17dd216ed2e"
+    },
+    {
+      "path": "scripts/review_curation_exceptions.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "3e2a48b8bc5e2cbf6500aeceace1d0c31a4e46948352e632fad7ec973b3384e9"
+    },
+    {
+      "path": "scripts/review_hr2_shank0.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "4803eb52438e05f9c394e2e9bdf7fa211e8df2e6f134ca58e9a588695e890c91"
+    },
+    {
+      "path": "scripts/review_n2_bombcell.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "e924bd13c1813437f2d7b5fb99867548e453dabf68954f7a392708f85e09b1b2"
+    },
+    {
+      "path": "scripts/review_n2_exceptions.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "6dbe6a932fab84ff09cae99ff635fa2484e66987dba43f0c1339964102896740"
+    },
+    {
+      "path": "scripts/review_n2_native.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "9e759cde7b6f0b60c2f747ce57568816b88e61bcb301f672e449e7221576e8be"
+    },
+    {
+      "path": "scripts/review_n2p_subgroup_details.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "862340972f76920b3f51b807a3c89398d93687c1373bb704fd5e70967908f7fa"
+    },
+    {
+      "path": "scripts/review_n3_focused.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "2e78451d7c2ada1258dc985caf83fe23e5e612160929ba4f38a91a0f9f53cdaf"
+    },
+    {
+      "path": "scripts/review_n3_native.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "06ce6f612dab1625cd58ee504fbeefe098435e49da1dad22092282cd4c1f5804"
+    },
+    {
+      "path": "scripts/review_n3_questions.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "1c9bc9648cf4f9e5f2adfa4c527614819f33261c897ed7430f6e0018aa02d067"
+    },
+    {
+      "path": "scripts/review_n3_visual_samples.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "afb7c6102dad063efbe8dbfe29dd55fa18325250cef5ffa1dfde96809daeca60"
+    },
+    {
+      "path": "scripts/review_pair_spatial_maps.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "6d60093c9d8e17df081a4f09daf177dd9c0a3366c04c81d74216edac33a8bede"
+    },
+    {
+      "path": "scripts/review_pilot_artifacts.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "9d1c88ae4310c725ea44f41cae44c953cb3bce8ae37caf17576ac38983a24f2d"
+    },
+    {
+      "path": "scripts/review_pilot_clipping_guard.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "786e964fb48cea648399f0f105fc95646e0e332f52cf6966ac1be2d29069bc12"
+    },
+    {
+      "path": "scripts/review_pilot_round1.py",
+      "status": "retained_helper",
+      "reason": "Current workflow dependency; standalone historical defaults are not production entrypoints"
+    },
+    {
+      "path": "scripts/review_pilot_round2.py",
+      "status": "retained_helper",
+      "reason": "Current workflow dependency; standalone historical defaults are not production entrypoints"
+    },
+    {
+      "path": "scripts/review_sorting_baseline.py",
+      "status": "retained_helper",
+      "reason": "Current workflow dependency; standalone historical defaults are not production entrypoints"
+    },
+    {
+      "path": "scripts/review_units.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "99174a7405eaa974689c8cda1af91fffa1342734610a17fcbaa74f2e92c1740e"
+    },
+    {
+      "path": "scripts/review_w10_populations.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "6832f795cfd45ec56e3fc3fe64ed3091dc482cd4b4cec037c2b6eba19f6a81b0"
+    },
+    {
+      "path": "scripts/review_w11_exposure.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "8fdf27c9ecdde5cee0ff2c0fd9d2c038749a68a99b02d0601bff223e1153aebe"
+    },
+    {
+      "path": "scripts/review_w14_channels.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "1020455086d56ec6753002f9a18e7d219d2c4f825cc3d971c94b907fd589cac3"
+    },
+    {
+      "path": "scripts/review_w15c_shared.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "7373762d8ff172d1df643767fbe4dda91a6be0d163cf7003d601281bb74a4098"
+    },
+    {
+      "path": "scripts/review_w15c_stability.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "67eff06b02c4dbc8e3728380673fd6817650fe0cca7bfc4becf752d463d2fb14"
+    },
+    {
+      "path": "scripts/review_w16c_exposure.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "c040c47ee5fbcadd8b0474eb4193c9bf57bd0a5e019f63ae9db84acdaef65e44"
+    },
+    {
+      "path": "scripts/review_w7b.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "6b9616101f9547f146e256d999c92c37f0873bbe00311006418ad42028e54791"
+    },
+    {
+      "path": "scripts/review_w8_checkpoint.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "225fc217dacc8b1fddaed3b63cc21db5af544d595cf08309191c2f10a5254694"
+    },
+    {
+      "path": "scripts/review_w9_good.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "592fed8772e8ce048bdd936b771a600e2aaf67fdc62aabb4364fc1ada1ec18dc"
+    },
+    {
+      "path": "scripts/revise_w17_report.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "9e9a8ddaef19729eb634c7ebd4573e47277e4be8546863c66c72a070508a23cd"
+    },
+    {
+      "path": "scripts/run_curation_workflow.py",
+      "status": "active_entrypoint",
+      "reason": "Current workflow dependency; standalone historical defaults are not production entrypoints"
+    },
+    {
+      "path": "scripts/run_custom_pipeline.py",
+      "status": "active_entrypoint",
+      "reason": "Current workflow dependency; standalone historical defaults are not production entrypoints"
+    },
+    {
+      "path": "scripts/run_n2_bombcell.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "2f646791a8cbb3ccc5e8245619b3869de7ac6f18b7e91e96de5935f8cf698b3d"
+    },
+    {
+      "path": "scripts/run_n3_bombcell.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "eec4bc15eaa8612ecfc68ccc7dc2e57beb73a4202b138f50d98c969be39e2472"
+    },
+    {
+      "path": "scripts/run_native_signed.py",
+      "status": "active_entrypoint",
+      "reason": "Current workflow dependency; standalone historical defaults are not production entrypoints"
+    },
+    {
+      "path": "scripts/run_sorting.py",
+      "status": "retained_helper",
+      "reason": "Current workflow dependency; standalone historical defaults are not production entrypoints"
+    },
+    {
+      "path": "scripts/run_w7b.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "0b159292b31e55bdaf1aa4f8884b7737c097f40cc5f264cf23b243f8088c714d"
+    },
+    {
+      "path": "scripts/shank_input.py",
+      "status": "retained_helper",
+      "reason": "Current workflow dependency; standalone historical defaults are not production entrypoints"
+    },
+    {
+      "path": "scripts/test_packaged_pair_survey.cjs",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "c82ae5acf1dbe1a6fdc5a0907db042a11c560011414516b336ef89ed9bd44f57"
+    },
+    {
+      "path": "scripts/test_pair_decision_survey.cjs",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "c1095994773623b9baf0266472b5e49d0a1e9643ebc8288c38478fc6f5b24a5a"
+    },
+    {
+      "path": "scripts/validate_artifact_review.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "0c26d64ba3981e7b729575f08b9ad9578416ddd824bf4385d0ae69b604ae0048"
+    },
+    {
+      "path": "scripts/validate_cp1_native.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "f6fe4ee61f22ff3f504256586fe97fc88e128a6feda6d95060afaf61a6a5b857"
+    },
+    {
+      "path": "scripts/validate_cp2_native.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "f27b45d3d8a88c279d57d9a64b5de9185fa600142b6fe8fbbead1c7c32b75827"
+    },
+    {
+      "path": "scripts/validate_cp3_native.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "8ef4d5a67a6dab1a4e0ced39becdc7a18c2c32b708a8683bc1df0dd52a1fa846"
+    },
+    {
+      "path": "scripts/validate_cp4_native.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "79a80beb1dea37da5bb6690333cd33ff88902f180dbed5981addf1778f7bd21d"
+    },
+    {
+      "path": "scripts/validate_curation_review.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "80ba8d4303ced3544fb0bdc530fb4a512495f95393de9c98ef0a08724bf9b3bd"
+    },
+    {
+      "path": "scripts/validate_curation_workflow.py",
+      "status": "active_entrypoint",
+      "reason": "Current workflow dependency; standalone historical defaults are not production entrypoints"
+    },
+    {
+      "path": "scripts/validate_custom_pipeline.py",
+      "status": "active_entrypoint",
+      "reason": "Current workflow dependency; standalone historical defaults are not production entrypoints"
+    },
+    {
+      "path": "scripts/validate_hr1_plan.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "58445d0698f1f7d56fb4d20b10863a0813a02b575569dad29a17412ac1e3aaac"
+    },
+    {
+      "path": "scripts/validate_hr2_shank0.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "76f659dd50413828f1b52a92fe112f9a7fd35cb432b74ce6e854d0d4e6a8f42d"
+    },
+    {
+      "path": "scripts/validate_n2_native.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "c785b2feac0c49b03ce79a10e2eaeff9df082f0babba26b37f47bc990a5d5464"
+    },
+    {
+      "path": "scripts/validate_n2p_exact.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "2b23b770449569e7fb63cc7bc7e9b9d202084f5084ac152b72021e0140e1ad6f"
+    },
+    {
+      "path": "scripts/validate_n2p_subgroups.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "666314d6cfa8123eecfca9467ed43979123768d6a72d44a5dc9972048da4274b"
+    },
+    {
+      "path": "scripts/validate_n3_bombcell.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "58e678befcd06f4e9edd0501c28342c98b267bb0a9377891ce3551db5c55ad44"
+    },
+    {
+      "path": "scripts/validate_n3_protocol_v1.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "3996ea9797812824e9dbcb7a17440a7b5804d2c5a25ad2bb6aaf0502279b8465"
+    },
+    {
+      "path": "scripts/validate_packaged_pair_survey.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "28da480857ac7aa4be68ce76c66eab8c0297f2f432b714f74bb399a12371c72a"
+    },
+    {
+      "path": "scripts/validate_pair_decision_report.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "0c24e4e808fe52317964cbb82756b32294acb4af12e7330f0fdc7bd7b91801b2"
+    },
+    {
+      "path": "scripts/validate_pair_spatial_maps.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "37158246cb473b96d2106f5d56f791abb584aa8b88ec327d409a8aaeea974187"
+    },
+    {
+      "path": "scripts/validate_round1_review.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "62cf4eecc89d7c9ca2768edc40d01b2505d4e015b61b9b8d5fc155c906467061"
+    },
+    {
+      "path": "scripts/validate_round2_review.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "e0151a269926cb6d70eda05ec5b816d8416703577bec2d62ca03503384d1d48e"
+    },
+    {
+      "path": "scripts/validate_sorting_baseline.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "a3e987af0d73a10abd82053a4aaf7c904afbfb7bfbba6435c5b2afcbc25d22c8"
+    },
+    {
+      "path": "scripts/validate_sorting_comparison.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "1fdbb5a88eb3b2273be846a5f893d16d8ab890e8f5fbf47706c88e25763a26ad"
+    },
+    {
+      "path": "scripts/validate_w10_populations.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "9d0ec2508264cae9651c74057592170d271ff5560afd6db2a9147ec21e70a23b"
+    },
+    {
+      "path": "scripts/validate_w11_exposure.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "ec77e13a3f67b6f9c63dafc4a8eca77f083fc40eed2a539d6afcae310096016e"
+    },
+    {
+      "path": "scripts/validate_w12_curated.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "9caa0924aa5758a1a44f56cd2b3935af21b45fccd3b7a731cf84d276573e7d47"
+    },
+    {
+      "path": "scripts/validate_w14_review.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "bef55dae46ddb4251b14214a7385c4c17d9f2beb604f720df408102a61b6b039"
+    },
+    {
+      "path": "scripts/validate_w15c_shared.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "9d0a70e92d70ace56e98f10b78a67db3d8be3f6f5e08d9576ccf69717489cdbc"
+    },
+    {
+      "path": "scripts/validate_w16d.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "fb36501e2b82e1b44e90439a2ee1625a48d6866827476120110c8710c8186fe0"
+    },
+    {
+      "path": "scripts/validate_w16d_curated.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "5af552aa705bf0382935274e12ac083b7c2c630ba1ad7c7adb39781cbbe84d1f"
+    },
+    {
+      "path": "scripts/validate_w17_release.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "4b81f0deb6636eeae92cf3c25d52a278e31b6ba26362e104fa0c871e4a3b82c5"
+    },
+    {
+      "path": "scripts/validate_w7b.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "b6b83fd8037ea90af1d21dc91516c647fe64c81df71ef8df22268206e0f65551"
+    },
+    {
+      "path": "scripts/validate_w8_checkpoint.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "259a2a67f7747195334745116b6fafe6c8c9767424b43ee5d5e30866eb288748"
+    },
+    {
+      "path": "scripts/validate_w9_good.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "e587bd258f831616f349382bb645ffc0d6d59fce46e6b63e0aac57f95552e26d"
+    },
+    {
+      "path": "scripts/verify_tree.py",
+      "status": "archived_in_place",
+      "reason": "Historical scientific record or superseded implementation; retain original paths and bytes for provenance/reproduction",
+      "sha256": "0a5b5763459807c067379844f64fc99e3c9f97620271c425f754075203ed7977"
+    },
+    {
+      "path": "tests/test_artifact_review.py",
+      "status": "retained_test",
+      "reason": "Active or historical regression coverage; dependencies retained"
+    },
+    {
+      "path": "tests/test_comparison.py",
+      "status": "retained_test",
+      "reason": "Active or historical regression coverage; dependencies retained"
+    },
+    {
+      "path": "tests/test_curation_workflow.py",
+      "status": "retained_test",
+      "reason": "Active or historical regression coverage; dependencies retained"
+    },
+    {
+      "path": "tests/test_custom_pipeline_adapter.py",
+      "status": "retained_test",
+      "reason": "Active or historical regression coverage; dependencies retained"
+    },
+    {
+      "path": "tests/test_fixed_reference.py",
+      "status": "retained_test",
+      "reason": "Active or historical regression coverage; dependencies retained"
+    },
+    {
+      "path": "tests/test_focused_review.py",
+      "status": "retained_test",
+      "reason": "Active or historical regression coverage; dependencies retained"
+    },
+    {
+      "path": "tests/test_frozen_guards.py",
+      "status": "retained_test",
+      "reason": "Active or historical regression coverage; dependencies retained"
+    },
+    {
+      "path": "tests/test_local_artifacts.py",
+      "status": "retained_test",
+      "reason": "Active or historical regression coverage; dependencies retained"
+    },
+    {
+      "path": "tests/test_ma_windows.py",
+      "status": "retained_test",
+      "reason": "Active or historical regression coverage; dependencies retained"
+    },
+    {
+      "path": "tests/test_native_production.py",
+      "status": "retained_test",
+      "reason": "Active or historical regression coverage; dependencies retained"
+    },
+    {
+      "path": "tests/test_native_signed_reader.py",
+      "status": "retained_test",
+      "reason": "Active or historical regression coverage; dependencies retained"
+    },
+    {
+      "path": "tests/test_pilot.py",
+      "status": "retained_test",
+      "reason": "Active or historical regression coverage; dependencies retained"
+    },
+    {
+      "path": "tests/test_recording_pipeline.py",
+      "status": "retained_test",
+      "reason": "Active or historical regression coverage; dependencies retained"
+    },
+    {
+      "path": "tests/test_round1_review.py",
+      "status": "retained_test",
+      "reason": "Active or historical regression coverage; dependencies retained"
+    },
+    {
+      "path": "tests/test_round2_review.py",
+      "status": "retained_test",
+      "reason": "Active or historical regression coverage; dependencies retained"
+    },
+    {
+      "path": "tests/test_shank_input.py",
+      "status": "retained_test",
+      "reason": "Active or historical regression coverage; dependencies retained"
+    },
+    {
+      "path": "tests/test_shared_artifacts.py",
+      "status": "retained_test",
+      "reason": "Active or historical regression coverage; dependencies retained"
+    },
+    {
+      "path": "tests/test_sorting_comparison.py",
+      "status": "retained_test",
+      "reason": "Active or historical regression coverage; dependencies retained"
+    },
+    {
+      "path": "tests/test_sorting_runner.py",
+      "status": "retained_test",
+      "reason": "Active or historical regression coverage; dependencies retained"
+    },
+    {
+      "path": "tests/test_w14_inputs.py",
+      "status": "retained_test",
+      "reason": "Active or historical regression coverage; dependencies retained"
+    },
+    {
+      "path": "tests/test_w15c.py",
+      "status": "retained_test",
+      "reason": "Active or historical regression coverage; dependencies retained"
+    },
+    {
+      "path": "tests/test_w7b_review.py",
+      "status": "retained_test",
+      "reason": "Active or historical regression coverage; dependencies retained"
+    }
+  ]
+}

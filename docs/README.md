@@ -1,80 +1,41 @@
-# Documentation map and working convention
+# Documentation map
 
-Updated 2026-12-09. Start with the root README and the single current tracker, then read only the references relevant to the task. This project applies the supplied [documentation workflow](documentation-workflow.md) pragmatically.
+Start with [README](../README.md) and the [roadmap](development/roadmap.md). Current state belongs only in the roadmap; dated rounds are historical observations, not competing trackers.
 
 ## Active references
 
-| Document | Owns |
+| Question | Owner |
 | --- | --- |
-| [Project README](../README.md) | Purpose, preservation boundaries and entry points |
-| [Roadmap](development/roadmap.md) | Current status, agreed future rounds and open decisions |
-| [Windows setup](development/windows-setup.md) | Root environments, storage, recovery and reproduction commands |
-| [Three-stage curation workflow](CURATION_WORKFLOW.md) | Agreed strategy, stage boundaries, comparison deliverables and preservation |
-| [Stage 3 manual curation protocol v1 — frozen](CURATION_PROTOCOL_V1.md) | Approved manual decision rules, bounded review, stopping criteria and audit records; unit acceptance is separate |
-| [Windows quality reference](WINDOWS_QUALITY.md) | Kilosort review/output contracts, explicitly scoped by round |
-| [Windows viewers](development/viewers.md) | Launcher targets and viewer limitations |
-| [Windows custom detector](CUSTOM_PIPELINE_WINDOWS.md) | Separate `.venv-detector` workflow and quality sidecar |
-| [Dated rounds](development/rounds/) | What changed, what was validated and what remained unresolved at that date |
-
-## Native-input evidence
-
-The [roadmap](development/roadmap.md#agreed-production-sequence) owns the agreed N1–N6 / J1–J4 schedule. Conversion and comparison validation do not constitute native production curation or acceptance.
-
-| Reference | Scope |
-| --- | --- |
-| [N3 shank1 protocol-v1 curation](development/rounds/2026-12-09-07-n3-shank1-protocol-v1.md) | First prospective v1 application;33 clusters,7 proposed units; subset/policy acceptance pending |
-| [Native shank0 acceptance](development/rounds/2026-12-09-06-shank0-acceptance.md) | Nine accepted putative units and boundary/annotation policy;18,121 retained events |
-| [N2P correction and rerun](development/rounds/2026-12-08-13-n2p-corrected-polarity-sort.md) | Validated signed-scale path; exact event/cluster equivalence with N2, corrected waveform polarity |
-| [Native polarity audit](development/rounds/2026-12-08-12-native-input-polarity-audit.md) | Correct package export; confirmed Kilosort post-drift sign propagation defect; correction/rerun gate |
-| [N2 Bombcell trial](development/rounds/2026-12-08-11-n2-bombcell-trial.md) | All 56 clusters compared; diagnostic labels and integration caveats, no adoption |
-| [N2 shank0 review](development/rounds/2026-12-08-10-n2-shank0-production-curation.md) | Fresh production sort, all 56 cluster proposals, nine-candidate subset and policy pending acceptance |
-| [N1 production setup](development/rounds/2026-12-08-09-n1-native-production-setup.md) | Four validated 10,080-Hz preflight-only configurations; each requires a separately authorized run configuration |
-| [Conversion acceptance](development/rounds/2026-12-08-01-conversion-v2-acceptance.md) and [corrected quality review](development/rounds/2026-12-08-02-corrected-recording-quality.md) | Verified native-int16 preparation and persistent raw quality issues |
-| [CP1 integration](development/rounds/2026-12-08-04-cp1-native-int16-preflight.md) and [CP2 sort](development/rounds/2026-12-08-05-cp2-native-int16-sort.md) | Native shank0 engineering/comparison run at historical 10,000 Hz; not the new 10,080-Hz production run |
-| [CP3 comparison](development/rounds/2026-12-08-06-cp3-historical-native-comparison.md) and [CP4 focused review](development/rounds/2026-12-08-07-cp4-focused-native-review.md) | Correspondence and curation proposals; original run-qualified identities remain essential |
+| What is next, and what has been accepted? | [Roadmap](development/roadmap.md) |
+| What are the three result sets? | [Curation strategy](CURATION_WORKFLOW.md) |
+| What rules guide manual review? | [Frozen protocol v1](CURATION_PROTOCOL_V1.md) |
+| How do we run and validate the pipeline? | [Reusable runner](CURATION_RUNNER.md), [code map](../scripts/README.md) |
+| Which environment/input should I use? | [Windows setup](development/windows-setup.md) |
+| What do polarity and quality warnings mean? | [Quality/calibration reference](WINDOWS_QUALITY.md) |
+| Which data do the viewers display? | [Viewer guide](development/viewers.md) |
+| How does the separate imported detector run? | [Windows detector guide](CUSTOM_PIPELINE_WINDOWS.md) |
+| What is archived, and why does it remain here? | [Archive index and per-file catalog](../archive/README.md) |
 
 ## Decisions and preserved evidence
 
-The following acceptance records govern the historical float16-derived v1 only. They are not automatically adopted for native-input runs.
+Current native manual ledgers live in `configs/manual_decisions/`; acceptance requires a separate registry. The shank0 accepted registry is [here](../configs/extra4_shank0_native_curated.v1.json). Shank1 proposals remain separate. Never infer acceptance from a commit, an automated label or a passed validation.
 
-| Reference | Scope and interpretation |
-| --- | --- |
-| [W17 release metadata](../configs/extra4_release.v1.json) and [combined ledger](reviews/2026-11-24-w17-four-shank-ledger.csv) | Authoritative historical reviewed four-shank scientific v1: accepted identities, policies, all-cluster accounting and validation provenance. |
-| [Selected-run registry](../configs/extra4_working_runs.v1.json) | One historical adopted run per shank; alternative sorts are evidence, not populations to mix. |
-| [W16D acceptance](../configs/extra4_shanks123_curated_v1.json) and [accepted ledger](reviews/2026-11-24-w16d-accepted-curation-ledger.csv) | Accepted shanks1-3 subsets and separately accepted exposure policy; supersedes earlier proposals without rewriting them. |
-| [W12 acceptance ledger](reviews/2026-11-24-w12-curation-ledger.csv) and [revision](../configs/extra4_shank0_curated_v1.json) | Historical accepted shank0 subset. Acceptance fields supersede earlier wording retained in reasons. |
-| [Adopted shank0 policy](../configs/extra4_shank0_analysis_policy.v1.json) | Accepted boundary/exposure and annotation policy; not automatic acceptance for other shanks |
-| [W13 release](../configs/extra4_shank0_release.v1.json) and [expansion procedure](development/extra4-expansion.md) | Hash-pinned checkpoint and procedure as of W13. Statements about future W14 work are historical; use the roadmap and W14 contract for subsequent implementation. Do not edit the pinned procedure. |
-| [W14 input/proposal metadata](../configs/extra4_remaining_shanks_w14.proposed.json) and [channel ledger](reviews/2026-11-24-w14-channel-proposals.csv) | Verified inputs and proposed channel decisions; a commit does not adopt exclusions |
-| Earlier [review findings/ledgers](reviews/) | Evidence and proposals at their named round, not competing current decisions |
-| [Mac setup](development/setup.md), [methods](METHODS.md), [decisions](DECISIONS.md), [outputs](OUTPUTS.md), [viewer handoff](VIEWER_HANDOFF.md), [progress](PROGRESS.md) | Inherited detector history. Do not execute its `.venv` setup instructions in the Windows sorter environment. The current imported detector is governed by the Windows detector guide and its pinned upstream sources. |
-| [User labels](reviews/ma50_user_review.json) and [provenance](reviews/provenance.json) | Preserved expert review evidence, not labels for the current Kilosort units |
-
-Keep existing reference paths and frozen bytes intact. If a pinned reference becomes stale, clarify its scope in an active entry point or add a new revision; never repair its checksum by rewriting the original manifest.
+[Dated rounds](development/rounds/) and [review ledgers](reviews/) preserve original reasoning and historical decisions at their existing paths. The [W13 expansion procedure](development/extra4-expansion.md) is pinned historical procedure, not the native production roadmap. The pre-Windows Mac methods/setup pages are compatibility pointers to archived documents; immutable imported detector docs remain within `custom_pipeline/`.
 
 ## Reports and sharing
 
-These artifacts describe preserved historical v1. They do not include native-int16 production or the later CP/HR assessments.
+Historical float16-derived v1 had 41 accepted putative units, 89 held clusters and 56 withheld clusters. It is separate from native-int16 production.
 
-| Artifact | Intended use and limits |
+| Historical artifact | Use |
 | --- | --- |
-| [Revised W17 HTML](../results/extra4/w17-report-revision02/index.html) | Historical v1 detailed presentation, including all 186 decisions; predates native-input reassessment. Its local links require the project artifacts. |
-| [Corrected unit workbook](../results/extra4/w17-report-revision02/units.xlsx) and [CSV](../results/extra4/w17-report-revision02/units.csv) | Consistent 32-field export for all 41 accepted units. Prefer these to the frozen release's original union-schema unit CSV. Correction affects presentation, not acceptance or event counts; [revision record](development/rounds/2026-11-24-16-w17-report-revision.md). |
-| [Eight-page summary PDF](../outputs/extra4-team-sharing-v1/extra4-team-summary.pdf) | Standalone team overview, methods, limitations and compact accepted-unit tables. |
-| [Sharing ZIP](../outputs/extra4-team-sharing-v1.zip) | Summary PDF, corrected workbook/CSV, all-cluster decisions and portable HTML/evidence. Extract the whole ZIP before using relative links. Does not contain the comprehensive PDF, raw recording or event-level release. |
-| [63-page comprehensive PDF](../outputs/extra4-detailed-report-v1/extra4-comprehensive-report.pdf) | Separate standalone detailed report with all cluster reasons and 48 embedded historical waveform figures. Internal links work without the project; downloadable datasets and interactive filtering are not embedded. |
-| [November 30 plateau audit](development/rounds/2026-11-30-01-extra4-rail-audit.md) | Later diagnostic evidence, not a revised scientific release or new exclusion policy. November 24 sharing reports predate it. |
+| [W17 revised HTML](../results/extra4/w17-report-revision02/index.html) | Full decisions, reasons and waveform evidence for the historical release |
+| [Corrected workbook](../results/extra4/w17-report-revision02/units.xlsx) | Consistent unit columns; supersedes the original release's presentation, not its scientific decisions |
+| [Team ZIP](../outputs/extra4-team-sharing-v1.zip) | Summary PDF plus portable supporting tables/evidence; extract before opening |
+| [Comprehensive PDF](../outputs/extra4-detailed-report-v1/extra4-comprehensive-report.pdf) | Standalone detailed report; separate from the team ZIP |
+| [Collaborator survey ZIP](../outputs/extra4-pair-survey-v1.zip) | Historical held-pair assessments; no automatic transfer to native units |
 
-Sharing provenance: [summary/package](../configs/extra4_team_sharing.v1.json), [comprehensive PDF](../configs/extra4_detailed_pdf.v1.json). These artifacts serve different audiences; they are not competing scientific revisions. They remain ignored local outputs and need preservation separately from Git.
+The [archived documentation map](../archive/docs/pre-cleanup-2026-12-09/documentation-map.md) retains the detailed historical reference tables. Native report/acceptance links belong in the current roadmap. Reports/data are ignored local artifacts and need preservation separately from Git.
 
 ## Update loop
 
-1. Read README, roadmap and the latest linked round before work.
-2. Complete and verify the bounded task. Distinguish implementation, validation, proposal and adoption.
-3. Update the owning reference only when its meaning changes; put current status and future work in the roadmap.
-4. Write one dated record per substantive round, using `YYYY-MM-DD-NN-short-title.md`. Link evidence instead of copying it into multiple summaries.
-5. Check links, preservation and the diff. Commit/push only under the user's normal authorization workflow.
-
-Scientific acceptance is explicit and versioned. A plan, automated label, passing software test or source hash does not establish neuronal identity. Retain holds and unavailable quality assessments without converting them to noise or clean time.
-
-For documentation-only work, check local links and anchors, protected hashes and the changed-file scope. Do not rerun expensive recording analysis. Local result links may be unavailable in a fresh clone; the Windows setup guide owns storage/recovery instructions. The supplied documentation-workflow reference and historical round records are not extra current trackers.
+Follow the [documentation workflow](documentation-workflow.md): update the owning reference, write one dated round record, link it from the roadmap, and validate links/protected bytes. Historical statements remain correct at their recorded date. Check the [layout audit](../scripts/audit_project_layout.py) before reorganizing pinned files. Commit/push follows explicit authorization.
