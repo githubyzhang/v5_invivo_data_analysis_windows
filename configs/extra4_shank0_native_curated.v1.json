@@ -1,0 +1,36 @@
+{
+  "schema": "native-manual-subset-v1",
+  "state": "user_accepted",
+  "acceptance_date": "2026-12-09",
+  "authorization": "User accepted nine-candidate subset and proposed exposure policy; authorized N3.",
+  "run_id": "n2p-signed-scale-01",
+  "accepted_cluster_ids": [
+    6,
+    7,
+    11,
+    32,
+    33,
+    38,
+    41,
+    48,
+    49
+  ],
+  "protocol": "configs/manual_curation_protocol.v1.json",
+  "proposal": "configs/extra4_shank0_protocol_v1.proposed.json",
+  "proposal_sha256": "3e3fa130bf80f89c8502aa0906ca609933f12a2962a4551b7f97a3dec7c32a8f",
+  "exposure_policy": {
+    "retained_half_open_samples": [
+      100,
+      2999900
+    ],
+    "exclude_incomplete_boundary_context": true,
+    "other_quality_flags": "retain as annotations; no additional event/time censoring",
+    "fs_hz": 10080
+  },
+  "retained_events": 18121,
+  "excluded_boundary_events": 1,
+  "retained_duration_seconds": 297.5992063492063,
+  "conditional_subgroups_adopted": false,
+  "assignment_edits": false,
+  "derived_output": "results/extra4_shank0/protocol-v1-accepted01"
+}
