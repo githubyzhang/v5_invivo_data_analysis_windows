@@ -1,0 +1,102 @@
+{
+  "state": "curation_complete_proposals_pending",
+  "run": "n4-signed-scale-01",
+  "protocol": "v1",
+  "clusters": 51,
+  "events": 41788,
+  "counts": {
+    "propose_putative": 14,
+    "hold": 21,
+    "withhold": 16
+  },
+  "candidates": [
+    1,
+    2,
+    8,
+    10,
+    11,
+    13,
+    16,
+    17,
+    18,
+    19,
+    22,
+    23,
+    25,
+    38
+  ],
+  "candidate_events": 25141,
+  "holds": [
+    0,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    14,
+    15,
+    20,
+    21,
+    24,
+    26,
+    27,
+    28,
+    29,
+    33,
+    34,
+    35,
+    36,
+    45
+  ],
+  "withholds": [
+    12,
+    30,
+    31,
+    32,
+    37,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    46,
+    47,
+    48,
+    49,
+    50
+  ],
+  "exposure_policy_proposed": {
+    "half_open_samples": [
+      100,
+      2999900
+    ],
+    "additional_excluded_intervals": [
+      [
+        994674,
+        995488
+      ],
+      [
+        995489,
+        995495
+      ]
+    ],
+    "additional_exclusion_reason": "Exact N1 shared core (at least256/512 simultaneously raw-flat channels); no shoulder extension",
+    "seconds": 297.51785714285717,
+    "other_quality_flags": "annotations",
+    "candidate_boundary_exclusions": 1,
+    "candidate_shared_core_exclusions": 5,
+    "candidate_retained_events": 25135
+  },
+  "assignment_changes": false,
+  "adopted": false,
+  "manual_ledger": "configs/manual_decisions/extra4_shank2.v1.json",
+  "report": "results/extra4_shank2/n4-review01/index.html",
+  "validation_sha256": "fd01134db5ced07685f10c3e565fee7d41342c1b541d384133367c251bde4b25",
+  "report_manifest_sha256": "e0a90407c0ed196244f4d2c57efe0c7bc7ae9f500c09e733a999fa98cdb4b206",
+  "run_manifest_sha256": "f15a7cb3b5701fa679efa72a7325768d005912cc2d79b729b5ec5bb68a43d757",
+  "evidence_manifest_sha256": "57da551e98d99a02ab07153d4304c43bd1bde017689298bf1eb5cf4e4dcf3bc9",
+  "bombcell_manifest_sha256": "014bb85c53d622811da942323faad332933817e2356cf79072eae7de85116dea",
+  "manual_ledger_sha256": "36ebbb29877d3c643f19663425c682796ca544297333b1e1fe361b519a251250"
+}

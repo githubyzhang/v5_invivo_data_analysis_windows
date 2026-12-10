@@ -6,6 +6,8 @@ Use configuration-driven entrypoints for new work. The [archive catalog](../arch
 | --- | --- |
 | Native independent-shank workflow | `run_curation_workflow.py`; shared implementation in `curation_workflow/`; [commands](../docs/CURATION_RUNNER.md) |
 | Full comparison with preserved baseline | `validate_curation_workflow.py` |
+| Independent checks without a historical baseline | `validate_curation_evidence.py` (raw ADC/windows, quality counts, quarter correlations and pair timing) |
+| Declared manual follow-up | `build_manual_followup.py --config ... --plan ... --output ...` (saved flag contact sheets and explicit diagnostic PC contrasts; never adopts a split) |
 | Guarded signed-scale sorting | `run_native_signed.py`, `native_signed_reader.py`; normally invoked through the workflow |
 | Separate imported detector | `run_custom_pipeline.py`, `annotate_kilosort_from_custom.py`, `validate_custom_pipeline.py`; [scope](../docs/CUSTOM_PIPELINE_WINDOWS.md) |
 | Runtime check / historical GUI | `check_sorting_runtime.py`, `launch_kilosort.py`; the GUI uses pilot defaults, not guarded native production |

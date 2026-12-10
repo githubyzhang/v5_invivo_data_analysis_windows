@@ -4,10 +4,11 @@ Updated 2026-12-09. **Single current tracker.** Scope: native-int16 extra_4, 10,
 
 ## Current state and decisions
 
-- Workflow consolidation and code review are complete, committed as `05af6dd`. The current round is [project-wide code/documentation cleanup](rounds/2026-12-09-09-project-cleanup.md).
+- Workflow consolidation/code review and project cleanup are complete (`05af6dd`, `8d99ded`). The current round is [N4 shank2 sorting and protocol-v1 review](rounds/2026-12-09-10-n4-shank2-protocol-v1.md).
 - **Shank0:** nine putative units and boundary/annotation exposure policy accepted; [acceptance registry](../../configs/extra4_shank0_native_curated.v1.json). The 56-parent ledger contains nine candidates, 29 holds and 18 withholds; accepted derived events total 18,121.
 - **Shank1:** sorting and protocol-v1 review complete; seven candidates, 11 holds and 15 withholds across 33 clusters. The seven-unit subset and proposed exposure policy **await acceptance**; [N3 report](../../results/extra4_shank1/n3-report01/index.html) and [proposal](../../configs/extra4_shank1_n3_curation.proposed.json).
-- **Next execution:** N4, shank2 sorting and curation through the [reusable runner](../CURATION_RUNNER.md), when authorized. N4 has not started. Pending shank1 acceptance is separate from permission to process shank2.
+- **Shank2:** the reusable workflow completed sorting, Bombcell and bounded protocol-v1 review of all51 clusters: **14 accepted putative,21 hold,16 withhold**. The subset and boundary/shared-core exposure policy are **user accepted** ([registry](../../configs/extra4_shank2_native_curated.v1.json)); 25,135 retained events over 297.51785714285717 seconds; [N4 report](../../results/extra4_shank2/n4-review01/index.html), [manual ledger](../../configs/manual_decisions/extra4_shank2.v1.json) and [proposal](../../configs/extra4_shank2_n4_curation.proposed.json).
+- **Next execution:** N5, shank3 sorting/curation and shared-loss policy review through the [reusable runner](../CURATION_RUNNER.md), now authorized. Shank1 acceptance remains pending separately.
 - [Manual protocol v1](../CURATION_PROTOCOL_V1.md) and [thresholds](../../configs/manual_curation_thresholds.v1.json) are frozen. Holds are valid completed review outcomes. Exploratory shank0 subgroups remain unadopted.
 
 ## Agreed production sequence
@@ -18,8 +19,8 @@ Updated 2026-12-09. **Single current tracker.** Scope: native-int16 extra_4, 10,
 | N2 | Complete: corrected signed-scale shank0 run; nine-unit subset and policy accepted. |
 | N3 | Complete: signed-scale shank1 sort, Bombcell and prospective manual review; subset/policy acceptance pending. |
 | Consolidation | Complete: shared execution, separate decision ledgers, two-shank regression. [Round and review](rounds/2026-12-09-08-workflow-consolidation.md). |
-| N4 | Planned: fresh shank2 signed-scale configuration, source-identified exclusions, three-stage assessment and complete manual ledger. |
-| N5 | Planned: shank3 three-stage assessment, shared-loss review and explicit exposure proposal. |
+| N4 | Complete: shank2 signed-scale sort, Bombcell, full manual ledger and bounded follow-up;14 candidates,21 holds,16 withholds. Subset/policy accepted; derived release assembly in N6. |
+| N5 | Authorized: shank3 three-stage assessment, shared-loss review and explicit exposure proposal. |
 | N6 | Independent-shank release: reconcile explicit acceptances, derive events/durations, combined S1/S2/S3 report and reproducibility checks. |
 | J1 | Joint preparation: validate one 2,048-channel input, geometry, exclusions, resources and cross-shank preprocessing. Extend the current 512-channel runner. |
 | J2 | Joint sorting and correspondence against N6 using original samples and source-aligned waveforms. |

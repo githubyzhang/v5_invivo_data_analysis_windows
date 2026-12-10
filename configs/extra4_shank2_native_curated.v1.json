@@ -1,0 +1,52 @@
+{
+  "schema": "native-manual-subset-v1",
+  "state": "user_accepted",
+  "acceptance_date": "2026-12-09",
+  "authorization": "User accepted the 14-candidate subset and proposed exposure policy; authorized N5.",
+  "run_id": "n4-signed-scale-01",
+  "accepted_cluster_ids": [
+    1,
+    2,
+    8,
+    10,
+    11,
+    13,
+    16,
+    17,
+    18,
+    19,
+    22,
+    23,
+    25,
+    38
+  ],
+  "protocol": "configs/manual_curation_protocol.v1.json",
+  "proposal": "configs/extra4_shank2_n4_curation.proposed.json",
+  "proposal_sha256": "db3a3b5869458db96253d3b45c335d0e89a9d33075b414093518a89d5a4dae1d",
+  "exposure_policy": {
+    "retained_half_open_samples": [
+      100,
+      2999900
+    ],
+    "additional_excluded_intervals": [
+      [
+        994674,
+        995488
+      ],
+      [
+        995489,
+        995495
+      ]
+    ],
+    "additional_exclusion_reason": "Exact N1 shared core (at least256/512 simultaneously raw-flat channels); no shoulder extension",
+    "exclude_incomplete_boundary_context": true,
+    "other_quality_flags": "annotations",
+    "fs_hz": 10080
+  },
+  "retained_events": 25135,
+  "excluded_boundary_events": 1,
+  "excluded_shared_core_events": 5,
+  "retained_duration_seconds": 297.51785714285717,
+  "assignment_edits": false,
+  "derived_output": null
+}

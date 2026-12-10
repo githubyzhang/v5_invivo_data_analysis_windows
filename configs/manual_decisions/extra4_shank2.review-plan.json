@@ -1,0 +1,16 @@
+{
+  "run_id": "n4-signed-scale-01",
+  "protocol": "v1",
+  "date": "2026-12-09",
+  "scope": "One bounded follow-up; unchanged parent assignments only. Exploratory PC ranges are diagnostic contrasts, not proposed splits.",
+  "questions": [
+    "Do all sampled short intervals and quality flags preserve a plausible local spike, or explain the whole population as an artifact? Inspect all 269 saved flag examples, including the five C11 shared-core events.",
+    "Do the separated/shouldered saved-PC populations in C13, C22, C24, C26, C27, C29 and C35 differ in raw waveform and spatial footprint? Contrast predeclared PC1 ranges; unresolved structure ends as hold, with no automatic split.",
+    "Do common-electrode waveforms, spatial footprints and event timing resolve the C4/C5, C8/C9, C17/C18 and C35/C36 numerical overlap warnings? Review candidate neighbors as well; do not infer merging from a single metric.",
+    "Are C0/C14/C34/C35 quarter-correlation warnings compatible with stable central spikes, or consequential identity uncertainty?",
+    "Is C3's positive-dominant waveform consistent and local despite NON-SOMA, and do sparse C6/C28/C30/C33/C45 have enough waveform evidence for a justified disposition?"
+  ],
+  "quarter_review": [0, 14, 34, 35],
+  "pc1_contrasts": {"13": [-1, 1], "22": [-3, -2], "24": [-8, -6], "26": [-1, 1], "27": [-1, 0], "29": [-2, 2], "35": [-2, 0]},
+  "stop": "Record a disposition for all 51 parents after this review. No iterative subdivision or threshold tuning. Adoption remains separate."
+}

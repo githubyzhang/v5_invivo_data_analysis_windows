@@ -1,0 +1,10 @@
+{
+  "schema": "curation-workflow-v1",
+  "run": "results/extra4_shank2/n4-signed-scale-01",
+  "sort_config": "configs/extra4_shank2_n4_signed.json",
+  "evidence": "results/extra4_shank2/n4-workflow01/evidence",
+  "bombcell": "results/extra4_shank2/n4-workflow01/bombcell",
+  "quality": "results/extra4/n1-production-preflight01/shank2_quality.npz",
+  "manual_ledger": "configs/manual_decisions/extra4_shank2.v1.json",
+  "bombcell_profile": "configs/bombcell_native.v1.json"
+}

@@ -49,6 +49,11 @@ def main():
     sources.extend(ROOT/p for p in ['configs/manual_curation_protocol.v1.json','configs/manual_curation_thresholds.v1.json','scripts/validate_curation_workflow.py'])
     if config.get('bombcell_profile'):sources.append(local(config['bombcell_profile']))
     if ledger.get('acceptance_registry'):sources.append(local(ledger['acceptance_registry']))
+    if ledger.get('followup_path'):
+        from run_sorting import verify_manifest
+        followup_manifest=local(ledger['followup_path'])/'manifest.json'
+        verify_manifest(followup_manifest)
+        sources.append(followup_manifest)
     save(out/'provenance.json',{p.relative_to(ROOT).as_posix():sha(p) for p in sources})
     manifest(out)
     print('COMPLETE',out)

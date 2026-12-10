@@ -44,6 +44,18 @@ For a new run, omit `baseline_gates` and use a new manual-ledger path. For regre
 
 The comparison checks all official numeric Bombcell metric fields, labels, raw waveform arrays and sampling, gate/pair/quarter tables, and verbatim manual decision migration. The shank0 reference explicitly records its early **uncentered** evidence correlations; both historical and current centered formulas are independently verified. Frozen-v1 gate results are compared directly and must match.
 
+For a new shank without a prior baseline, independently replay raw samples, source ADC windows, quality counts, quarter correlations and all-pair coincidences:
+
+```powershell
+.\.venv\Scripts\python.exe scripts/validate_curation_evidence.py --config results/extra4_shank2/n4-review01/effective-config.json --workflow results/extra4_shank2/n4-review01 --source-h5 C:/DATA/cnea_data/invivo/26-11-06/0192/extra_4.h5 --output results/extra4/my-independent-check01.json
+```
+
+This validates the completed workflow manifest and matching effective configuration. Original-HDF5 checks sample one201-sample window on four selected electrodes per eligible cluster; they are not a second exhaustive conversion audit. The native input remains hash-pinned to the earlier export verification.
+
+For a declared bounded question, `build_manual_followup.py` accepts the same workflow configuration plus a JSON plan containing `run_id` and explicit `pc1_contrasts` ranges. It renders every saved flag example and raw/spatial means for the declared PC ranges, saves original event indices, and validates/pins its inputs. Ranges can leave a middle region unexamined; they are diagnostic contrasts, not a validated partition or split. Other plan fields can document questions reviewed using existing evidence. Use a fresh results directory. An optional ledger `followup_path` links the packet and pins its manifest in the reviewed workflow.
+
+The shared report now provides decision-count/ID summaries and an all-cluster evidence page linking raw samples, internal features, flags and selected pairs. Optional ledger `review_sections` contain authored interpretation and proposed policy; rendering does not adopt them.
+
 ## What remains manual
 
 The software prepares evidence and enforces record consistency; it does not decide neuron identity. Review waveform/feature structure, resolve ambiguities, write reasons and any gate exceptions, and obtain explicit subset/policy acceptance. Hold is a valid endpoint. Split/merge lineage, population-specific investigations, and accepted-event exports remain separate tasks; this runner does not fabricate them.
