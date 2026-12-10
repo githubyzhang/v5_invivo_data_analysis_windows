@@ -1,0 +1,18 @@
+{
+  "schema": "native-independent-release-registry-v1",
+  "state": "accepted_subsets_derived_validated",
+  "date": "2026-12-09",
+  "release_id": "native-independent-v1",
+  "config": "configs/extra4_native_release.v1.json",
+  "output": "results/extra4/n6-release03",
+  "manifest_sha256": "9ffae55fd46bf416eaf7b9abc84ec825ab3bafd4b7302908cd3744587ed23554",
+  "validation": "results/extra4/n6-validation02.json",
+  "validation_sha256": "c251047d58693a86905ecc86846408e30ca1f7594f40901e70c980daa9966e96",
+  "reproducibility": "results/extra4/n6-reproducibility01.json",
+  "accepted_putative_units": 40,
+  "hold_clusters": 83,
+  "withhold_clusters": 60,
+  "retained_events": 69001,
+  "assignment_changes": false,
+  "pooled_alternative_runs": false
+}

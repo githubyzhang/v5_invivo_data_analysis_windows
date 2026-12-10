@@ -24,6 +24,8 @@ Current native manual ledgers live in `configs/manual_decisions/`; acceptance re
 
 ## Reports and sharing
 
+The accepted native independent-shank release is indexed by `configs/extra4_native_release.v1.registry.json`; see the [roadmap](development/roadmap.md) for its report and next joint-run checkpoint. Historical sharing reports below remain separate releases.
+
 Historical float16-derived v1 had 41 accepted putative units, 89 held clusters and 56 withheld clusters. It is separate from native-int16 production.
 
 | Historical artifact | Use |

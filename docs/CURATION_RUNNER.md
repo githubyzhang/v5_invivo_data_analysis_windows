@@ -60,9 +60,17 @@ For a declared shared-loss question, `review_shared_exposure.py --config ... --o
 
 Optional ledger `supporting_reports` entries (`title`, `path`) link standalone reports with `index.html`; their manifests are verified and pinned by the workflow. They carry diagnostic evidence, not implicit scientific acceptance.
 
+## Accepted independent-shank release
+
+After explicit subset **and** exposure-policy acceptance for all four shanks, `build_native_release.py --config configs/extra4_native_release.v1.json --output results/extra4/NEW-RELEASE` assembles derived events and a combined three-stage report. Its configuration selects one run, reviewed ledger and separate acceptance registry per shank. It does not change assignments or modify frozen proposal reports. The current output and manifest are pinned by `configs/extra4_native_release.v1.registry.json`.
+
+Run `validate_native_release.py --result results/extra4/NEW-RELEASE --output results/extra4/NEW-VALIDATION.json` to independently reconstruct sample masks, replay all event lineage, compare original labels and manual reasons, and check report links. Use `.venv`, Python without `-O`, and fresh paths for both commands. Counts and durations follow the accepted half-open sample intervals; seconds use 10,080Hz. Each unit's rate uses its own shank exposure, never a pooled denominator.
+
+The release provides uniform JSON tables and per-shank NPZ arrays with original event indices/samples/clusters. Holds remain valid dispositions and have no accepted-unit event export. The [N6 round](development/rounds/2026-12-09-12-n6-independent-shank-release.md) describes field semantics, validation and current limitations.
+
 ## What remains manual
 
-The software prepares evidence and enforces record consistency; it does not decide neuron identity. Review waveform/feature structure, resolve ambiguities, write reasons and any gate exceptions, and obtain explicit subset/policy acceptance. Hold is a valid endpoint. Split/merge lineage, population-specific investigations, and accepted-event exports remain separate tasks; this runner does not fabricate them.
+The software prepares evidence and enforces record consistency; it does not decide neuron identity. Review waveform/feature structure, resolve ambiguities, write reasons and any gate exceptions, and obtain explicit subset/policy acceptance. Hold is a valid endpoint. Split/merge lineage and population-specific investigations remain separate tasks; the accepted-release builder supports unchanged parents only.
 
 Use only fresh outputs; preserve historical scripts as round provenance. The reusable modules under `scripts/curation_workflow/` are the implementation to extend for later independent shanks. Package/protocol changes require revalidation. The polarity protection applies through this entrypoint and the guarded sorter, not arbitrary Kilosort GUI launches.
 

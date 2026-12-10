@@ -9,6 +9,7 @@ Use configuration-driven entrypoints for new work. The [archive catalog](../arch
 | Independent checks without a historical baseline | `validate_curation_evidence.py` (raw ADC/windows, quality counts, quarter correlations and pair timing) |
 | Declared manual follow-up | `build_manual_followup.py --config ... --plan ... --output ...` (saved flag contact sheets and explicit diagnostic PC contrasts; never adopts a split) |
 | Shared-exposure diagnostic | `review_shared_exposure.py --config ... --output ... --padding-samples ...`; independent checks with `validate_shared_exposure.py` (no adoption or event edits) |
+| Accepted independent-shank release | `build_native_release.py --config ... --output ...`; independent full-event/mask checks with `validate_native_release.py --result ... --output ...` (requires explicit acceptances; no assignment edits) |
 | Guarded signed-scale sorting | `run_native_signed.py`, `native_signed_reader.py`; normally invoked through the workflow |
 | Separate imported detector | `run_custom_pipeline.py`, `annotate_kilosort_from_custom.py`, `validate_custom_pipeline.py`; [scope](../docs/CUSTOM_PIPELINE_WINDOWS.md) |
 | Runtime check / historical GUI | `check_sorting_runtime.py`, `launch_kilosort.py`; the GUI uses pilot defaults, not guarded native production |

@@ -1,0 +1,12 @@
+{
+  "schema": "independent-shank-release-v1",
+  "recording": "extra_4",
+  "release_id": "native-independent-v1",
+  "fs_hz": 10080,
+  "shanks": [
+    {"shank": 0, "workflow": "configs/workflows/extra4_shank0.json", "acceptance": "configs/extra4_shank0_native_curated.v1.json", "review": "results/extra4/workflow-consolidation01/shank0-final"},
+    {"shank": 1, "workflow": "configs/workflows/extra4_shank1.json", "acceptance": "configs/extra4_shank1_native_curated.v1.json", "review": "results/extra4/workflow-consolidation01/shank1-final"},
+    {"shank": 2, "workflow": "configs/workflows/extra4_shank2.json", "acceptance": "configs/extra4_shank2_native_curated.v1.json", "review": "results/extra4_shank2/n4-review01"},
+    {"shank": 3, "workflow": "configs/workflows/extra4_shank3.json", "acceptance": "configs/extra4_shank3_native_curated.v1.json", "review": "results/extra4_shank3/n5-review01"}
+  ]
+}
